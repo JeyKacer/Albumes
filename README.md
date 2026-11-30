@@ -32,7 +32,7 @@ npm run seed     # regenera datos/instalacion.js y seed.sql
 git commit -am "Actualizar catálogo" && git push
 ```
 
-Al publicarse, el sitio detecta el cambio y actualiza la base; nadie pierde sus puntajes. Si usás un país nuevo, agregalo en `scripts/paises.mjs`. Ojo: si cambiás el artista o el título de un disco, cuenta como disco nuevo.
+Al publicarse, el sitio detecta el cambio y actualiza la base; nadie pierde sus puntajes. Para sacar un disco, borrá su línea: deja de sortearse y de aparecer en el catálogo, pero sigue en el historial de quien ya lo recibió (los retirados hasta ahora están en `data/retirados.txt`). Si usás un país nuevo, agregalo en `scripts/paises.mjs`. Ojo: si cambiás el artista o el título de un disco, cuenta como disco nuevo.
 
 Para revisar los años contra MusicBrainz (tarda unos 9 minutos, una consulta por segundo):
 

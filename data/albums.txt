@@ -143,7 +143,6 @@ Kassav' | Vini pou | 1987 | GP | Zouk
 Georges Brassens | Les Copains d'abord | 1964 | FR | Chanson
 Brigitte Fontaine | Comme à la radio | 1969 | FR | Chanson experimental
 Barbara | L'Aigle noir | 1970 | FR | Chanson
-Léo Ferré | Amour Anarchie | 1970 | FR | Chanson
 Serge Gainsbourg | Histoire de Melody Nelson | 1971 | FR | Pop orquestal
 Françoise Hardy | La Question | 1971 | FR | Chanson
 Magma | Mëkanïk Dëstruktïẁ Kömmandöh | 1973 | FR | Zeuhl
@@ -210,7 +209,6 @@ Paco de Lucía | Fuente y caudal | 1973 | ES | Flamenco
 Vainica Doble | Heliotropo | 1973 | ES | Pop
 Mikel Laboa | Bat-Hiru | 1974 | ES | Canción vasca
 Triana | El patio | 1975 | ES | Rock andaluz
-Lole y Manuel | Nuevo día | 1975 | ES | Flamenco
 Lluís Llach | Viatge a Ítaca | 1975 | ES | Nova cançó
 Veneno | Veneno | 1977 | ES | Rock flamenco
 Camarón de la Isla | La leyenda del tiempo | 1979 | ES | Flamenco
@@ -245,8 +243,6 @@ Röyksopp | Melody A.M. | 2001 | NO | Electrónica
 Björk | Homogenic | 1997 | IS | Art pop
 Sigur Rós | Ágætis byrjun | 1999 | IS | Post-rock
 múm | Finally We Are No One | 2002 | IS | Electrónica
-Pekka Pohjola | Harakka Bialoipokku | 1974 | FI | Jazz rock
-Värttinä | Oi Dai | 1991 | FI | Folk
 Gasolin' | Gas 5 | 1975 | DK | Rock
 Arvo Pärt | Tabula Rasa | 1984 | EE | Clásica contemporánea
 
@@ -273,7 +269,6 @@ DakhaBrakha | Shlyakh | 2016 | UA | Folk experimental
 Molchat Doma | Etazhi | 2018 | BY | Post-punk
 Šarlo Akrobata | Bistriji ili tuplji čovek biva kad... | 1981 | RS | Post-punk
 Idoli | Odbrana i poslednji dani | 1982 | RS | New wave
-Azra | Sunčana strana ulice | 1981 | HR | New wave
 Bijelo Dugme | Bitanga i princeza | 1979 | BA | Rock
 Goran Bregović | Underground | 1995 | BA | Banda sonora balcánica
 Laibach | Opus Dei | 1987 | SI | Industrial
@@ -295,7 +290,6 @@ Ebo Taylor | Ebo Taylor | 1977 | GH | Highlife, afrobeat
 Black Sherif | The Villain I Never Was | 2022 | GH | Rap
 Salif Keita | Soro | 1987 | ML | Afropop mandinga
 Toumani Diabaté | Kaira | 1988 | ML | Kora
-Oumou Sangaré | Moussolou | 1989 | ML | Wassoulou
 Ali Farka Touré & Ry Cooder | Talking Timbuktu | 1994 | ML | Blues del desierto
 Amadou & Mariam | Dimanche à Bamako | 2004 | ML | Afropop
 Ali Farka Touré & Toumani Diabaté | In the Heart of the Moon | 2005 | ML | Kora, guitarra
@@ -309,7 +303,6 @@ Baaba Maal & Mansour Seck | Djam Leelii | 1989 | SN | Folk fulani
 Cheikh Lô | Né la thiass | 1996 | SN | Mbalax
 Youssou N'Dour | Egypt | 2004 | SN | Música sufí
 Bembeya Jazz National | Regard sur le passé | 1969 | GN | Orquesta mandinga
-Mory Kanté | Akwaba Beach | 1987 | GN | Afropop
 Alpha Blondy | Jerusalem | 1986 | CI | Reggae
 Angélique Kidjo | Logozo | 1991 | BJ | Afropop
 Orchestre Poly-Rythmo de Cotonou | The Vodoun Effect | 2008 | BJ | Afrofunk
@@ -330,7 +323,6 @@ Franco & Tabu Ley Rochereau | Omona Wapi | 1983 | CD | Rumba congoleña
 Franco et le TPOK Jazz | Mario | 1985 | CD | Rumba congoleña
 Papa Wemba | Emotion | 1995 | CD | Soukous
 Konono Nº1 | Congotronics | 2004 | CD | Likembé eléctrico
-Staff Benda Bilili | Très très fort | 2009 | CD | Rumba
 Bonga | Angola 72 | 1972 | AO | Semba
 Waldemar Bastos | Pretaluz | 1998 | AO | Canción
 Mulatu Astatke | Mulatu of Ethiopia | 1972 | ET | Ethio-jazz
@@ -344,13 +336,9 @@ Sauti Sol | Live and Die in Afrika | 2015 | KE | Afropop
 Remmy Ongala & Orchestre Super Matimila | Songs for the Poor Man | 1989 | TZ | Rumba
 Geoffrey Oryema | Exile | 1990 | UG | Canción
 WITCH | Lazy Bones!! | 1975 | ZM | Zamrock
-Bhundu Boys | Shabini | 1986 | ZW | Jit
-Thomas Mapfumo | Corruption | 1989 | ZW | Chimurenga
 Oliver Mtukudzi | Tuku Music | 1999 | ZW | Tuku
-Jaojoby | Salegy! | 1992 | MG | Salegy
 Miriam Makeba | Miriam Makeba | 1960 | ZA | Canción
 Hugh Masekela | Home Is Where the Music Is | 1972 | ZA | Jazz
-Dollar Brand | Mannenberg – 'Is Where It's Happening' | 1974 | ZA | Jazz del Cabo
 Juluka | Universal Men | 1979 | ZA | Maskandi rock
 Varios artistas | The Indestructible Beat of Soweto | 1985 | ZA | Mbaqanga
 Ladysmith Black Mambazo | Shaka Zulu | 1987 | ZA | Isicathamiya
@@ -360,11 +348,9 @@ Black Coffee | Subconsciously | 2021 | ZA | House
 
 # ───────── Norte de África
 Idir | A Vava Inouva | 1976 | DZ | Canción cabila
-Cheb Khaled & Safy Boutella | Kutché | 1988 | DZ | Raï
 Khaled | Khaled | 1992 | DZ | Raï
 Rachid Taha | Diwân | 1998 | DZ | Chaabi rock
 Souad Massi | Deb | 2003 | DZ | Folk
-The Master Musicians of Joujouka | Brian Jones Presents the Pipes of Pan at Joujouka | 1971 | MA | Música sufí
 Hindi Zahra | Handmade | 2010 | MA | Folk
 Anouar Brahem | Le Pas du chat noir | 2002 | TN | Laúd, jazz
 Emel Mathlouthi | Kelmti Horra | 2012 | TN | Canción
@@ -398,28 +384,21 @@ Aziza Mustafa Zadeh | Aziza Mustafa Zadeh | 1991 | AZ | Jazz mugam
 
 # ───────── Japón
 Happy End | Kazemachi Roman | 1971 | JP | Folk rock
-Flower Travellin' Band | Satori | 1971 | JP | Rock pesado
 Haruomi Hosono | Hosono House | 1973 | JP | Folk rock
-Akiko Yano | Japanese Girl | 1976 | JP | Pop
 Ryo Fukui | Scenery | 1976 | JP | Jazz
 Taeko Ohnuki | Sunshower | 1977 | JP | City pop
 Yellow Magic Orchestra | Solid State Survivor | 1979 | JP | Synth pop
 Ryuichi Sakamoto | B-2 Unit | 1980 | JP | Electrónica
 RC Succession | Rhapsody | 1980 | JP | Rock
 Eiichi Ohtaki | A Long Vacation | 1981 | JP | City pop
-Tatsuro Yamashita | For You | 1982 | JP | City pop
 Casiopea | Mint Jams | 1982 | JP | Jazz fusión
 Midori Takada | Through the Looking Glass | 1983 | JP | Ambient, percusión
 Mariya Takeuchi | Variety | 1984 | JP | City pop
 Hiroshi Yoshimura | Green | 1986 | JP | Ambient
-The Blue Hearts | The Blue Hearts | 1987 | JP | Punk
-Geinoh Yamashirogumi | Akira | 1988 | JP | Banda sonora
 X Japan | Blue Blood | 1989 | JP | Metal
 Les Rallizes Dénudés | '77 Live | 1991 | JP | Noise rock
 Fishmans | Long Season | 1996 | JP | Dream pop
-Cornelius | Fantasma | 1997 | JP | Shibuya-kei
 Hikaru Utada | First Love | 1999 | JP | J-pop
-Boredoms | Vision Creation Newsun | 1999 | JP | Rock experimental
 Shiina Ringo | Shōso Strip | 2000 | JP | Rock
 Number Girl | Sappukei | 2000 | JP | Rock alternativo
 Nujabes | Modal Soul | 2005 | JP | Hip hop instrumental
@@ -457,13 +436,11 @@ Charanjit Singh | Synthesizing: Ten Ragas to a Disco Beat | 1982 | IN | Electró
 A.R. Rahman | Roja | 1992 | IN | Banda sonora
 A.R. Rahman | Dil Se.. | 1998 | IN | Banda sonora
 Indian Ocean | Kandisa | 2000 | IN | Rock fusión
-Nazia Hassan | Disco Deewane | 1981 | PK | Disco
 Nusrat Fateh Ali Khan | Shahen-Shah | 1989 | PK | Qawwali
 Nusrat Fateh Ali Khan | Mustt Mustt | 1990 | PK | Qawwali fusión
 Junoon | Azadi | 1997 | PK | Rock sufí
 Arooj Aftab | Vulture Prince | 2021 | PK | Canción, jazz
 Sevara Nazarkhan | Yol Bolsin | 2003 | UZ | Folk
-Guruh Gipsy | Guruh Gipsy | 1977 | ID | Rock progresivo
 Chrisye | Badai Pasti Berlalu | 1977 | ID | Pop
 Iwan Fals | Sarjana Muda | 1981 | ID | Folk
 Senyawa | Alkisah | 2021 | ID | Experimental
@@ -473,8 +450,6 @@ Eraserheads | Cutterpillow | 1995 | PH | Rock alternativo
 Carabao | Made in Thailand | 1984 | TH | Rock
 Varios artistas | The Sound of Siam | 2010 | TH | Luk thung, molam
 Varios artistas | Cambodian Rocks | 1996 | KH | Rock
-Varios artistas | Saigon Rock & Soul | 2010 | VN | Rock, soul
-Siti Nurhaliza | Cindai | 1997 | MY | Pop malayo
 
 # ───────── Estados Unidos
 Frank Sinatra | In the Wee Small Hours | 1955 | US | Pop vocal

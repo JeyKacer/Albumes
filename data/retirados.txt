@@ -1,0 +1,27 @@
+# Discos retirados del catálogo por no estar como álbum en YouTube Music (búsqueda del 30/11/2026).
+# Para volver a incluir uno, movelo a data/albums.txt y corré npm run seed.
+Léo Ferré | Amour Anarchie | 1970 | FR | Chanson
+Lole y Manuel | Nuevo día | 1975 | ES | Flamenco
+Pekka Pohjola | Harakka Bialoipokku | 1974 | FI | Jazz rock
+Värttinä | Oi Dai | 1991 | FI | Folk
+Azra | Sunčana strana ulice | 1981 | HR | New wave
+Oumou Sangaré | Moussolou | 1989 | ML | Wassoulou
+Mory Kanté | Akwaba Beach | 1987 | GN | Afropop
+Staff Benda Bilili | Très très fort | 2009 | CD | Rumba
+Bhundu Boys | Shabini | 1986 | ZW | Jit
+Thomas Mapfumo | Corruption | 1989 | ZW | Chimurenga
+Jaojoby | Salegy! | 1992 | MG | Salegy
+Dollar Brand | Mannenberg – 'Is Where It's Happening' | 1974 | ZA | Jazz del Cabo
+Cheb Khaled & Safy Boutella | Kutché | 1988 | DZ | Raï
+The Master Musicians of Joujouka | Brian Jones Presents the Pipes of Pan at Joujouka | 1971 | MA | Música sufí
+Flower Travellin' Band | Satori | 1971 | JP | Rock pesado
+Akiko Yano | Japanese Girl | 1976 | JP | Pop
+Tatsuro Yamashita | For You | 1982 | JP | City pop
+The Blue Hearts | The Blue Hearts | 1987 | JP | Punk
+Geinoh Yamashirogumi | Akira | 1988 | JP | Banda sonora
+Cornelius | Fantasma | 1997 | JP | Shibuya-kei
+Boredoms | Vision Creation Newsun | 1999 | JP | Rock experimental
+Nazia Hassan | Disco Deewane | 1981 | PK | Disco
+Guruh Gipsy | Guruh Gipsy | 1977 | ID | Rock progresivo
+Varios artistas | Saigon Rock & Soul | 2010 | VN | Rock, soul
+Siti Nurhaliza | Cindai | 1997 | MY | Pop malayo
