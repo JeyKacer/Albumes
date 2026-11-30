@@ -41,6 +41,12 @@
   "encontrado": "Adele — 21 (2011)",
   "puntos": 110
  },
+ "Ado|Kyōgen": {
+  "ytmusic": "https://music.youtube.com/browse/MPREb_A5CNByaG0r6",
+  "cover": "https://yt3.googleusercontent.com/Y1wFatIxXf8VrWHYXzZbqJnExWraXL7U7BdCpQTHCaVgCoXv2elxKX8NJdlXuepS9gWiq52msJZ-izEN=w600-h600-l90-rj",
+  "encontrado": "Ado — Kyougen (2022)",
+  "manual": true
+ },
  "Adriano Celentano|Io non so parlar d'amore": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nx_1kgWv8fJZLzFnQi1AnktTlolJwCZRs",
   "cover": "https://yt3.googleusercontent.com/rM8XUQ7M0rNRF0n40e_d8pVfHxndAkWPJEpJQAKQBHRipRnCrPqf4OgH9vw1euENPK5Clhq__8yVtYM=w600-h600-s-l90-rj",
@@ -454,6 +460,12 @@
   "cover": "https://yt3.googleusercontent.com/CAhOO7wXdAj71wilHYNJSMxdX0rXxZ1NTiuDR2-bZ_lG1LIIgMRuwMmf95K2eXOd8uuXs_uO4N8uLCe0=w600-h600-l90-rj",
   "encontrado": "Beyoncé — Lemonade (2016)",
   "puntos": 110
+ },
+ "Beyond|Rock and Roll": {
+  "ytmusic": "https://music.youtube.com/browse/MPREb_B5IADCZUFvF",
+  "cover": "https://yt3.googleusercontent.com/C-NJnH-SoAhMc5jkSAjelaJ3vdAndmCFupDHtCWkKBsFd43OWrjagci16kjYFXRrZDk4oWXZoadXWXI=w600-h600-l90-rj",
+  "encontrado": "BEYOND — 樂與怒 (1993)",
+  "manual": true
  },
  "Bijelo Dugme|Bitanga i princeza": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lV22tFWR-_sOix8sQVvqVesAUf1iyGv7M",
@@ -1623,6 +1635,12 @@
   "ytmusic": "https://music.youtube.com/browse/MPREb_Wt6ZRDnwgaO",
   "cover": "https://yt3.googleusercontent.com/jcp40kJhOE0PlEpy7zHUlj0C9sbz1P8TCWihlL1EbbgCgwqeiGg14ol0vhXAZOveJJFBy3fO4lFctwc5=w600-h600-l90-rj",
   "encontrado": "JT Music — All Five Nights (2016)",
+  "manual": true
+ },
+ "Jacky Cheung|The Goodbye Kiss": {
+  "ytmusic": "https://music.youtube.com/browse/MPREb_tHcuev3b7W2",
+  "cover": "https://yt3.googleusercontent.com/qsUkUpPX-AukAar9X-IY14zM23-6JG7xgyzjQELXcokZYEnwNB0zKQlg1pTZXqWFi6F6avoM9D_FpSib=w600-h600-l90-rj",
+  "encontrado": "張學友 — 吻別 (1993)",
   "manual": true
  },
  "Jacques Brel|Les Marquises": {
@@ -3442,6 +3460,12 @@
   "cover": "https://yt3.googleusercontent.com/BpDRqoOatQNrzpRmxR-cFXsbxzdYKRnTnSCJ7kg6dC4KDE16FsgcG94WY0Xy9op5CrPuLo8ay2gWUQJW=w600-h600-l90-rj",
   "encontrado": "Tame Impala — Lonerism (2012)",
   "puntos": 110
+ },
+ "Tang Dynasty|A Dream Return to Tang Dynasty": {
+  "ytmusic": "https://music.youtube.com/browse/MPREb_cEsCF1OK51G",
+  "cover": "https://yt3.googleusercontent.com/71LAOnKy6YeufCR1871NhOKty0rPrsRUQzAVUsG-xkevybGS27cQilrqj-cTiG5yS5Pkn_9wD8Ga1o45=w600-h600-l90-rj",
+  "encontrado": "唐朝合唱團 — 唐朝 (1992)",
+  "manual": true
  },
  "Tangerine Dream|Phaedra": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nirGOm1rLhx75MpflvETqYgynxZ9CP-rk",
