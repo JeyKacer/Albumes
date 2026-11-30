@@ -16,7 +16,6 @@ const REGIONES = {
 // ───────── utilidades
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const num = (n) => (n == null ? '' : (Math.round(n * 10) / 10).toLocaleString('es', { maximumFractionDigits: 1 }));
-const bandera = (code) => String.fromCodePoint(...[...code].map((c) => 0x1f1e6 + c.charCodeAt(0) - 65));
 const fecha = (dia) => new Date(dia + 'T12:00:00').toLocaleDateString('es', { day: 'numeric', month: 'long', year: 'numeric' });
 const colorRegion = (region) => {
   const [fondo, tinta] = REGIONES[region] || ['#161a33', '#fff'];
@@ -63,11 +62,11 @@ const funda = (a) => `
 function escuchar(a) {
   const q = encodeURIComponent((a.artist === 'Varios artistas' ? '' : a.artist + ' ') + a.title);
   const destinos = [
-    ['Spotify', `https://open.spotify.com/search/${q}`],
-    ['YouTube Music', `https://music.youtube.com/search?q=${q}`],
-    ['Apple Music', `https://music.apple.com/search?term=${q}`],
+    ['Buscar en Spotify', `https://open.spotify.com/search/${q}/albums`],
+    ['Buscar en YouTube Music', `https://music.youtube.com/search?q=${q}`],
+    a.links?.apple ? ['Abrir en Apple Music', a.links.apple] : ['Buscar en Apple Music', `https://music.apple.com/search?term=${q}`],
   ];
-  return `<div class="escuchar">${destinos.map(([n, u]) => `<a class="boton claro" href="${u}" target="_blank" rel="noopener">Buscar en ${n}</a>`).join('')}</div>`;
+  return `<div class="escuchar">${destinos.map(([n, u]) => `<a class="boton claro" href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join('')}</div>`;
 }
 
 function selector(valor) {
@@ -169,7 +168,7 @@ function ficha(d, encabezado = '') {
       ${encabezado}
       <h1 class="titulo">${esc(a.title)}</h1>
       <p class="artista">${esc(a.artist)}</p>
-      <p class="dato">${bandera(a.code)} ${esc(a.country)}, ${a.year}. ${esc(a.genre)}.</p>
+      <p class="dato">${esc(a.country)}, ${a.year}. ${esc(a.genre)}.</p>
       ${d.votos ? `<p class="dato">${estrellas(d.promedio)} ${num(d.promedio)} de promedio entre ${d.votos} ${d.votos === 1 ? 'puntaje' : 'puntajes'}.</p>` : ''}
       ${escuchar(a)}
       ${d.assignment ? formPuntaje(d.assignment) : ''}
@@ -361,7 +360,7 @@ async function verCatalogo() {
     }
     document.getElementById('catalogo').innerHTML = [...porPais.entries()]
       .sort(([a], [b]) => a.localeCompare(b, 'es'))
-      .map(([pais, lista]) => `<h2 class="pais">${bandera(lista[0].code)} ${esc(pais)}</h2>
+      .map(([pais, lista]) => `<h2 class="pais">${esc(pais)}</h2>
         <ul class="lista">${lista.map((a) => filaDisco(a, a.votos ? `${estrellas(a.promedio)} ${num(a.promedio)}` : '', String(a.year))).join('')}</ul>`)
       .join('');
   };

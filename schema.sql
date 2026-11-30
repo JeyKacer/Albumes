@@ -42,6 +42,9 @@ CREATE TABLE IF NOT EXISTS albums (
   genre         TEXT NOT NULL,
   mbid          TEXT,                       -- release-group de MusicBrainz (para la tapa)
   cover_checked INTEGER NOT NULL DEFAULT 0,
+  apple_url     TEXT,                       -- enlace directo al álbum en Apple Music
+  cover_url     TEXT,                       -- tapa (de la tienda de Apple)
+  links_checked INTEGER NOT NULL DEFAULT 0,
   UNIQUE(artist, title)
 );
 

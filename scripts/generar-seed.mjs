@@ -37,11 +37,17 @@ for (let i = 0; i < albums.length; i += POR_TANDA) {
       `ON CONFLICT(artist,title) DO UPDATE SET year=excluded.year,country=excluded.country,code=excluded.code,region=excluded.region,genre=excluded.genre`
   );
 }
-const version = createHash('sha1').update(JSON.stringify([esquema, catalogo])).digest('hex').slice(0, 12);
+// Cambios sobre tablas que ya existen. Si la columna ya está, el error se ignora al instalar.
+const migraciones = [
+  'ALTER TABLE albums ADD COLUMN apple_url TEXT',
+  'ALTER TABLE albums ADD COLUMN cover_url TEXT',
+  'ALTER TABLE albums ADD COLUMN links_checked INTEGER NOT NULL DEFAULT 0',
+];
+const version = createHash('sha1').update(JSON.stringify([esquema, migraciones, catalogo])).digest('hex').slice(0, 12);
 mkdirSync(join(raiz, 'datos'), { recursive: true });
 writeFileSync(
   join(raiz, 'datos', 'instalacion.js'),
-  `// GENERADO por "npm run seed" — no editar a mano.\nexport const VERSION = ${JSON.stringify(version)};\nexport const ESQUEMA = ${JSON.stringify(esquema, null, 1)};\nexport const CATALOGO = ${JSON.stringify(catalogo)};\n`
+  `// GENERADO por "npm run seed" — no editar a mano.\nexport const VERSION = ${JSON.stringify(version)};\nexport const ESQUEMA = ${JSON.stringify(esquema, null, 1)};\nexport const MIGRACIONES = ${JSON.stringify(migraciones, null, 1)};\nexport const CATALOGO = ${JSON.stringify(catalogo)};\n`
 );
 
 console.log(`seed.sql y datos/instalacion.js generados (versión ${version})`);

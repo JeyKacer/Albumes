@@ -1,5 +1,5 @@
 // API de Atlas de Discos — Cloudflare Pages Functions + D1
-import { VERSION, ESQUEMA, CATALOGO } from '../../datos/instalacion.js';
+import { VERSION, ESQUEMA, MIGRACIONES, CATALOGO } from '../../datos/instalacion.js';
 
 const SESSION_DAYS = 60;
 const MAX_GROUP_MEMBERS = 40;
@@ -101,6 +101,13 @@ async function instalar(env) {
   }
   if (actual === VERSION) return;
   await env.DB.batch(ESQUEMA.map((sql) => env.DB.prepare(sql)));
+  for (const sql of MIGRACIONES) {
+    try {
+      await env.DB.prepare(sql).run();
+    } catch {
+      /* la columna ya existe */
+    }
+  }
   for (const sql of CATALOGO) await env.DB.prepare(sql).run();
   await env.DB.prepare("INSERT INTO meta (key, value) VALUES ('version', ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value").bind(VERSION).run();
 }
@@ -146,6 +153,91 @@ async function ensureCover(env, album) {
   }
 }
 
+// ───────── enlace directo y tapa (búsqueda pública de la tienda de Apple)
+const norm = (s) =>
+  String(s || '')
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim();
+const sinParentesis = (s) => String(s || '').replace(/\s*[([].*?[)\]]\s*/g, ' ');
+const otraEscritura = (s) => /\p{L}/u.test(String(s || '').replace(/\p{Script=Latin}/gu, ''));
+const artistaPrincipal = (a) => a.split(/ & | y | et le | and |, /i)[0];
+
+// Elige, entre los resultados de la tienda, el que corresponde al disco del catálogo (o ninguno).
+export function elegirDeItunes(album, results) {
+  const varios = album.artist === 'Varios artistas';
+  const artista = norm(artistaPrincipal(album.artist));
+  const titulo = norm(sinParentesis(album.title)); // sin aclaraciones entre paréntesis
+  const tituloCompleto = norm(album.title);
+  const otraEdicion = /\d|\b(vol|volume|pt|part|live|vivo|remix|ii|iii)\b/; // lo que sobra no puede ser otro volumen o un vivo
+  let mejor = null;
+  let mejorPuntos = 0;
+  for (const r of results || []) {
+    const nombre = r.collectionName || '';
+    if (/ - (Single|EP)$/i.test(nombre)) continue;
+    const ra = norm(r.artistName);
+    const rt = norm(sinParentesis(nombre));
+    const rtCompleto = norm(nombre);
+    const artistaOk = varios || (ra && (ra.includes(artista) || (ra.length >= 3 && artista.includes(ra))));
+    if (!artistaOk) continue;
+    const anio = Number((r.releaseDate || '').slice(0, 4));
+    let puntos = 0;
+    if (rtCompleto === tituloCompleto || rt === tituloCompleto) puntos = 100;
+    else if (titulo !== tituloCompleto && rtCompleto.includes(tituloCompleto)) puntos = 90;
+    else if (rt && rt === titulo) puntos = titulo === tituloCompleto ? 100 : 80;
+    else if (rt && titulo && rt.startsWith(titulo + ' ') && !otraEdicion.test(rt.slice(titulo.length))) puntos = 70;
+    else if (rt.length >= 6 && titulo.startsWith(rt + ' ')) puntos = 70;
+    else if (!varios && anio === album.year && otraEscritura(nombre)) puntos = 50; // título en su escritura original
+    if (!puntos) continue;
+    if (anio === album.year) puntos += 10;
+    puntos += Math.min(r.trackCount || 0, 9) / 10;
+    if (puntos > mejorPuntos) {
+      mejor = r;
+      mejorPuntos = puntos;
+    }
+  }
+  return mejor;
+}
+
+async function buscarEnItunes(params) {
+  const r = await fetch('https://itunes.apple.com/search?' + new URLSearchParams({ entity: 'album', country: 'US', ...params }), {
+    signal: AbortSignal.timeout(2500),
+  });
+  if (!r.ok) throw new Error('itunes ' + r.status);
+  return (await r.json()).results || [];
+}
+
+async function ensureLinks(env, album) {
+  if (album.links_checked) return;
+  try {
+    const varios = album.artist === 'Varios artistas';
+    let hit = elegirDeItunes(album, await buscarEnItunes({ term: varios ? album.title : `${album.artist} ${album.title}`, limit: '10' }));
+    if (!hit && !varios) hit = elegirDeItunes(album, await buscarEnItunes({ term: artistaPrincipal(album.artist), limit: '50' }));
+    album.apple_url = hit?.collectionViewUrl ? hit.collectionViewUrl.split('?')[0] : null;
+    album.cover_url = hit?.artworkUrl100 ? hit.artworkUrl100.replace(/\/\d+x\d+bb\./, '/600x600bb.') : null;
+    album.links_checked = 1;
+    await env.DB.prepare('UPDATE albums SET apple_url = ?, cover_url = ?, links_checked = 1 WHERE id = ?')
+      .bind(album.apple_url, album.cover_url, album.id)
+      .run();
+  } catch {
+    /* sin red, timeout o límite de consultas: se reintenta la próxima vez */
+  }
+}
+
+// Completa enlace y tapa del disco; MusicBrainz queda como respaldo para la tapa.
+async function completar(env, album) {
+  await ensureLinks(env, album);
+  if (!album.cover_url) await ensureCover(env, album);
+}
+
+// En segundo plano, va resolviendo de a un disco pendiente para que el catálogo se complete solo.
+async function calentar(env) {
+  const a = await env.DB.prepare('SELECT * FROM albums WHERE links_checked = 0 ORDER BY RANDOM() LIMIT 1').first();
+  if (a) await ensureLinks(env, a);
+}
+
 const albumOut = (a) => ({
   id: a.id,
   artist: a.artist,
@@ -155,7 +247,8 @@ const albumOut = (a) => ({
   code: a.code,
   region: a.region,
   genre: a.genre,
-  cover: a.mbid ? `https://coverartarchive.org/release-group/${a.mbid}/front-500` : null,
+  cover: a.cover_url || (a.mbid ? `https://coverartarchive.org/release-group/${a.mbid}/front-500` : null),
+  links: { apple: a.apple_url || null },
 });
 
 const assignmentOut = (a) =>
@@ -285,7 +378,7 @@ const routes = {
     return json({ user: { username: user.username }, group });
   },
 
-  'GET hoy': async ({ request, env, user }) => {
+  'GET hoy': async ({ request, env, user, ctx }) => {
     const t = await ensureToday(request, env, user);
     const counts = await env.DB.prepare(
       `SELECT COUNT(*) AS recibidos,
@@ -297,7 +390,8 @@ const routes = {
     const total = (await env.DB.prepare('SELECT COUNT(*) AS n FROM albums').first()).n;
     const base = { day: t.day, recibidos: counts.recibidos, pendientes: counts.pendientes || 0, total, group: t.group && { name: t.group.name } };
     if (t.finished) return json({ ...base, finished: true });
-    await ensureCover(env, t.album);
+    await completar(env, t.album);
+    ctx.waitUntil(calentar(env));
     const assignment = assignmentOut(t.assignment);
     return json({
       ...base,
@@ -353,11 +447,12 @@ const routes = {
     return json({ items: results.map((r) => ({ ...albumOut(r), promedio: stars(r.avg), votos: r.n || 0 })) });
   },
 
-  'GET album': async ({ env, user, url }) => {
+  'GET album': async ({ env, user, url, ctx }) => {
     const id = Number(url.searchParams.get('id'));
     const album = await env.DB.prepare('SELECT * FROM albums WHERE id = ?').bind(id).first();
     if (!album) fail(404, 'Ese álbum no está en el catálogo.');
-    await ensureCover(env, album);
+    await completar(env, album);
+    ctx.waitUntil(calentar(env));
     const s = await env.DB.prepare('SELECT AVG(rating) AS avg, COUNT(rating) AS n FROM assignments WHERE album_id = ?').bind(id).first();
     const { results } = await env.DB.prepare(
       `SELECT u.username, a.rating, a.review, a.rated_at FROM assignments a JOIN users u ON u.id = a.user_id
@@ -476,7 +571,7 @@ export async function onRequest(context) {
     await prepararBase(env);
     const user = await currentUser(request, env);
     if (!user && !PUBLIC.has(key)) fail(401, 'Iniciá sesión para continuar.');
-    return await handler({ request, env, user, url });
+    return await handler({ request, env, user, url, ctx: context });
   } catch (e) {
     if (e instanceof HttpError) return json({ error: e.message }, e.status);
     console.error(e);
