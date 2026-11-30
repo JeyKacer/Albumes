@@ -12,6 +12,7 @@ Para fijar un disco a mano, editá su entrada en enlaces.json y agregale "manual
 """
 import difflib
 import json
+import os
 import re
 import sys
 import time
@@ -24,7 +25,7 @@ ENLACES = RAIZ / "data" / "enlaces.json"
 PENDIENTES = RAIZ / "data" / "enlaces-pendientes.txt"
 EXTRA = RAIZ / "data" / "busquedas-extra.json"  # búsquedas alternativas (otros títulos o escrituras)
 VARIOS = "Varios artistas"
-VERSION = 3  # al mejorar el emparejador se sube, y los discos sin resolver se vuelven a buscar
+VERSION = 4  # al mejorar el emparejador se sube, y los discos sin resolver se vuelven a buscar
 
 
 def norm(s):
@@ -139,7 +140,8 @@ def main():
     if por_resolver:
         from ytmusicapi import YTMusic
 
-        yt = YTMusic()
+        # Se busca como si fuera desde Uruguay: la disponibilidad de los discos cambia según el país.
+        yt = YTMusic(location=os.environ.get("YT_PAIS", "UY"))
         errores_seguidos = 0
         for i, a in enumerate(por_resolver, 1):
             clave = f'{a["artist"]}|{a["title"]}'
