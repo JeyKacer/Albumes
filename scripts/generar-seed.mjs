@@ -35,26 +35,29 @@ const esquema = readFileSync(join(raiz, 'schema.sql'), 'utf8')
   .split(';')
   .map((x) => x.replace(/\s+/g, ' ').trim())
   .filter(Boolean);
-const POR_TANDA = 80; // cada sentencia debe quedar bien por debajo de los 100 KB que admite D1
-const catalogo = [];
-for (let i = 0; i < albums.length; i += POR_TANDA) {
-  const valores = albums
-    .slice(i, i + POR_TANDA)
-    .map((a) => `(${q(a.artist)},${q(a.title)},${a.year},${q(a.country)},${q(a.code)},${q(a.region)},${q(a.genre)},${qn(a.ytmusic)},${qn(a.cover)})`)
-    .join(',');
-  catalogo.push(
-    `INSERT INTO albums (artist,title,year,country,code,region,genre,ytmusic_url,cover_url) VALUES ${valores} ` +
-      `ON CONFLICT(artist,title) DO UPDATE SET year=excluded.year,country=excluded.country,code=excluded.code,region=excluded.region,genre=excluded.genre,ytmusic_url=excluded.ytmusic_url,cover_url=COALESCE(excluded.cover_url, albums.cover_url)`
-  );
-}
 // Cambios sobre tablas que ya existen. Si la columna ya está, el error se ignora al instalar.
 const migraciones = [
   'ALTER TABLE albums ADD COLUMN apple_url TEXT',
   'ALTER TABLE albums ADD COLUMN cover_url TEXT',
   'ALTER TABLE albums ADD COLUMN links_checked INTEGER NOT NULL DEFAULT 0',
   'ALTER TABLE albums ADD COLUMN ytmusic_url TEXT',
+  'ALTER TABLE albums ADD COLUMN activo INTEGER NOT NULL DEFAULT 1',
+  'ALTER TABLE albums ADD COLUMN cat_version TEXT',
 ];
-const version = createHash('sha1').update(JSON.stringify([esquema, migraciones, catalogo])).digest('hex').slice(0, 12);
+const version = createHash('sha1').update(JSON.stringify([esquema, migraciones, albums])).digest('hex').slice(0, 12);
+
+const POR_TANDA = 80; // cada sentencia debe quedar bien por debajo de los 100 KB que admite D1
+const catalogo = [];
+for (let i = 0; i < albums.length; i += POR_TANDA) {
+  const valores = albums
+    .slice(i, i + POR_TANDA)
+    .map((a) => `(${q(a.artist)},${q(a.title)},${a.year},${q(a.country)},${q(a.code)},${q(a.region)},${q(a.genre)},${qn(a.ytmusic)},${qn(a.cover)},1,${q(version)})`)
+    .join(',');
+  catalogo.push(
+    `INSERT INTO albums (artist,title,year,country,code,region,genre,ytmusic_url,cover_url,activo,cat_version) VALUES ${valores} ` +
+      `ON CONFLICT(artist,title) DO UPDATE SET year=excluded.year,country=excluded.country,code=excluded.code,region=excluded.region,genre=excluded.genre,ytmusic_url=excluded.ytmusic_url,cover_url=COALESCE(excluded.cover_url, albums.cover_url),activo=1,cat_version=excluded.cat_version`
+  );
+}
 mkdirSync(join(raiz, 'datos'), { recursive: true });
 writeFileSync(
   join(raiz, 'datos', 'instalacion.js'),

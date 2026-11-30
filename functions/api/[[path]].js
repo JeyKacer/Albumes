@@ -109,6 +109,8 @@ async function instalar(env) {
     }
   }
   for (const sql of CATALOGO) await env.DB.prepare(sql).run();
+  // Los discos que ya no están en el catálogo se retiran del sorteo, pero quedan en los historiales.
+  await env.DB.prepare('UPDATE albums SET activo = (cat_version IS ?1)').bind(VERSION).run();
   await env.DB.prepare("INSERT INTO meta (key, value) VALUES ('version', ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value").bind(VERSION).run();
 }
 
@@ -189,13 +191,13 @@ async function ensureToday(request, env, user) {
       const pick =
         (await DB.prepare(
           `SELECT id FROM albums
-           WHERE id NOT IN (SELECT album_id FROM assignments WHERE user_id IN (SELECT id FROM users WHERE group_id = ?1))
+           WHERE activo = 1 AND id NOT IN (SELECT album_id FROM assignments WHERE user_id IN (SELECT id FROM users WHERE group_id = ?1))
              AND id NOT IN (SELECT album_id FROM group_days WHERE group_id = ?1)
            ORDER BY RANDOM() LIMIT 1`
         )
           .bind(group.id)
           .first()) ||
-        (await DB.prepare(`SELECT id FROM albums WHERE id NOT IN (SELECT album_id FROM group_days WHERE group_id = ?) ORDER BY RANDOM() LIMIT 1`)
+        (await DB.prepare(`SELECT id FROM albums WHERE activo = 1 AND id NOT IN (SELECT album_id FROM group_days WHERE group_id = ?) ORDER BY RANDOM() LIMIT 1`)
           .bind(group.id)
           .first());
       if (!pick) return { day, group, finished: true };
@@ -213,7 +215,7 @@ async function ensureToday(request, env, user) {
     if (existing) albumId = existing.album_id;
     else {
       const pick = await DB.prepare(
-        `SELECT id FROM albums WHERE id NOT IN (SELECT album_id FROM assignments WHERE user_id = ?) ORDER BY RANDOM() LIMIT 1`
+        `SELECT id FROM albums WHERE activo = 1 AND id NOT IN (SELECT album_id FROM assignments WHERE user_id = ?) ORDER BY RANDOM() LIMIT 1`
       )
         .bind(user.id)
         .first();
@@ -247,8 +249,8 @@ async function groupRatings(env, user, albumId, viewerDone) {
 // ───────── rutas
 const routes = {
   'GET resumen': async ({ env }) => {
-    const { results } = await env.DB.prepare('SELECT region, COUNT(*) AS n, COUNT(DISTINCT code) AS paises FROM albums GROUP BY region ORDER BY n DESC').all();
-    const tot = await env.DB.prepare('SELECT COUNT(*) AS n, COUNT(DISTINCT code) AS paises FROM albums').first();
+    const { results } = await env.DB.prepare('SELECT region, COUNT(*) AS n, COUNT(DISTINCT code) AS paises FROM albums WHERE activo = 1 GROUP BY region ORDER BY n DESC').all();
+    const tot = await env.DB.prepare('SELECT COUNT(*) AS n, COUNT(DISTINCT code) AS paises FROM albums WHERE activo = 1').first();
     return json({ total: tot.n, paises: tot.paises, regiones: results });
   },
 
@@ -308,7 +310,7 @@ const routes = {
     )
       .bind(user.id, t.day)
       .first();
-    const total = (await env.DB.prepare('SELECT COUNT(*) AS n FROM albums').first()).n;
+    const total = (await env.DB.prepare('SELECT COUNT(*) AS n FROM albums WHERE activo = 1').first()).n;
     const base = { day: t.day, recibidos: counts.recibidos, pendientes: counts.pendientes || 0, total, group: t.group && { name: t.group.name } };
     if (t.finished) return json({ ...base, finished: true });
     await completar(env, t.album);
@@ -362,6 +364,7 @@ const routes = {
     const { results } = await env.DB.prepare(
       `SELECT al.*, s.avg, s.n FROM albums al
        LEFT JOIN (SELECT album_id, AVG(rating) AS avg, COUNT(rating) AS n FROM assignments GROUP BY album_id) s ON s.album_id = al.id
+       WHERE al.activo = 1
        ORDER BY al.region, al.country, al.year`
     ).all();
     return json({ items: results.map((r) => ({ ...albumOut(r), promedio: stars(r.avg), votos: r.n || 0 })) });

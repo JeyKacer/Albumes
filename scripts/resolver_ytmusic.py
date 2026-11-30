@@ -22,8 +22,9 @@ RAIZ = Path(__file__).resolve().parent.parent
 CATALOGO = RAIZ / "data" / "albums.txt"
 ENLACES = RAIZ / "data" / "enlaces.json"
 PENDIENTES = RAIZ / "data" / "enlaces-pendientes.txt"
+EXTRA = RAIZ / "data" / "busquedas-extra.json"  # búsquedas alternativas (otros títulos o escrituras)
 VARIOS = "Varios artistas"
-VERSION = 2  # al mejorar el emparejador se sube, y los discos sin resolver se vuelven a buscar
+VERSION = 3  # al mejorar el emparejador se sube, y los discos sin resolver se vuelven a buscar
 
 
 def norm(s):
@@ -125,6 +126,7 @@ def main():
     reintentar = "--reintentar" in sys.argv
     albums = leer_catalogo()
     enlaces = json.loads(ENLACES.read_text(encoding="utf-8")) if ENLACES.exists() else {}
+    extra = json.loads(EXTRA.read_text(encoding="utf-8")) if EXTRA.exists() else {}
 
     por_resolver = []
     for a in albums:
@@ -143,6 +145,7 @@ def main():
             clave = f'{a["artist"]}|{a["title"]}'
             varios = a["artist"] == VARIOS
             consultas = [a["title"]] if varios else [f'{a["artist"]} {a["title"]}', a["title"]]
+            consultas = extra.get(clave, []) + consultas
             hallado, puntos, fallo, vistos = None, 0, False, []
             for q in consultas:
                 try:
@@ -154,7 +157,7 @@ def main():
                     errores_seguidos += 1
                     break
                 hallado, puntos = elegir(a, resultados)
-                vistos += [x for x in resultados or [] if x.get("resultType") == "album"][:3]
+                vistos += [x for x in resultados or [] if x.get("resultType") == "album"][:4]
                 time.sleep(0.4)
                 if hallado:
                     break
@@ -179,8 +182,11 @@ def main():
                 }
             else:
                 # Se anotan los primeros resultados para poder elegir uno a mano.
-                candidatos = []
-                for x in vistos[:4]:
+                candidatos, ya = [], set()
+                for x in vistos:
+                    if x.get("browseId") in ya or len(candidatos) >= 10:
+                        continue
+                    ya.add(x.get("browseId"))
                     nombres = ", ".join(n.get("name", "") for n in x.get("artists") or [])
                     destino = (
                         f'https://music.youtube.com/playlist?list={x["playlistId"]}'

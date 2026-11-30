@@ -46,6 +46,8 @@ CREATE TABLE IF NOT EXISTS albums (
   cover_url     TEXT,                       -- tapa precalculada (data/enlaces.json)
   ytmusic_url   TEXT,                       -- enlace directo al álbum en YouTube Music
   links_checked INTEGER NOT NULL DEFAULT 0,
+  activo        INTEGER NOT NULL DEFAULT 1, -- 0 = retirado del catálogo (queda solo en los historiales)
+  cat_version   TEXT,                       -- versión del catálogo en la que apareció por última vez
   UNIQUE(artist, title)
 );
 
