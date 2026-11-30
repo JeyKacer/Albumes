@@ -118,7 +118,6 @@ Rubén Blades y Seis del Solar | Buscando América | 1984 | PA | Salsa
 Cachao y su Ritmo Caliente | Descargas: Cuban Jam Sessions in Miniature | 1957 | CU | Descarga
 Celia Cruz | Son con guaguancó | 1966 | CU | Son, guaguancó
 Silvio Rodríguez | Días y flores | 1975 | CU | Nueva trova
-Irakere | Irakere | 1979 | CU | Jazz afrocubano
 Buena Vista Social Club | Buena Vista Social Club | 1997 | CU | Son
 Orishas | A lo cubano | 1999 | CU | Rap
 Willie Colón & Rubén Blades | Siembra | 1978 | PR | Salsa
@@ -537,7 +536,7 @@ Nathy Peluso | Calambre | 2020 | AR | Rap, soul
 Duki | Desde el fin del mundo | 2021 | AR | Trap
 Los Shakers | Los Shakers | 1965 | UY | Beat
 Los Estómagos | Tango que me hiciste mal | 1985 | UY | Post-punk
-Rubén Rada | Montevideo | 1996 | UY | Candombe, pop
+Rubén Rada | La cosa se pone negra | 1983 | UY | Candombe, funk
 Natalia Oreiro | Tu veneno | 2000 | UY | Pop
 La Trampa | Caída libre | 2002 | UY | Rock
 Márama | Todo comenzó bailando | 2015 | UY | Cumbia pop
@@ -556,7 +555,6 @@ La Ley | Invisible | 1995 | CL | Rock
 Javiera Mena | Mena | 2010 | CL | Electropop
 José José | Secretos | 1983 | MX | Balada
 El Tri | Simplemente | 1984 | MX | Rock
-Los Bukis | Me volví a acordar de ti | 1986 | MX | Grupero
 Maná | ¿Dónde jugarán los niños? | 1992 | MX | Rock pop
 Thalía | Amor a la mexicana | 1997 | MX | Pop
 Vicente Fernández | Para siempre | 2007 | MX | Ranchera
@@ -634,7 +632,6 @@ Crowded House | Woodface | 1991 | AU | Pop rock
 Kylie Minogue | Fever | 2001 | AU | Pop
 Sia | 1000 Forms of Fear | 2014 | AU | Pop
 Charles Aznavour | La Bohème | 1966 | FR | Chanson
-Renaud | Morgane de toi | 1983 | FR | Chanson
 Indochine | 3 | 1985 | FR | New wave
 Jean-Jacques Goldman | Entre gris clair et gris foncé | 1987 | FR | Pop rock
 Mylène Farmer | L'Autre... | 1991 | FR | Pop
@@ -696,7 +693,6 @@ Ayra Starr | 19 & Dangerous | 2021 | NG | Afrobeats
 Rema | Rave & Roses | 2022 | NG | Afrobeats
 Master KG | Jerusalema | 2020 | ZA | House
 Tyla | Tyla | 2024 | ZA | Amapiano, pop
-Diamond Platnumz | A Boy from Tandale | 2018 | TZ | Bongo flava
 Koffi Olomidé | Loi | 1997 | CD | Soukous
 Fally Ipupa | Tokooos | 2017 | CD | Rumba, afropop
 Cheb Mami | Meli Meli | 1998 | DZ | Raï
@@ -713,5 +709,4 @@ NewJeans | Get Up | 2023 | KR | K-pop
 Jatin-Lalit | Dilwale Dulhania Le Jayenge | 1995 | IN | Banda sonora
 Varios artistas | Aashiqui 2 | 2013 | IN | Banda sonora
 Diljit Dosanjh | G.O.A.T. | 2020 | IN | Pop panyabí
-Atif Aslam | Jal Pari | 2004 | PK | Pop rock
 Yuna | Chapters | 2016 | MY | R&B

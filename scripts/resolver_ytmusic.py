@@ -77,7 +77,7 @@ def puntuar(album, r):
             puntos = 100 if titulo == titulo_completo else 80
         elif rt and titulo and rt.startswith(titulo + " ") and not OTRA_EDICION.search(rt[len(titulo):]):
             puntos = 70
-        elif len(rt) >= 6 and titulo.startswith(rt + " "):
+        elif len(rt) >= 6 and len(rt) >= 0.5 * len(titulo) and titulo.startswith(rt + " "):
             puntos = 70
         elif len(titulo) >= 8 and difflib.SequenceMatcher(None, rt, titulo).ratio() >= 0.88:
             puntos = 65  # casi igual: abreviaturas, grafías distintas
@@ -206,7 +206,7 @@ def main():
     ENLACES.write_text(json.dumps(enlaces, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     sin = [k for k in sorted(vigentes) if not (enlaces.get(k) or {}).get("ytmusic")]
-    dudosos = [k for k, v in enlaces.items() if v.get("ytmusic") and v.get("puntos", 100) < 70 and not v.get("manual")]
+    dudosos = [k for k, v in enlaces.items() if v.get("ytmusic") and v.get("puntos", 100) < 90 and not v.get("manual")]
     lineas = ["# Discos sin enlace directo a YouTube Music (siguen con el botón de búsqueda)"]
     for k in sin:
         lineas.append(k.replace("|", " — "))
