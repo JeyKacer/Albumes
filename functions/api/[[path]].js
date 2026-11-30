@@ -178,6 +178,18 @@ const assignmentOut = (a) =>
   a && { id: a.id, day: a.day, rating: stars(a.rating), review: a.review || '', skipped: !!a.skipped, done: a.rating != null || !!a.skipped };
 
 // ───────── álbum del día
+// Sortea un disco entre los que cumplen `condicion`, evitando repetir la región del disco anterior.
+// Si no queda ninguno de otra región, evita al menos repetir país; si tampoco, sortea sin restricción.
+async function sortear(DB, condicion, id, previo) {
+  const niveles = previo ? [[' AND region <> ?2', previo.region], [' AND code <> ?2', previo.code], ['', null]] : [['', null]];
+  for (const [extra, valor] of niveles) {
+    const stmt = DB.prepare(`SELECT id FROM albums WHERE activo = 1 AND ${condicion}${extra} ORDER BY RANDOM() LIMIT 1`);
+    const pick = await (valor == null ? stmt.bind(id) : stmt.bind(id, valor)).first();
+    if (pick) return pick;
+  }
+  return null;
+}
+
 async function ensureToday(request, env, user) {
   const DB = env.DB;
   const group = user.group_id ? await DB.prepare('SELECT * FROM groups WHERE id = ?').bind(user.group_id).first() : null;
@@ -188,18 +200,15 @@ async function ensureToday(request, env, user) {
     let gd = await DB.prepare('SELECT album_id FROM group_days WHERE group_id = ? AND day = ?').bind(group.id, day).first();
     if (!gd) {
       // Un álbum que nadie del grupo haya recibido todavía; si no queda ninguno, uno que el grupo no haya compartido.
+      const previo = await DB.prepare(
+        'SELECT al.region, al.code FROM group_days gd JOIN albums al ON al.id = gd.album_id WHERE gd.group_id = ? ORDER BY gd.day DESC LIMIT 1'
+      )
+        .bind(group.id)
+        .first();
+      const sinCompartir = 'id NOT IN (SELECT album_id FROM group_days WHERE group_id = ?1)';
       const pick =
-        (await DB.prepare(
-          `SELECT id FROM albums
-           WHERE activo = 1 AND id NOT IN (SELECT album_id FROM assignments WHERE user_id IN (SELECT id FROM users WHERE group_id = ?1))
-             AND id NOT IN (SELECT album_id FROM group_days WHERE group_id = ?1)
-           ORDER BY RANDOM() LIMIT 1`
-        )
-          .bind(group.id)
-          .first()) ||
-        (await DB.prepare(`SELECT id FROM albums WHERE activo = 1 AND id NOT IN (SELECT album_id FROM group_days WHERE group_id = ?) ORDER BY RANDOM() LIMIT 1`)
-          .bind(group.id)
-          .first());
+        (await sortear(DB, `id NOT IN (SELECT album_id FROM assignments WHERE user_id IN (SELECT id FROM users WHERE group_id = ?1)) AND ${sinCompartir}`, group.id, previo)) ||
+        (await sortear(DB, sinCompartir, group.id, previo));
       if (!pick) return { day, group, finished: true };
       await DB.prepare('INSERT OR IGNORE INTO group_days (group_id, day, album_id) VALUES (?, ?, ?)').bind(group.id, day, pick.id).run();
       gd = await DB.prepare('SELECT album_id FROM group_days WHERE group_id = ? AND day = ?').bind(group.id, day).first();
@@ -214,11 +223,12 @@ async function ensureToday(request, env, user) {
       .first();
     if (existing) albumId = existing.album_id;
     else {
-      const pick = await DB.prepare(
-        `SELECT id FROM albums WHERE activo = 1 AND id NOT IN (SELECT album_id FROM assignments WHERE user_id = ?) ORDER BY RANDOM() LIMIT 1`
+      const previo = await DB.prepare(
+        'SELECT al.region, al.code FROM assignments a JOIN albums al ON al.id = a.album_id WHERE a.user_id = ? ORDER BY a.day DESC, a.id DESC LIMIT 1'
       )
         .bind(user.id)
         .first();
+      const pick = await sortear(DB, 'id NOT IN (SELECT album_id FROM assignments WHERE user_id = ?1)', user.id, previo);
       if (!pick) return { day, group, finished: true };
       albumId = pick.id;
       await DB.prepare('INSERT OR IGNORE INTO assignments (user_id, album_id, day) VALUES (?, ?, ?)').bind(user.id, albumId, day).run();
