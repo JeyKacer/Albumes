@@ -10,6 +10,7 @@ probar los que quedaron sin resolver. Usa ytmusicapi (librería no oficial, sin 
 
 Para fijar un disco a mano, editá su entrada en enlaces.json y agregale "manual": true.
 """
+import difflib
 import json
 import re
 import sys
@@ -22,6 +23,7 @@ CATALOGO = RAIZ / "data" / "albums.txt"
 ENLACES = RAIZ / "data" / "enlaces.json"
 PENDIENTES = RAIZ / "data" / "enlaces-pendientes.txt"
 VARIOS = "Varios artistas"
+VERSION = 2  # al mejorar el emparejador se sube, y los discos sin resolver se vuelven a buscar
 
 
 def norm(s):
@@ -47,7 +49,8 @@ OTRA_EDICION = re.compile(r"\d|\b(vol|volume|pt|part|live|vivo|remix|ii|iii)\b")
 
 def puntuar(album, r):
     """Devuelve un puntaje (0 = no corresponde) para un resultado de búsqueda de álbumes."""
-    if r.get("resultType") != "album" or (r.get("type") or "Album") not in ("Album", "Álbum"):
+    tipo = r.get("type") or "Album"
+    if r.get("resultType") != "album" or tipo not in ("Album", "Álbum", "EP"):
         return 0
     varios = album["artist"] == VARIOS
     artista = norm(artista_principal(album["artist"]))
@@ -74,6 +77,8 @@ def puntuar(album, r):
             puntos = 70
         elif len(rt) >= 6 and titulo.startswith(rt + " "):
             puntos = 70
+        elif len(titulo) >= 8 and difflib.SequenceMatcher(None, rt, titulo).ratio() >= 0.88:
+            puntos = 65  # casi igual: abreviaturas, grafías distintas
         elif not varios and anio == album["year"] and otra_escritura(nombre):
             puntos = 50  # mismo artista y año, título en su escritura original
     elif rt and rt == titulo and anio == album["year"] and len(titulo) >= 8:
@@ -82,6 +87,8 @@ def puntuar(album, r):
         return 0
     if anio == album["year"]:
         puntos += 10
+    if tipo == "EP":
+        puntos -= 5
     return puntos
 
 
@@ -122,7 +129,8 @@ def main():
     por_resolver = []
     for a in albums:
         actual = enlaces.get(f'{a["artist"]}|{a["title"]}')
-        if actual is None or (reintentar and not actual.get("ytmusic") and not actual.get("manual")):
+        sin_resolver = actual is not None and not actual.get("ytmusic") and not actual.get("manual")
+        if actual is None or (sin_resolver and (reintentar or actual.get("version") != VERSION)):
             por_resolver.append(a)
     print(f"{len(albums)} discos en el catálogo, {len(por_resolver)} por resolver")
 
@@ -135,7 +143,7 @@ def main():
             clave = f'{a["artist"]}|{a["title"]}'
             varios = a["artist"] == VARIOS
             consultas = [a["title"]] if varios else [f'{a["artist"]} {a["title"]}', a["title"]]
-            hallado, puntos, fallo = None, 0, False
+            hallado, puntos, fallo, vistos = None, 0, False, []
             for q in consultas:
                 try:
                     resultados = yt.search(q, filter="albums", limit=10)
@@ -146,6 +154,7 @@ def main():
                     errores_seguidos += 1
                     break
                 hallado, puntos = elegir(a, resultados)
+                vistos += [x for x in resultados or [] if x.get("resultType") == "album"][:3]
                 time.sleep(0.4)
                 if hallado:
                     break
@@ -169,7 +178,17 @@ def main():
                     "puntos": puntos,
                 }
             else:
-                enlaces[clave] = {"ytmusic": None, "cover": None}
+                # Se anotan los primeros resultados para poder elegir uno a mano.
+                candidatos = []
+                for x in vistos[:4]:
+                    nombres = ", ".join(n.get("name", "") for n in x.get("artists") or [])
+                    destino = (
+                        f'https://music.youtube.com/playlist?list={x["playlistId"]}'
+                        if x.get("playlistId")
+                        else f'https://music.youtube.com/browse/{x.get("browseId")}'
+                    )
+                    candidatos.append({"disco": f'{nombres} — {x.get("title")} ({x.get("year")}, {x.get("type")})', "ytmusic": destino, "cover": tapa(x)})
+                enlaces[clave] = {"ytmusic": None, "cover": None, "version": VERSION, "candidatos": candidatos}
             if i % 25 == 0:
                 print(f"  {i}/{len(por_resolver)}")
 
@@ -181,7 +200,10 @@ def main():
     sin = [k for k in sorted(vigentes) if not (enlaces.get(k) or {}).get("ytmusic")]
     dudosos = [k for k, v in enlaces.items() if v.get("ytmusic") and v.get("puntos", 100) < 70 and not v.get("manual")]
     lineas = ["# Discos sin enlace directo a YouTube Music (siguen con el botón de búsqueda)"]
-    lineas += [k.replace("|", " — ") for k in sin]
+    for k in sin:
+        lineas.append(k.replace("|", " — "))
+        for c in (enlaces.get(k) or {}).get("candidatos") or []:
+            lineas.append(f'    ¿{c["disco"]}?  {c["ytmusic"]}')
     lineas += ["", "# Coincidencias dudosas (conviene revisarlas)"]
     lineas += [f'{k.replace("|", " — ")}  →  {enlaces[k]["encontrado"]}' for k in dudosos]
     PENDIENTES.write_text("\n".join(lineas) + "\n", encoding="utf-8")
