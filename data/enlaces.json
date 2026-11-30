@@ -1,4 +1,10 @@
 {
+ "2Pac|All Eyez on Me": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kncRLJuxDsO1_nh_xSEkUCEYguyHljIgY",
+  "cover": "https://yt3.googleusercontent.com/dMs3GlkzGLi3B1b0KPUs825Q9CP52nVuA50UTCpsQ9QYRukzNFFVXjdUvvewymCJSZcSrdlylomGIqcv6A=w600-h600-l90-rj",
+  "encontrado": "2Pac — All Eyez On Me (1996)",
+  "puntos": 110
+ },
  "A.R. Rahman|Dil Se..": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kFgnEjvZqM4q0mXJaaADnVKhbwd6YrwKQ",
   "cover": "https://yt3.googleusercontent.com/v7Br4lthj6D_nb9OnUdMnOjGRIU4Q6uimuLW-zI24i3frQnQwaOGGFlonfSaFuw_KLuCs71sjVFueiJZ=w600-h600-l90-rj",
@@ -23,6 +29,24 @@
   "encontrado": "AC/DC — Back In Black (1980)",
   "puntos": 110
  },
+ "Ace of Base|Happy Nation": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nv2d6Zd4g1QZofYsoOoh2lyf2wYPZalV8",
+  "cover": "https://yt3.googleusercontent.com/Sxr_shSClGnXTqgmNMQG5KCvC3YWNwduInrEBj_D9jS1LlciHIw6Xdib3EPtTBdJtulxELq8wwGYeBcfEQ=w600-h600-l90-rj",
+  "encontrado": "Ace of Base — Happy Nation (1992)",
+  "puntos": 110
+ },
+ "Adele|21": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lT9WWb7WZ6MOzwNkItv6Azu835h17W_L0",
+  "cover": "https://yt3.googleusercontent.com/uW_tkmfAQ88AINvZLR-yjUeVlzZZdyifmXZaHHcaQVDpur61duSbBjQJYTJQuansxbuEA06WhU4SlG-Z=w600-h600-l90-rj",
+  "encontrado": "Adele — 21 (2011)",
+  "puntos": 110
+ },
+ "Adriano Celentano|Io non so parlar d'amore": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nx_1kgWv8fJZLzFnQi1AnktTlolJwCZRs",
+  "cover": "https://yt3.googleusercontent.com/rM8XUQ7M0rNRF0n40e_d8pVfHxndAkWPJEpJQAKQBHRipRnCrPqf4OgH9vw1euENPK5Clhq__8yVtYM=w600-h600-s-l90-rj",
+  "encontrado": "Adriano Celentano — Io Non So Parlare D'Amore (1991)",
+  "puntos": 65
+ },
  "Air|Moon Safari": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_muokP2ArFXF_yuj0Qnh_5_QmfFMpwqFj4",
   "cover": "https://yt3.googleusercontent.com/GbtZ6InBeRdppVAv_3takY9nrheSbhRJeOaFuKXLzyO7HtS7zEA5SOUf55tOSd3GVo7dDBsY8XmwZfIPEw=w600-h600-l90-rj",
@@ -41,10 +65,22 @@
   "encontrado": "Alain Bashung — Fantaisie Militaire (1998)",
   "puntos": 110
  },
+ "Alanis Morissette|Jagged Little Pill": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nUHX6Lu5uwuRRy7RCPJNU47AqInJnhR1Y",
+  "cover": "https://yt3.googleusercontent.com/pNg-ZQ3HfDB_MZ7fpE1cGSUs6ZUdnxBO0HLMn5xFvvHefKctcL26V6dfqo-KrULYZNkU3gSIIQjRTXAw=w600-h600-l90-rj",
+  "encontrado": "Alanis Morissette — Jagged Little Pill (2007)",
+  "puntos": 100
+ },
  "Aldemaro Romero|Dinner in Caracas": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l4n_UQ91p19WKGasNDKEG96h9CHi7LjI8",
   "cover": "https://yt3.googleusercontent.com/4Ms8Adoc5vMfYpkkv5PR_7hU2e6j9gyGxQwwfcYcmwb55t1W_0aqMky1XCFZTl-eHenQvUKvQJGZR0_p=w600-h600-l90-rj",
   "encontrado": "Aldemaro Romero — Dinner In Caracas (2016)",
+  "puntos": 100
+ },
+ "Alejandro Sanz|Más": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nLwJvwz8T6X-6Mlr1PT0EH6N6H-Uh-twM",
+  "cover": "https://yt3.googleusercontent.com/DJUmvDDGLVoELMUZxWOgtfjxXzYEQXa5laflvuH9iu-QRd82XQcnl4Y_DbZCQKbASFKLM7kf_WxDMW0O=w600-h600-s-l90-rj",
+  "encontrado": "Alejandro Sanz — Más (2004)",
   "puntos": 100
  },
  "Alfredo Zitarrosa|Guitarra negra": {
@@ -89,6 +125,12 @@
   "encontrado": "Alpha Blondy — Jerusalem (2010 Remastered Edition) (1986)",
   "puntos": 110
  },
+ "Alphaville|Forever Young": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nGDdSzOs4PuIhPzoo6ZwN0KqE4bMhiQKM",
+  "cover": "https://yt3.googleusercontent.com/Ql3X3vXWd5Hhk3LQ0CMh5twL_jPjQUQG9-FfhVvE63FFtMezCqLDRYv-25AjmH5ilKg1HELyMidepgLv=w600-h600-s-l90-rj",
+  "encontrado": "Alphaville — Forever Young (2005)",
+  "puntos": 100
+ },
  "Altın Gün|Gece": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lW-ZIttowf1zUmqM0ESIQguADNlJTJoJM",
   "cover": "https://yt3.googleusercontent.com/V-_XFHz7OW-KRMUREWV-idvWY0vnQqnUcajaBAS7L_tvQij12E3nNA3hoMepATmH7pydJfaT42Q9jZ1t0w=w600-h600-l90-rj",
@@ -99,6 +141,12 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mZRY-bNBCt0saYogYJLuCQiawlQFhuLSM",
   "cover": "https://yt3.googleusercontent.com/zqheQtltA0a3rxlrPVO8eonSBFy0042CGP_5Cmjm6nsAqk5MlEYi8R1oKvZTg3APpMRV8b8Xsl6PtzE=w600-h600-l90-rj",
   "encontrado": "Amadou & Mariam — Dimanche a Bamako (2004)",
+  "puntos": 110
+ },
+ "Amaral|Estrella de mar": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mCBt307uiFvakjPGg_KK55NLZt_McfTDo",
+  "cover": "https://yt3.googleusercontent.com/P0FDtFwBRZMEKU6spccZWU2ISLzfYflvsbu7d1WBeE43zMchYxlcxc4UTDeSO3wFXSAUPT6hZXOt-KYK=w600-h600-l90-rj",
+  "encontrado": "Amaral — Estrella De Mar (2002)",
   "puntos": 110
  },
  "Amr Diab|Nour El Ain": {
@@ -131,16 +179,34 @@
   "encontrado": "Ananda Shankar — Ananda Shankar (US Internet Release) (2005)",
   "puntos": 100
  },
+ "Andrea Bocelli|Romanza": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_krlKKlQAoeZpirltroZXsgptumcH5aY4w",
+  "cover": "https://yt3.googleusercontent.com/m0ElAAXe4x2lCUFgB3D7lmNc3E3Q9CQ6q-_YUlJ7Jx6UZOOcKCGWP-ZFHCfnUE7qbyBl-oqRI1NWvfyA=w600-h600-l90-rj",
+  "encontrado": "Andrea Bocelli — Romanza (20th Anniversary Edition / Deluxe) (2016)",
+  "puntos": 100
+ },
  "Andrés Calamaro|Alta suciedad": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kyMV9jYZ7zQ2dLU959KgA7qhVFc8Td5dc",
   "cover": "https://yt3.googleusercontent.com/kJr6sk_R2ByfWw1tPx2F09CjBPFUWPgxh6QfJT4QixvePvs7IBXobWQphl-jgpPqM2hNu5d6NfKVFUdr9Q=w600-h600-l90-rj",
   "encontrado": "Andres Calamaro — Alta Suciedad (1999)",
   "puntos": 100
  },
+ "Angèle|Brol": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m2EqzzzYlxsAoepm9PwmCGHBJCKxDC4ao",
+  "cover": "https://yt3.googleusercontent.com/UoTulZ2b5R5v1R440xZjo177M6a5uJ289j9IFywB7xAdMCr_gGj3tSIsdshPnEhtC6HO8TJ0ta7CNMrl=w600-h600-l90-rj",
+  "encontrado": "Angèle — Brol (2018)",
+  "puntos": 110
+ },
  "Angélique Kidjo|Logozo": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mbjl4gR_MBN0wN391EM4SaZczi_2fAcQ8",
   "cover": "https://yt3.googleusercontent.com/rb26FnzORCerXn3mCeJbwuduMdKnIOSvHbweou-mn9a7OuDyOROPA8Fw1KeBACrzupUxqtR8JcSxEtY=w600-h600-s-l90-rj",
   "encontrado": "Angelique Kidjo — Logozo (1991)",
+  "puntos": 110
+ },
+ "Anitta|Versions of Me": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kMtWV_id0MOr-Z2wR03dGRGaK3QJokKdc",
+  "cover": "https://yt3.googleusercontent.com/t9KvjAT1oKxIK_esQH85lcSMOoeLgCPgCL94YD8Zcyb2D3OF3ZFkx8szINivP3jHI6fGTPEuSSYt3sCa=w600-h600-l90-rj",
+  "encontrado": "Anitta — Versions of Me (2022)",
   "puntos": 110
  },
  "Anouar Brahem|Le Pas du chat noir": {
@@ -167,10 +233,22 @@
   "encontrado": "Aphrodite's Child — 666 (The Apocalypse Of John, 13/18) (Deluxe) (1972)",
   "puntos": 110
  },
+ "Aqua|Aquarium": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nIK0Ex6BFtpyLDMtO8uMbLpISLokydnjA",
+  "cover": "https://yt3.googleusercontent.com/VpZaqU-H7bd6oxLMyBVx93WvLtSdbYRgKABBAeZ8JkkcwCgNoA5Nm5WUWPsSfsnfY-_dTisEloaLVY7i9g=w600-h600-l90-rj",
+  "encontrado": "Aqua — Aquarium (1997)",
+  "puntos": 110
+ },
  "Arcade Fire|Funeral": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kgTx7OqYHdAUqtSx7Sva6Klwwf2vaQAxY",
   "cover": "https://yt3.googleusercontent.com/GWqZ2EW2bqMolKoX43ETfrYvjbpvEKvj-BPFXpHtjs41KR-36SyJ3EjcYfmh4Snli9v8Nb20HTA0ohs=w600-h600-l90-rj",
   "encontrado": "Arcade Fire — Funeral (2004)",
+  "puntos": 110
+ },
+ "Arctic Monkeys|AM": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nw2f8Y7rbxFKNaDHwD7LRi0nvPNcT_bB8",
+  "cover": "https://yt3.googleusercontent.com/7a03Ybk8vbe8c4dl4E8l77Y4e9aEWjQvTfOAdLdXxsnjZ57gYQ8FsKra9SgXAHT-jtiwuq6lukCfbRKL=w600-h600-l90-rj",
+  "encontrado": "Arctic Monkeys — AM (2013)",
   "puntos": 110
  },
  "Area|Arbeit macht frei": {
@@ -233,10 +311,81 @@
   "encontrado": "Aterciopelados — La Pipa de la Paz (30th Year Anniversary Remastered) (2026)",
   "puntos": 100
  },
+ "Atif Aslam|Jal Pari": {
+  "ytmusic": null,
+  "cover": null,
+  "version": 4,
+  "candidatos": [
+   {
+    "disco": "Various Artists — Doorie (2006, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nglyPvCf-JtG_gyi2AQ6fg_fnDPHHhq30",
+    "cover": "https://yt3.googleusercontent.com/VuAhNWvcC8T0ogKTnsLwtfxGMzCJYfkjPWEID-jB_gLxSRW4ORlTIUHucyKRJ9ImwPIdH-SJgYczkptO=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Atif Aslam — Jal Pari (2004, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lWqNfA9YopvImhIYyc_ImkfkTK6NCe-m8",
+    "cover": "https://yt3.googleusercontent.com/PN7r6RFf7uSISfxxTHVOae6lvrwBCa2-qUZ2Yqo4CdN1U4-1eoWx18Gly5_xFo3tw4FAlzLoqifjPssK=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Jal Band — Aadat (2018, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l44PyuzuIHmnmUy1WdQdeMgDrADkPDDYM",
+    "cover": "https://yt3.googleusercontent.com/6K9hamQbq0Xdb4_n94RewjFDAAsX5t0HZpjLDcqAD-LsgenzcSwMF0b96DA38_MlsHrcJFIsE2ela5bM=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Atif Aslam — Meri Kahani (2008, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k_3V5v0rYwWrP6QbttK1e3GqrLYF5iUz4",
+    "cover": "https://yt3.googleusercontent.com/EIictVRwtS7qwPHykxJnZgKE3gNxogAIJHeEJprVj220Rlz0ZR_Ldp8a9DF58pS9Nnf2zlDqSfCHbF3w=w600-h600-l90-rj"
+   },
+   {
+    "disco": "LovEra Music — Jal Pari (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_no0p0o_QJIjjg9y2Ru1BcYn_dke-s5_GQ",
+    "cover": "https://yt3.googleusercontent.com/tX80Ffr9f3rTtSFUSzUg-zpMVtSh2A2Heaba1hCZf8gRDrn-bBD0TN8OrM7_EUBI2kGnsGAuF7HX14rN=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Ajaay Ranaa — Jal Pari (2025, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nsCTPTmKg1BkF622wp_6VqMxT99Eso0k0",
+    "cover": "https://yt3.googleusercontent.com/keay_6Pks6Ln3bIpkLHEZfxziIjPkV6lPN3zIkCM7ZmQBwDPNuj6c8sSPWM2x6u71Zsi_BUXexhvfHtPOg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Kavi Rehmat — Jal Pari Lagi (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nBhzabOxULOMZIHReVd-sqBVsoXI1WTVo",
+    "cover": "https://yt3.googleusercontent.com/ZQZt7uYv74xNnXt6-beE72t0xzF2TXAPYdeB4TLGo-_3U9D-DugKuT8Q50uW0T437ckh1c1gfiLBwqw83g=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Chhotelal Oraon — Jal Pari Akhe Guiya (2025, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mq8wTkgiuV0DPfaY6nQLCY-H7q0pveuKc",
+    "cover": "https://yt3.googleusercontent.com/aE6UzlGO-qg7bJPYe82m8-SJkubHcxf0IewMhGVIM9MVPeKXlC4xgnsUHHQ0ZfdE87m06VrPXA1Y_mMQ=w600-h600-l90-rj"
+   }
+  ]
+ },
  "Augustus Pablo|King Tubbys Meets Rockers Uptown": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kPi9atF_GVwuVPAQ51UymVbPd7ODcw3jE",
   "cover": "https://yt3.googleusercontent.com/3YBTpDUj1IPwxD5acE_6TCzgoWz1vf6m3PpTdcG2tjVeVoRGwmSZlru06jOXVdRidzuKrMhuptfH3qA=w600-h600-l90-rj",
   "encontrado": "Augustus Pablo — King Tubbys Meets Rockers Uptown (1976)",
+  "puntos": 110
+ },
+ "Aurora|All My Demons Greeting Me as a Friend": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mjTPg3Jm3CM9cNVUF-Lt5Fjt3EmEiyFno",
+  "cover": "https://yt3.googleusercontent.com/C1ZD0lor1aGWmvoCzqeZImyDDDYwUVTkEv7eIBJBRvMGxNuTvTaxC_TPnVyFdnQRe1ulWA05_1PYz0yCtQ=w600-h600-l90-rj",
+  "encontrado": "AURORA — All My Demons Greeting Me as a Friend (2016)",
+  "puntos": 110
+ },
+ "Avicii|True": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kR-piDyx0Z-biqKgyeuCiepEJwGz5Oqyw",
+  "cover": "https://yt3.googleusercontent.com/XincHWEjkXhpbavoQEHWRbTcVdvHsujjr7OAw-73KUCILFgjLdevPW8vkoaRMibnwkTtGWkEDyKbuNeK=w600-h600-l90-rj",
+  "encontrado": "Avicii — True (Bonus Edition) (2013)",
+  "puntos": 110
+ },
+ "Aya Nakamura|Nakamura": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mr0ox0cNZkaqeTDRXvI3qA9Ehrlv-z45A",
+  "cover": "https://yt3.googleusercontent.com/vGJ2slGT-YLgD7UEPpt6vxFmrIC8vgTMlN4acQw8NM_YmuASLfGYhUhp_WJk1YZ3oGAdgJA-EajxVmSLjA=w600-h600-l90-rj",
+  "encontrado": "Aya Nakamura — NAKAMURA (2018)",
+  "puntos": 110
+ },
+ "Ayra Starr|19 & Dangerous": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mVZvo_kcezDFdVX3GNDIq4H-JY-_hZ7II",
+  "cover": "https://yt3.googleusercontent.com/REL6Or6y7dOTgC2AtMTFuix-9Gjgc55lqztgfzu6SKCUgZsP7Dlyzu3u6jNKgyZmUJmywT0jS6GsGrqe7Q=w600-h600-l90-rj",
+  "encontrado": "Ayra Starr — 19 & Dangerous (2021)",
   "puntos": 110
  },
  "Ayub Ogada|En Mana Kuoyo": {
@@ -257,6 +406,24 @@
   "encontrado": "Aziza Mustafa Zadeh — Aziza Mustafa Zadeh (1991)",
   "puntos": 110
  },
+ "BABYMETAL|BABYMETAL": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_koEQrzIPQb0_LLpBs-XsbQ1OnCs_5OTRk",
+  "cover": "https://yt3.googleusercontent.com/6scaai6kM-7BxYsbMkxjNCNeFq8enS4BaFAB3Bky5EvospVP2boyOpy_kDfVO-pSL9n-y6X6iK5e5Sjg=w600-h600-l90-rj",
+  "encontrado": "BABYMETAL — BABYMETAL (2015)",
+  "puntos": 100
+ },
+ "BIGBANG|MADE": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mQ1Q4UNwjQutDcbn3AvBKt2lE5Z3aYU5c",
+  "cover": "https://yt3.googleusercontent.com/GA8_iuzoZfYlUP5QwE9RbQPYK-XJ7toop-O_4jfJjNJquw5Fq4LsCdyCZFZHSVg5fAGOuvQIwwPf-AA=w600-h600-l90-rj",
+  "encontrado": "BIGBANG — MADE (2016)",
+  "puntos": 110
+ },
+ "BLACKPINK|THE ALBUM": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m1OQNnyJAlg50n3C_TywdGIbF7fki4PmA",
+  "cover": "https://yt3.googleusercontent.com/ZKINUFCtfMUKB4CH4wJcQyHi6-bmuHz2exRBV6SORUd96KsC1jo2nrDImg2zlLnvHgJPGBxreYVjunGycg=w600-h600-l90-rj",
+  "encontrado": "BLACKPINK — THE ALBUM (2020)",
+  "puntos": 110
+ },
  "BTS|Love Yourself: Tear": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lmg4BpXdKBNJbNhwOHM4XPlxxBaFbeZKU",
   "cover": "https://yt3.googleusercontent.com/2mPha-esvrCZDr3FTM__V2L1KUml5zeY-amtiYJSx5GafLGhw-9725mRA2NPprUXSse3dOuAphB2T4nzig=w600-h600-l90-rj",
@@ -268,6 +435,12 @@
   "cover": "https://yt3.googleusercontent.com/ngDgvIFvKCQahZf6s5WJ_mlB4MNra4jYvapnhCVIAcpO5-BQ2f88LlxMyNDpGZLPXBJtnUS1gysyszpI=w600-h600-l90-rj",
   "encontrado": "Baaba Maal, Mansour Seck — Djam Leelii: The Adventurers (1998)",
   "puntos": 70
+ },
+ "Babasónicos|Jessico": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lmu3nFAHUQv0YM6DLac_-bdVsfE0OWqlU",
+  "cover": "https://yt3.googleusercontent.com/XACIGatz27WkIcBfsL9taiRQWeRnckEj_XGhW2eGktzEE5VUvZzrUvmpkYsjxenTuxCxff3HbZ0sQ70=w600-h600-l90-rj",
+  "encontrado": "Babasónicos — Jessico (2001)",
+  "puntos": 110
  },
  "Bad Bunny|Un verano sin ti": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lPKZ-lFNR8-6kDNPm3zxJc6ipsS7ibrc0",
@@ -317,6 +490,12 @@
   "encontrado": "Bembeya Jazz National — Regard sur le passé (1999)",
   "puntos": 100
  },
+ "Bersuit Vergarabat|Libertinaje": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kXrFdn8UML00dHTiu9QZ3ZOT-8s4_pz5U",
+  "cover": "https://yt3.googleusercontent.com/KxoGo841rs8B2a_siA-HYbAIFf6c544C-NsbHq4iSRIpmDte27jZR7cIP1vkuOLMu-CXanL1EPKpPeR7=w600-h600-l90-rj",
+  "encontrado": "Bersuit Vergarabat — Libertinaje (1998)",
+  "puntos": 110
+ },
  "Beyoncé|Lemonade": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n1nDgpbd8vbIVjM2c_gYPvyjEn8LiEeHc",
   "cover": "https://yt3.googleusercontent.com/CAhOO7wXdAj71wilHYNJSMxdX0rXxZ1NTiuDR2-bZ_lG1LIIgMRuwMmf95K2eXOd8uuXs_uO4N8uLCe0=w600-h600-l90-rj",
@@ -328,6 +507,12 @@
   "cover": "https://yt3.googleusercontent.com/Rcx5q69_k2350cAxADhLf-KeFuCr0FLPuRgr19VvUqjxv5iw2Wj-eq2ne2N4a4HySAB82e0Yc0-Kusk8DA=w600-h600-l90-rj",
   "encontrado": "Bijelo Dugme — Bitanga i princeza (Mix 2024) (2024)",
   "puntos": 100
+ },
+ "Billie Eilish|When We All Fall Asleep, Where Do We Go?": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mHeA8ArGIJHCD7nReACfktWaKz_ogNTlA",
+  "cover": "https://yt3.googleusercontent.com/RG92soY11tCRckJuiLvwUF0YACEyBcC4m-GUre3ffB6afsGiRGJw1n-8CWtHkC7Q049HmyfU4aPGNtQ=w600-h600-l90-rj",
+  "encontrado": "Billie Eilish — WHEN WE ALL FALL ASLEEP, WHERE DO WE GO? (2019)",
+  "puntos": 110
  },
  "Björk|Homogenic": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lwZbgP9BYXcXk92sPpytKiofmdvUcmd4s",
@@ -383,6 +568,12 @@
   "encontrado": "Bombino — Nomad (2013)",
   "puntos": 110
  },
+ "Boney M.|Nightflight to Venus": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k2VWOu3uFL8heLwbaxjNfqb8M37ernz5E",
+  "cover": "https://yt3.googleusercontent.com/QYCKdYb-q1OmjBjH3w-HhtA9--j8JtkIUfrE3G4-5tBmQKFr0gEgMaeiCkJ5Xh19IAX1fThIYhiFHPQ=w600-h600-s-l90-rj",
+  "encontrado": "Boney M. — Nightflight to Venus (2007)",
+  "puntos": 100
+ },
  "Bonga|Angola 72": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mX9jqYklBUMpA93ibn2dIzSZqec_fsdjc",
   "cover": "https://yt3.googleusercontent.com/s2jnGQFKjre93qOAMvREM22wMOswDLh01s9ij4XkkKtI_De6pOH4vmxDYEL9ahWNj23bn1sRjzPpE5Wp8g=w600-h600-l90-rj",
@@ -406,6 +597,12 @@
   "cover": "https://yt3.googleusercontent.com/JLyFoGImEvx8LcTWd1ukAPfcYJ_COUH6PgqMIDs6RdWNV_lZ7C7zpWX3zi6I9IOh8hyW7-KBMCbmgaGK=w600-h600-l90-rj",
   "encontrado": "Brigitte Fontaine — Comme à la radio (2026)",
   "puntos": 100
+ },
+ "Bruce Springsteen|Born to Run": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mSOhVYfA4mGwMGSRP_OIh3B7yQXu8I0b0",
+  "cover": "https://yt3.googleusercontent.com/8aK3INgtq69MvZFQ8wO9sFsMFkKFpFT1BJSbgBhUTYdfRuGbo57e2mNMVl_vue3BTS-TSlDn7IhTQa8=w600-h600-l90-rj",
+  "encontrado": "Bruce Springsteen — Born To Run (1975)",
+  "puntos": 110
  },
  "Buena Vista Social Club|Buena Vista Social Club": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mVkrPqX7FdfhLfatFUF438DYPqPUfanrA",
@@ -527,6 +724,12 @@
   "encontrado": "CASIOPEA — MINT JAMS(Live) (1982)",
   "puntos": 110
  },
+ "Cazuza|Ideologia": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_npEaMV2pajMgBNdxs75MKS3FxUcr2CN1I",
+  "cover": "https://yt3.googleusercontent.com/8uMu9tQh6598-agyHQ_LL-PNJ5KAJKCQ_GzbGWsy8oeToDVImpuH1KA4ZjeobPZmt7xuQoJKfmhX_bUt=w600-h600-s-l90-rj",
+  "encontrado": "Cazuza — Ideologia (1988)",
+  "puntos": 110
+ },
  "Celia Cruz|Son con guaguancó": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mJ1LX51v7pl-DbRIcIbxGOv9WoBczIecQ",
   "cover": "https://yt3.googleusercontent.com/IVBPpyI1XlysTiEeZ6lUAIJHXCczFtzbhEOYI0kqG4so9d7N0xAl_k3UwR817z-JbbGq-9U0zXICy40=w600-h600-l90-rj",
@@ -557,11 +760,23 @@
   "encontrado": "Charanjit Singh — Ten Ragas To A Disco Beat (2004, Album)",
   "manual": true
  },
+ "Charles Aznavour|La Bohème": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mOc1th972qKWclHh98LPE58fSjzjTeLuo",
+  "cover": "https://yt3.googleusercontent.com/dbto0p6rC2gnYi-TpdLJIYQqE1ZLDBISp0aOFkbFRru-TnFCXOHfMZM-wfmXh5_00nbfZMgyvj6xQ7M=w600-h600-l90-rj",
+  "encontrado": "Charles Aznavour — La bohème (1966)",
+  "puntos": 110
+ },
  "Charly García|Clics modernos": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lykK9GSjkJBFHK-_KU-brjzofAMY0DqiE",
   "cover": "https://yt3.googleusercontent.com/KZ1g09vcdPljsD2RnXib3zdJIMfhhu4-0XmmIUbiG6F5bBEZWGJkpMmK-gTEUdyh2bEO9ijeuoQkVZmxvg=w600-h600-l90-rj",
   "encontrado": "Charly García — Clics Modernos (1983)",
   "puntos": 110
+ },
+ "Cheb Mami|Meli Meli": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l20bSlO2bUldOaa7oPxiqGExBiLS7xy2o",
+  "cover": "https://yt3.googleusercontent.com/kW2HDJVvHxCWr4RPPmsVyj0iba6dQ2c4_HnRfYo3K_FKwKoWukqdH-Et0tOkUuDdq_z8reMxctcoTG8l=w600-h600-l90-rj",
+  "encontrado": "Cheb Mami — meli meli (1999)",
+  "puntos": 100
  },
  "Cheikh Lô|Né la thiass": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l5Lmv55wcFXujzhSn5SfIcSO20ynyoOX8",
@@ -599,6 +814,24 @@
   "encontrado": "Chrisye — Badai Pasti Berlalu (1999)",
   "puntos": 100
  },
+ "Coldplay|A Rush of Blood to the Head": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l3yCl4IOFKJ4vpj2jl6_gL3gZQOJPVP3w",
+  "cover": "https://yt3.googleusercontent.com/-5tnsyG-BDCZj2gipRW710kLtHWPDVmlvt2BMwJ4StWqrfMxRUYvLsirYPClRDg1qnDU3avAgVn66eS20A=w600-h600-l90-rj",
+  "encontrado": "Coldplay — A Rush of Blood to the Head (2002)",
+  "puntos": 110
+ },
+ "Criolo|Nó na Orelha": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kXkBosWMxvYwLM9XqusiXQHvOB5d1Itb8",
+  "cover": "https://yt3.googleusercontent.com/GYg_03LtEmSxUy5klO8ROhSz7tmSWPc_fPsWwqhmaWmQf4azA1AJJUKqrZQ6URWrJeBams26EjzuxvY=w600-h600-l90-rj",
+  "encontrado": "Criolo — Nó na Orelha (2011)",
+  "puntos": 110
+ },
+ "Crowded House|Woodface": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nPJN2IDJ-AwcRBJ5xXMjcfkENEz-z_lco",
+  "cover": "https://yt3.googleusercontent.com/GTNqgIvQx2szu5yMc1ReBehP8I4oErbexFAQbPPQEC4X9X6PXrMykP1mrTiUP47RBkhUbbTHEYJ3489p=w600-h600-l90-rj",
+  "encontrado": "Crowded House — Woodface (1991)",
+  "puntos": 110
+ },
  "Cui Jian|Rock 'n' Roll on the New Long March": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kaM1fBOIrlnekDqA57Hu0qfjAjOzWGY4k",
   "cover": "https://yt3.googleusercontent.com/R-rhZeycquLA-SdozVcFfwERaVNUAIVfW81F7WYeyukOl-ITnZQouGGMjaxqvbFmYoX_fjD4j_M1-DcSjA=w600-h600-l90-rj",
@@ -609,6 +842,12 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mOB1FZkN3PmMttheutc6I9uokObgzZCoc",
   "cover": "https://yt3.googleusercontent.com/dKZK2exN7einKRCeewfFNv8JB2eTYUotZ-lCTBqgScn7HhfKT5MNb-rLmkysAuXy6mKWNvfIDgAp40ge=w600-h600-l90-rj",
   "encontrado": "Czesław Niemen — Enigmatic (1970)",
+  "puntos": 110
+ },
+ "Céline Dion|Falling into You": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kqnDj2ck0zeIm1B109wLq9KrwSEjCWRdI",
+  "cover": "https://yt3.googleusercontent.com/Eiluzg8aQku4doS78IcM_oAa7rn66ZiY_uNXegdObLu1FvQmK2jSEtqZYETZ_jHA9sN9aUhElwqXfyg=w600-h600-l90-rj",
+  "encontrado": "Céline Dion — Falling into You (1996)",
   "puntos": 110
  },
  "Daddy Yankee|Barrio fino": {
@@ -641,6 +880,71 @@
   "encontrado": "David Bowie — The Rise and Fall of Ziggy Stardust and the Spiders from Mars (2013)",
   "puntos": 100
  },
+ "David Guetta|One Love": {
+  "ytmusic": null,
+  "cover": null,
+  "version": 4,
+  "candidatos": [
+   {
+    "disco": "David Guetta — One More Love (2010, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kGKC-JXymaSR2giIaWbuQ-Y08FVSmxRgk",
+    "cover": "https://yt3.googleusercontent.com/ULmaL7rB1cpOs8H9Dcr6cg-w4WDo-M4zpWr156d1LmKn-9wRhCdBwxY5xhup_fj8tz9cKtM9FUruVcz9=w600-h600-l90-rj"
+   },
+   {
+    "disco": "David Guetta — One More Love (2010, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n4WxrLCdulmHPbGMi093dRgrHI6iGw4Pg",
+    "cover": "https://yt3.googleusercontent.com/JIiq36Sl6dt0MsbLi13LK0dqsO-_AZAXM1PjmvjKqSj3L0DIDuIYmdZKPj_wgru6jcwG86LknEDN8xK4=w600-h600-l90-rj"
+   },
+   {
+    "disco": "David Guetta — One Love (2009, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nZ9lWeWEVzYKqvoX9ERR9BlklWbC647wM",
+    "cover": "https://yt3.googleusercontent.com/lPKjCcNr-o-S4gjSa3_g85gcmy3ueqU1Uqs4KeKTD7hKuE13gL8L9Ebp2LsmyqcroF5M6Hts1f9P5x1N_g=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Shouse, David Guetta — Love Tonight (David Guetta Remix) (2021, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nb6cc9AmoMPNY24fyGn-0DAqJmXEAT_uU",
+    "cover": "https://yt3.googleusercontent.com/AKlLYJ2ezBAJ0qwoEsUpE8O7WXTRpKj6bSZ1p0rp8Th3YMXk3BE57_ZRBg-mxE6MqGHKc06y_JGwpiM=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Bob Marley, The Wailers — One Love (Original Motion Picture Soundtrack) (2024, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_muJblQ-8zc1ScnT48RL2c-PNVN83vmFKc",
+    "cover": "https://yt3.googleusercontent.com/5mmwumxA1t3rlEWNKtUwvwXy2Gg8Z0YSKj0D2uz4tIQ_x4MtRP8fQwLBPuFHmy3U6ikQo1LqJsN-Ztmv=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Blue — One Love (2003, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nTWqRriXtjAuf_4juZEvc8TRF5expM_kI",
+    "cover": "https://yt3.googleusercontent.com/34-blskZVEPSeyg1RneBZaLfxgmk7j0VtPTnmM6YZ86hgqzojbwgj7BVDcXvb4Q7bHXT0DuktxKDBy8=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Eliza vibe's — ONE LOVE IN MY LIFE (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ktxyKHwS7Fg_VhpJf5qKedHcqLqg9Skg4",
+    "cover": "https://yt3.googleusercontent.com/JdJd3L5_iSHz8zRiQwF0d4vn30f2nUdrT8PxyeFYA3WjA_zfY0fcBVXz1eGtUwNpKtjDUCJjx9wtB5Y=w600-h600-l90-rj"
+   },
+   {
+    "disco": "feqa style — One Love Too Many (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kMs9WzEq-B2gCrP4sAYSukjpsugTm598A",
+    "cover": "https://yt3.googleusercontent.com/r1rsfB0K2Lzs7TDti2e9959Tv_wPs-SV8jaRKnVEhcZUMKk2_dri_JYr33hn9jqo31ETqDOJ6r5ekLs=w600-h600-l90-rj"
+   }
+  ]
+ },
+ "Davido|A Good Time": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_loGHVmlYxnnXq4-kuvybSFulKBp4I28nY",
+  "cover": "https://yt3.googleusercontent.com/Zdldsdg9_DSrk5c7ghTmiPYKeU4hGikzhg2Euf_Nhkyzlv-GoEa-7TUHvxVEttEnoLwkfEQ-TkgTYWtt=w600-h600-l90-rj",
+  "encontrado": "Davido — A Good Time (2019)",
+  "puntos": 110
+ },
+ "Dawid Podsiadło|Małomiasteczkowy": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lVDcOS2vGKJxdNAMxFIsoR6SeaGwPZaJo",
+  "cover": "https://yt3.googleusercontent.com/a85-PhRp8QRfDwN9nXU995_brYIpRUG9rZwwmKUDWcByIcH8pbj4VzY4ZpI5GSflP4uqeLuRg5E7ty6rQw=w600-h600-l90-rj",
+  "encontrado": "Dawid Podsiadło — Małomiasteczkowy (2018)",
+  "puntos": 110
+ },
+ "Depeche Mode|Violator": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mb48avQCjHAcULhcoreHc9Fv1dam1yf68",
+  "cover": "https://yt3.googleusercontent.com/bsSRxmJCJIwelPkC9F_XfGNNEh5TVXvuxUCuwwig0S8Am1SbP917S1f8F7ksRfv67H2OsSpU1aLaiGoB=w600-h600-l90-rj",
+  "encontrado": "Depeche Mode — Violator (1990)",
+  "puntos": 110
+ },
  "Deulgukhwa|Deulgukhwa": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mRVqRoHShNmkpUfNH7u74CG4-TVbZx95E",
   "cover": "https://yt3.googleusercontent.com/n6Xt8DG-t_hmKYYPKGKTcI1S0L5fvOUnM_YVkyhca0yeXGzjtptiEUEUnaYEE6R-g2Lvnl_i7em4Xs1g=w600-h600-l90-rj",
@@ -652,6 +956,61 @@
   "cover": "https://yt3.googleusercontent.com/dYPdifWbX2Vk6YoDMg35LNa4PKjL49JTT_wjf45AtOzJ_TyKEmm00HiVlPttaQuY1ihFk0Kf0lOWdQI=w600-h600-l90-rj",
   "encontrado": "DAF — Alles ist Gut (feat. Deutsch Amerikanische Freundschaft) (1981)",
   "puntos": 50
+ },
+ "Diamond Platnumz|A Boy from Tandale": {
+  "ytmusic": null,
+  "cover": null,
+  "version": 4,
+  "candidatos": [
+   {
+    "disco": "TANASHA DONNA, DIAMOND PLATNUMZ — GERE (2022, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nLjzPRiCYKFYF-PUTsDnGz-qX2OTvi8D0",
+    "cover": "https://yt3.googleusercontent.com/tGSrJS-Ki1RNd9djgNN-zrgcx8XBhR92s3RWMzB_uo6cqrwKvfvsLGUCVldE5FY-oMde5SptzZJ7fv7P=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Diamond Platnumz — Kamwambie (2013, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lLt3DQymS4YJtsdNNcyINmWksOhplny0w",
+    "cover": "https://yt3.googleusercontent.com/Y71hkblxEJ76_GD06uAUYOfzgXJax2u3Htb2XEBSMfO5x6uNeyq4mlEMl08csjdREug7A8J1q6A9qvBP=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Diamond Platnumz — Bronze Boy (feat. Nay Choppa) (2020, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lynumfaF6WrRTmxUdxZWH5qIuomHCtna0",
+    "cover": "https://yt3.googleusercontent.com/iMN9uJ3sjzo96FR1Kcc-2KLqrBehQ-0NK4lOKvn5AdtfshslDQ3f8saAJeOELnXqw_XiWXMRtirBSogp=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Harmonize — Afro Bongo (2019, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mcGBRYhmOxYBZrsvZXGXnJSc2Hs2BEE6w",
+    "cover": "https://yt3.googleusercontent.com/V-SYl5ilL7R8UNExf_x80dS2euhz9onN0ICaBa2VkaGm-R530-CdoajzPbeJHM6Saz4fhi1a4niXMCA=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Sholo Mwamba — Tandale Panther (2023, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kbKKKpYj9mZM_7SvHgQ-bJXVvfX7Kd6VU",
+    "cover": "https://yt3.googleusercontent.com/IpJXohndrqDfBwn7gKFZaOaAe8G1_mgjAC84Trvp4fPnQrWJKjDjHyd8fshpkarDMXw2qDWnjPGX399S=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Dj Maphorisa, Xduppy — ROUGH DANCE (2025, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ldnIrgE-1ZB4B6OH5ZJJtFz0xHgzazM-M",
+    "cover": "https://yt3.googleusercontent.com/pXJ1pWM6NuWXD2a1ggsGK0po7Cx3pFBi0ZcA-DW7GZGodrMOC0mSex7prciDExPNX7dIj7xAE1Rm1zPT=w600-h600-l90-rj"
+   }
+  ]
+ },
+ "Die Toten Hosen|Opium fürs Volk": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nDpCsuFjn_0LuTFRA_YxliymuNU_Nxyyo",
+  "cover": "https://yt3.googleusercontent.com/psGFClkcefP5X_qDd1ETpSeaCh83QNbL6eTbFmXZeTewDpbAV1QoRJyiY2yrflVAcLmm-ItrAbrOmwM=w600-h600-l90-rj",
+  "encontrado": "Die Toten Hosen — Opium für's Volk (Deluxe-Edition mit Bonus-Tracks) (1996)",
+  "puntos": 75
+ },
+ "Die Ärzte|Die Bestie in Menschengestalt": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kqDr07RubZrSXz0HpYe54pCY77N3T0uDI",
+  "cover": "https://yt3.googleusercontent.com/Mkr7QABNCcgHG1izpWuvPlOcvOL6QLUFCPJwh603NZd7yd-k54UEF4QIeZZRNw6p0YT3Hs5BJTcW_qQg=w600-h600-l90-rj",
+  "encontrado": "Die Ärzte — Die Bestie in Menschengestalt (1993)",
+  "puntos": 110
+ },
+ "Diljit Dosanjh|G.O.A.T.": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kBBYBh2h1Vy0A93NHAU296nyQJjs2KfxY",
+  "cover": "https://yt3.googleusercontent.com/0qFbPaWYZjGP3eW8xeOx42S4nw38dU418iWaGc0W5F3a_It-7cXB880bOGH9me8N0T6pY07iD_3KHg5xJA=w600-h600-l90-rj",
+  "encontrado": "DILJIT DOSANJH — G.O.A.T. (2020)",
+  "puntos": 110
  },
  "Dillom|Post mortem": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mzRM6ZbtF8Dp_rItm2g5D-x7PEEpUEq7A",
@@ -665,11 +1024,23 @@
   "encontrado": "Khalifa Ould Eide, Dimi Mint Abba — Moorish Music from Mauritania (1990)",
   "puntos": 110
  },
+ "Dire Straits|Brothers in Arms": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mt-OahVphecbeYwXSUl4l5pd_pj6LYOgY",
+  "cover": "https://yt3.googleusercontent.com/V5W3bPMLXgVbrF6jFtf2p6uTJNSymoJN0xTj65tLPgCbniJ7CGxNn42WTCGVQZ8RHxPrBl_o9VZO8Ep0=w600-h600-l90-rj",
+  "encontrado": "Dire Straits — Brothers in Arms (1985)",
+  "puntos": 110
+ },
  "Divididos|La era de la boludez": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_krTxV9pl-PueLDFO84QtrNxyQphXkyGtE",
   "cover": "https://yt3.googleusercontent.com/2tcHToFu8LcVm7NuNPP0U3fc_8iO98-VZUf1NkdQoQ1NKredDS0iP52Yssv4vGzcesBVfRYf4NTWYWpy=w600-h600-l90-rj",
   "encontrado": "Divididos — La Era De La Boludez (2004)",
   "puntos": 100
+ },
+ "Djavan|Luz": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n4yxK-kOPph9TQzF8fNX80JXwZrbFlUJY",
+  "cover": "https://yt3.googleusercontent.com/1V43SlrI-cHJGryZ459tEv3YJ66GMHoalHEEaECWEIAgh6c4u7yg1kCLEUnR1_GqgNRv7U8uxbXg7UE-Cw=w600-h600-l90-rj",
+  "encontrado": "Djavan — Luz (1982)",
+  "puntos": 110
  },
  "Djivan Gasparyan|I Will Not Be Sad in This World": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lOI1LybQ7qUzICIHybMnqFLFPPN3yg35Y",
@@ -683,11 +1054,47 @@
   "encontrado": "Doe Maar — Skunk (2008)",
   "puntos": 100
  },
+ "Don Omar|The Last Don": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lEqA_JDURAofB4eq7XbeIDzKVjiO5Ri9A",
+  "cover": "https://yt3.googleusercontent.com/1YclMI3WM1bM5GAOtbYfazqjwyVs4KtzzFEE2tdFeow0uFxCoc4qnj3sCBvtNaferJSCYnO78lclo3U=w600-h600-l90-rj",
+  "encontrado": "Don Omar — The Last Don (2003)",
+  "puntos": 110
+ },
  "Dou Wei|Black Dream": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mueDxYUCzpfJCE712Iz97mGNSKgmPSd84",
   "cover": "https://yt3.googleusercontent.com/RE98TLnYAxDyf5GKRhhz1CWhWN8xsznxzN6nJ7EBkTVH4el5KXJP3XiXFJX_PZrcYOzOAY4wmkHdONl7tA=w600-h600-l90-rj",
   "encontrado": "竇唯 — 黑夢 (1994, Album)",
   "manual": true
+ },
+ "Dr. Dre|The Chronic": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lQNYoHJJhN665eKwDhmirS77MGlw3xRoY",
+  "cover": "https://yt3.googleusercontent.com/KW5qkgrwAimkTUsJj_w50ntEYykaZs9hk1XqipzAPT8Zr2pJKlX1Az-WnIy_FFTq3VI3blnj-hksL3yb=w600-h600-l90-rj",
+  "encontrado": "Dr. Dre — The Chronic (1992)",
+  "puntos": 110
+ },
+ "Drake|Take Care": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mXmZ7g86CVTU7i1_zrXw_KRLPFwxGJq1E",
+  "cover": "https://yt3.googleusercontent.com/18E7TwAgz27m5j9IbDra9jxalSFXQazLXcrEF0VnqjgYAHP32tgbghTb-H_-nHbiDLC_8MvXThkbIBvP=w600-h600-l90-rj",
+  "encontrado": "Drake — Take Care (Deluxe) (2011)",
+  "puntos": 110
+ },
+ "Dua Lipa|Future Nostalgia": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mqO_kf7YFPjbtEU3FYSILA-IZtxv_NrKQ",
+  "cover": "https://yt3.googleusercontent.com/UpJ_IhBqyhQV9b2UGcDxxWDm14kRQ2eY1o9S96AGsbE7Ol8isbpbPA0Yefvg8S8ZGAX9L1g4xaj21zVJ=w600-h600-l90-rj",
+  "encontrado": "Dua Lipa — Future Nostalgia (2020)",
+  "puntos": 110
+ },
+ "Duki|Desde el fin del mundo": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mxLpngw3D4QtAbXk9j3-J_56RN0XXQxcw",
+  "cover": "https://yt3.googleusercontent.com/4chci-CoWjkeVrJCXXVm1C1_NpfSQtjNnRUHAi3IxqazmWEvcuD1JeFlGuvs7iLes0o3rBSDAem825aX=w600-h600-l90-rj",
+  "encontrado": "Duki — Desde el Fin del Mundo (2021)",
+  "puntos": 110
+ },
+ "Dulce Pontes|Lágrimas": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lNcW4TFG9qpJ4UWR2jErHxPjmjx23rxr4",
+  "cover": "https://yt3.googleusercontent.com/eVhO3cH2bInph-l8j0LGSm5eiYZ27_R9h_3JPpxr6ZZWXmG-E-Pg45NH_gjDa_CodGEVdTX_yFUNUeM=w600-h600-l90-rj",
+  "encontrado": "Dulce Pontes — Lágrimas (1993)",
+  "puntos": 110
  },
  "Dungen|Ta det lugnt": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ledBXxCMOFLiPiLpxLmap03roTrDOObzQ",
@@ -699,6 +1106,12 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nrSEQOQ73zrlFT_25mjyj8R4VyjpmEXO4",
   "cover": "https://yt3.googleusercontent.com/xu5HAbBEndzBIgcXbhLFTXWLX_7hv2tnjA7D4lJQIdP99B-O6fTGt9jF77Afd1FZzwHUv7kvAOq4qnjC=w600-h600-l90-rj",
   "encontrado": "Dur-Dur Band — Volume 5 (2013)",
+  "puntos": 100
+ },
+ "Eagles|Hotel California": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kpQQ2Zbr6XNbWjaXvAUu-9nHzTTQJeczo",
+  "cover": "https://yt3.googleusercontent.com/LNOhrSE_o5aYneqwuik6WMV2M4aiNeWXwlqRRuKZw_g6uGKo-0hkmWQuuDPEGCGyYzBG83ui34xZpwQvZQ=w600-h600-l90-rj",
+  "encontrado": "Eagles — Hotel California (2011)",
   "puntos": 100
  },
  "Ebo Taylor|Ebo Taylor": {
@@ -725,6 +1138,12 @@
   "encontrado": "Einstürzende Neubauten — Halber Mensch (2011)",
   "puntos": 100
  },
+ "El Alfa|El Hombre": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nE5IiJyxtdjZFhnO-2dXJCgbVCRbyea78",
+  "cover": "https://yt3.googleusercontent.com/if8o1n6cKJwfWqVKRQxTtUZXsZ7H9HKT7moAh4V0GGjPTfpOzd0UdujSoi3YkoKshYJ6IUcrb69g5sI=w600-h600-l90-rj",
+  "encontrado": "El Alfa — EL HOMBRE (2018)",
+  "puntos": 110
+ },
  "El Cuarteto de Nos|Raro": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ngUhsc50ZVHYbzN7JLCuFQSdIhe7Bzw0s",
   "cover": "https://yt3.googleusercontent.com/fLcIFt8IuH7uIVeEwpWZsQirzTOFOvhR3a-k7d56eLJpaRkoj2RjAU87NwSR33EBnWdTRPX4XwJ8cS_v=w600-h600-l90-rj",
@@ -737,16 +1156,34 @@
   "encontrado": "El Kinto — Circa 1968 (1977)",
   "puntos": 110
  },
+ "El Tri|Simplemente": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mjnzevoG9iFuHUvjCKbu9rw89QsTOMTnU",
+  "cover": "https://yt3.googleusercontent.com/gII4B3_duLMrORs35wIQkEZG0jGKmyTzZm5ZWmUbRI0qIuvQ9haB1w9unV3JP6dEUQb7p_4tnm4y363n=w600-h600-l90-rj",
+  "encontrado": "El Tri — Simplemente (1987)",
+  "puntos": 100
+ },
  "Elis Regina & Tom Jobim|Elis & Tom": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kCJ8Q3IHMyyghacaYm6brNp3_wz2Dbxuw",
   "cover": "https://yt3.googleusercontent.com/wrRnu6fgVOy_pGf5bge9vqs4j7TbkmO11G28OTCyLOX7pvlDopaFmVoBMucP8Zdsc6GZCbKTBPfZTFlc=w600-h600-l90-rj",
   "encontrado": "Elis Regina, Antonio Carlos Jobim — Elis & Tom (1974)",
   "puntos": 110
  },
+ "Ella Fitzgerald & Louis Armstrong|Ella and Louis": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kEReN5gYSsljhOw0uTSgNDZ-WlAcxz4IE",
+  "cover": "https://yt3.googleusercontent.com/5Ok2q7HrQa3S0Juwss06q3EvAF1Kd3HAxMgcA8B78xq3QjlqcLaSBKjpOVqNultuHxcb_xLdUvVPZW0=w600-h600-l90-rj",
+  "encontrado": "Ella Fitzgerald, Louis Armstrong — Ella and Louis (1956)",
+  "puntos": 110
+ },
  "Elton John|Goodbye Yellow Brick Road": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k6XYxSwB24rwY5ekZAUMedS7bXeQK72KE",
   "cover": "https://yt3.googleusercontent.com/unJnxDEPuJzB3e9NF9H49ZkIBsccjJabj0MnHjGNt6Rdtgz8DTGFMFTOACDwB4Fy6xzNkrEEm31hDg3m=w600-h600-l90-rj",
   "encontrado": "Elton John — Goodbye Yellow Brick Road (1973)",
+  "puntos": 110
+ },
+ "Elvis Presley|Elvis Presley": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mNgnnqNh5vUfi3XMBj63WiiHLvjjac02E",
+  "cover": "https://yt3.googleusercontent.com/-u6Rm33zt4kI0lIvXDGBFIemxjS-0sJY9nvNf1uG6fNmAn_xO0OyA4fClQLdDGYnd34fyQml8CtlIKQKjA=w600-h600-l90-rj",
+  "encontrado": "Elvis Presley — Elvis Presley (1956)",
   "puntos": 110
  },
  "Elza Soares|A Mulher do Fim do Mundo": {
@@ -767,16 +1204,34 @@
   "encontrado": "Emel Mathlouthi — Kelmti Horra (Bonus Track Version) (2012)",
   "puntos": 110
  },
+ "Eminem|The Marshall Mathers LP": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lD5szk37WYrgQwlKKDQt6FfYgP9T_bgEg",
+  "cover": "https://yt3.googleusercontent.com/O-SeXg61tYo15uWSBzWPVoUlBx2mQAioidlHq3y-AurmaQZI2Vso7BJoGeDNAm2g6HquAq1z4g-1EBI=w600-h600-l90-rj",
+  "encontrado": "Eminem — The Marshall Mathers LP (2000)",
+  "puntos": 110
+ },
  "Ennio Morricone|Il buono, il brutto, il cattivo": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n-Mn-mU-2t2IC9oJrHUGoQTyF4cy1KsNk",
   "cover": "https://yt3.googleusercontent.com/BThaRU1MeJXVivtePORgB1c6cKLtpHVfKrKjPga9nTWfZnAw_WxGvCIei5WEeCRHTWNnAK5IZRvipPBN-w=w600-h600-l90-rj",
   "encontrado": "Ennio Morricone — Il Buono, Il Brutto, il Cattivo - The Good, The Bad and The Ugly (Colonna Sonora Originale) (Remastered Edition) (2011)",
   "puntos": 70
  },
+ "Enrique Iglesias|Escape": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lhPZhjY2r3HezaovR5p5uDTMAV4J3XyNw",
+  "cover": "https://yt3.googleusercontent.com/JnA85GyvIwts0HstqSmI6LGjYvsP1C5JwF8DcTOHMsHBnyP7-T8RA3UP4Zs-hnjWpn_cSQstQHTCAiA=w600-h600-s-l90-rj",
+  "encontrado": "Enrique Iglesias — Escape (2001)",
+  "puntos": 110
+ },
  "Enrique Morente & Lagartija Nick|Omega": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_neNQ2HDs5m0c3FGcTjIF6tQRFDGo6iefw",
   "cover": "https://yt3.googleusercontent.com/fG-8lTL4epJlz6IAwBxyeaJ3g5NvDDq5uFxf6GT8tRSAv64hFnxjwAuRFuq5vx0YbEc14P5JY2n2J7k=w600-h600-l90-rj",
   "encontrado": "Enrique Morente — OMEGA (2009)",
+  "puntos": 100
+ },
+ "Enya|Watermark": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kTwETNqzciikmF57gTsyTQ4e3StvGizKc",
+  "cover": "https://yt3.googleusercontent.com/FacJvg5KaUHgDPhohhtWVpzDhn-mOmakeu19nU8DUDIMTr9oP0eKX17pyRFmUT8dkS4U4okZgw9yRZdf=w600-h600-l90-rj",
+  "encontrado": "Enya — Watermark (2005)",
   "puntos": 100
  },
  "Eraserheads|Cutterpillow": {
@@ -789,6 +1244,24 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n8oOyJkQ_Hn5-DZVO0jEDneK9dk87HlVQ",
   "cover": "https://yt3.googleusercontent.com/_qgk7y9zllU-BbMiYAFPOnm831ldukHzs9Y2Iml8Xbap1K4v2Cw7YIu5ApRlPzMoTUoTLTuQ_XhbVMVsDw=w600-h600-l90-rj",
   "encontrado": "Erkin Koray — Elektronik Türküler (1974)",
+  "puntos": 110
+ },
+ "Eros Ramazzotti|Tutte storie": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m_wwe3aIyxc8zWjzcUnRZ5oU2EsKO7Ogg",
+  "cover": "https://yt3.googleusercontent.com/ZchWPJSKurfZu4tGLDvsCqzNZlsGY65Z5ZxyOxD-AHhumqwEJL5o8xom8L97XntYnfvO5Pa7Q4UAmTM=w600-h600-s-l90-rj",
+  "encontrado": "Eros Ramazzotti — Tutte Storie (1993)",
+  "puntos": 110
+ },
+ "Estopa|Estopa": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mnHMGDSFLoyRTlUjT5g5oWM0lMQ0QOwfM",
+  "cover": "https://yt3.googleusercontent.com/rmsTjlymHighrWwO73zuteklj1mOeEKcACM3E3B2gsHXWbEAtvOhXF8HTkvDYV_HdEK8v23-we3yYFs=w600-h600-l90-rj",
+  "encontrado": "Estopa — Estopa (1999)",
+  "puntos": 110
+ },
+ "Europe|The Final Countdown": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mf-H4yRHs-CwCJ-J9SfsCMRRFS-MKGQ9Y",
+  "cover": "https://yt3.googleusercontent.com/Ng-QT35dVQKMdAvQku2fdR-Bhl1k4gMPr9pkXEFxmQ11yEN9uaY934EnqlFC-zN6tE1lwos2ChwBOR0=w600-h600-l90-rj",
+  "encontrado": "Europe — The Final Countdown (Expanded Edition) (1986)",
   "puntos": 110
  },
  "Extremoduro|Agila": {
@@ -825,6 +1298,12 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mQ---Od87IrPGKvXZ8lLVHNghYTjmdpNs",
   "cover": "https://yt3.googleusercontent.com/GMOYIvAzv_nvlzoc3Lrj06sW6xdRGwkaXl3IV28PdsinqOw-UlC3syI00tVNpyuC3bHb71SeS3uFQeK1=w600-h600-l90-rj",
   "encontrado": "Falco — Falco 3 (1985)",
+  "puntos": 110
+ },
+ "Fally Ipupa|Tokooos": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mSgnUjBbVNiMRLY3rodf4bjffEx_Mpewo",
+  "cover": "https://yt3.googleusercontent.com/q3w_UGepjid9jkaOX14aEuQ6N2QtBiVbV-4mJw2KWyelb15V6VcgSA_3X6v1RRtBViK2JuLz2-kmjkT8=w600-h600-l90-rj",
+  "encontrado": "Fally Ipupa — Tokooos (2017)",
   "puntos": 110
  },
  "Fatoumata Diawara|Fatou": {
@@ -875,11 +1354,23 @@
   "encontrado": "Fishmans — Long Season (1996)",
   "puntos": 110
  },
+ "Fito & Fitipaldis|Por la boca vive el pez": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mcvSLpQJOdp3F13nAXHeM74VZ1X3ms6ys",
+  "cover": "https://yt3.googleusercontent.com/tmaci4G86mG0Q-06eXDt4EZxM-cXixElE2Um1FbQS7NMlOsM9eWPcWbc7HEgj1g4wlaHIT2f9bZoqZzX=w600-h600-l90-rj",
+  "encontrado": "Fito y Fitipaldis — Por la boca vive el pez (2006)",
+  "puntos": 110
+ },
  "Fito Páez|El amor después del amor": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lhFGfhqagYSyrRtzFJwvjDmJk15HKgOJc",
   "cover": "https://yt3.googleusercontent.com/6GAkF0PgX0xbM_QPdvY1uuNtZV9q_LS-YnsXZE0-5iOFbdf6wQZu0uG3qLIWtDWavYD8Oh0Yfq1rLl45Zg=w600-h600-l90-rj",
   "encontrado": "Fito Paez — El Amor Después del Amor (2006)",
   "puntos": 100
+ },
+ "Fleetwood Mac|Rumours": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lOWvxbyxSakNJBr3T4taG96SuTihpHGn4",
+  "cover": "https://yt3.googleusercontent.com/q9xfDFsJXtmAU8MNFyGCMMHe7upmI6S8eDNrPdbJFRr-jeo_xNy8JDutjP2xdpmtl0xfQJYleYrXQGc=w600-h600-l90-rj",
+  "encontrado": "Fleetwood Mac — Rumours (1977)",
+  "puntos": 110
  },
  "Focus|Moving Waves": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l8z2DTku4A1H-YdM7Vm6xknlNZs0OODyI",
@@ -905,6 +1396,12 @@
   "encontrado": "Francis Bebey — African Electronic Music 1975-1982 (2012)",
   "puntos": 100
  },
+ "Francis Cabrel|Samedi soir sur la Terre": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kwdUVTseW8QM5f1b5dHvXKfCfSyRrof2c",
+  "cover": "https://yt3.googleusercontent.com/ovCtDeeWxpSL_i-Tqu7EbZB0BDJA9_Ys0Tb1sBPhVj2T8IW1QpO_h8yRPUgcV-t5pCephj8vjHFA1doe2A=w600-h600-l90-rj",
+  "encontrado": "Francis Cabrel — Samedi soir sur la terre (1994)",
+  "puntos": 110
+ },
  "Franco & Tabu Ley Rochereau|Omona Wapi": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lPiN3btq_6OqZboORmd7SwsxL_CNGHEv8",
   "cover": "https://yt3.googleusercontent.com/JdVJhSXX7_heuuPJGRGRUdc_Rzifnl7gvRRIn_Jo3zmaH3SA1zC0VjjMgu1jWCxltbujgbCT2SbywjIf=w600-h600-l90-rj",
@@ -915,6 +1412,12 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nva1ZofILu5vmfH8-xxHXKJrlIyEUE4I8",
   "cover": "https://yt3.googleusercontent.com/1VYyozVSan_ny77zl5j6WJEIUb54zBoo2L0kvVSNw1G_fne3UGeqsKbP7Smbud-GMry-i8HZ_hJl_6k=w600-h600-l90-rj",
   "encontrado": "Franco Battiato — La Voce Del Padrone (2021)",
+  "puntos": 100
+ },
+ "Franco De Vita|Extranjero": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mB7XOuQw_wm-Qpd3dwaGJEnsbZxINCWE4",
+  "cover": "https://yt3.googleusercontent.com/hZoDK3eXXfnbVb5eoZNZvnTp8v_AI0zO5U3YISi52rrmP8aJZMoIZ3sAGuLPtjN52H7JyAAoi_43Ahmy=w600-h600-l90-rj",
+  "encontrado": "Franco de Vita — Extranjero (2004)",
   "puntos": 100
  },
  "Franco et le TPOK Jazz|Mario": {
@@ -947,6 +1450,12 @@
   "encontrado": "Front 242 — Front By Front (2014)",
   "puntos": 100
  },
+ "Fujii Kaze|HELP EVER HURT NEVER": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mQg20Da_6pFY1I_M2UW30lTqJq8gx_Myk",
+  "cover": "https://yt3.googleusercontent.com/R4k8Fj3T1Y-LvlSrMIY6ekpKg5OviQqzaNTq4WoL2QHwBjc6C0CHOMl7R8Kbdyj8atWWkpsYi1HPCbnU=w600-h600-l90-rj",
+  "encontrado": "Fujii Kaze — HELP EVER HURT NEVER (2020)",
+  "puntos": 110
+ },
  "Gal Costa|Fa-Tal: Gal a Todo Vapor": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kEf-PwP1QeOgNJFb_P2SSQXnJpjWY4Zcs",
   "cover": "https://yt3.googleusercontent.com/MKp3vEQwy4mjlfozu9BC9kvZQF_BTpW9dglxi83dPn8ClnMZ97B34PKdOLc7gPmSQW1EkXQdLtGg1-c=w600-h600-l90-rj",
@@ -959,10 +1468,22 @@
   "encontrado": "Gasolin' — Gas 5 (1975)",
   "puntos": 110
  },
+ "Gente de Zona|Visualízate": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n-xwiBotz_2pLZk5XZiAok9D0Cm2eqBX8",
+  "cover": "https://yt3.googleusercontent.com/PDicBJRK__xcABSTL9tBh7yfQqw44XT3OCF9quJryC6DcGwc4CeyP6Jp5rI26AabYXTqTinqrop90aE=w600-h600-l90-rj",
+  "encontrado": "Gente de Zona — Visualízate (2016)",
+  "puntos": 110
+ },
  "Geoffrey Oryema|Exile": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kp2JD8qRZceqBHBEk31iPumUGwJCuBcGs",
   "cover": "https://yt3.googleusercontent.com/5_nGgIAV_EARSOHcQPArepEW3dkHCsK8cn2riwGCjBYxpTFg8SgAMx-knDPqgOuyvfJUOdyo2T1HsoNdGQ=w600-h600-l90-rj",
   "encontrado": "Geoffrey Oryema — Exile (Real World Gold) (2015)",
+  "puntos": 100
+ },
+ "George Michael|Faith": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mmh-u17hyzW3TavEi9E5GAXPqr5fGLhe8",
+  "cover": "https://yt3.googleusercontent.com/W8NyJBkokDyuAcFYd9yT8LoMxxQbomrtxWia4xM1VmALotKoj3_fe_-mmDeknYc0SHH3Zxr5qG_nmqknPA=w600-h600-l90-rj",
+  "encontrado": "George Michael — Faith (2011)",
   "puntos": 100
  },
  "Georges Brassens|Les Copains d'abord": {
@@ -970,6 +1491,12 @@
   "cover": "https://yt3.googleusercontent.com/vhIz0rPCoDb4nOapm3JRaS2qU_Y49ZxM3JEbQNX7fOGrz8bxso68A5GgdXBFHIVPqHkeY9Z6tNgehZ3M=w600-h600-l90-rj",
   "encontrado": "Georges Brassens — Les Copains D'Abord (1989)",
   "puntos": 100
+ },
+ "Gian Marco|A tiempo": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n9bd0aZKdtDyhGIIrgI0CoV0qI2Mvnv0Q",
+  "cover": "https://yt3.googleusercontent.com/Red8AZZ9iuhNwGVnjxany4dCUfnlpZ_Db25cMmohOk9jwi9f-P3fToR86JukgyqBthMZU-kBjFBizV7q=w600-h600-l90-rj",
+  "encontrado": "Gian Marco — A Tiempo (2002)",
+  "puntos": 110
  },
  "Gilberto Gil|Expresso 2222": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kvNeVhdbqgK1KJBMqx0Xkst6AREuZP3LQ",
@@ -989,6 +1516,12 @@
   "encontrado": "Goblin — Profondo Rosso (1996)",
   "puntos": 100
  },
+ "Golden Earring|Moontan": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_loyy5VgmGqk5J8Ego0Bab_oOk4DzIXYkQ",
+  "cover": "https://yt3.googleusercontent.com/TWxiKzjemGSMo_cPC3KeY7fMzKfDdiip34IClyLPIJ7gP9fQhWQca2jrQOEPOEV0860CxJbWYfZkKsdi=w600-h600-l90-rj",
+  "encontrado": "Golden Earring — Moontan (1973)",
+  "puntos": 110
+ },
  "Goran Bregović|Underground": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mx_nlEHt6VIdXcTHTlPkPWutBIKcn_VWo",
   "cover": "https://yt3.googleusercontent.com/7xMr4DdYdSl8lJBvnHcrHiO0g4a8iwnDSZisFwWrbtq53p3jid2hq6D2G716TVkZAYPDvn1sjHc5kevD=w600-h600-l90-rj",
@@ -1001,6 +1534,24 @@
   "encontrado": "Гражданская оборона — Всё идёт по плану (1988, Album)",
   "manual": true
  },
+ "Green Day|American Idiot": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mmM6IEvxyWMmJhYOVc3YyFUH7espfFHP4",
+  "cover": "https://yt3.googleusercontent.com/UXFGtBhmxZd0cWbwgJCsaUvLH59uZe_T_9E1plQPi_zHBuPAHTuhzz_h8I-uIYaXJMKvVfRB7gcRJFI=w600-h600-l90-rj",
+  "encontrado": "Green Day — American Idiot (2004)",
+  "puntos": 110
+ },
+ "Grupo Niche|No hay quinto malo": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mGV_xW_7zjFW2hTX03LANBCZ2gA0c0JEs",
+  "cover": "https://yt3.googleusercontent.com/c6Ibk8AdCPKkqaFv1ouwc8f5b8LkEcJFP39r2SwpzABxn7S5vgDiO7MKE5mc3zoyXAoqgfOMfvufYrBL=w600-h600-l90-rj",
+  "encontrado": "Grupo Niche — No Hay Quinto Malo (2014)",
+  "puntos": 100
+ },
+ "Guns N' Roses|Appetite for Destruction": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nnCYsn6_-pTPImZ_UqWiA3DxaaNczxEMA",
+  "cover": "https://yt3.googleusercontent.com/Z2zgZT7ICWRL7ACDERnWaGA3nBmLSK3fqOXDg-EQuhSnwvNV_i5pEQ6-z_m_v4S44HuNKyFjwtmSghqJ=w600-h600-l90-rj",
+  "encontrado": "Guns N' Roses — Appetite For Destruction (1987)",
+  "puntos": 110
+ },
  "Gurrumul|Gurrumul": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lwLnWFyc6xGH_2ZCOkSGcR4mdOl338058",
   "cover": "https://yt3.googleusercontent.com/iccLv9SB0erdmfIJwLjPQ6fpkow1nS9GwNfyuJeszUx0XvVwpa_JVGaptZSuB0APAdcw6Svj_1vdRDuUCw=w600-h600-l90-rj",
@@ -1011,6 +1562,12 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nlbFbx2_8gl5PC-muumqcy0T-BG7Xy0Zw",
   "cover": "https://yt3.googleusercontent.com/w_XbOpZ41vU-cA6pwTQTh52H75q-_l6Nn-Rq1dqp7QrBVLmlpxJ4IuwVtOdKYfeYg30MvzJvVjzxcpc3=w600-h600-s-l90-rj",
   "encontrado": "Gustavo Cerati — Bocanada (1999)",
+  "puntos": 110
+ },
+ "HIM|Razorblade Romance": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lHj90oB94FnXLwPqESqMV5lPxWlAbp-yI",
+  "cover": "https://yt3.googleusercontent.com/EdmVsSguAZXhUqOsyqjj3sufJv6PsQw1jq6gA_FGhqfqdgnqvsbG5P_0cOcDYDnnYH_kfhQLFgnnRVo=w600-h600-l90-rj",
+  "encontrado": "HIM — Razorblade Romance (2000)",
   "puntos": 110
  },
  "Hailu Mergia & The Walias|Tche Belew": {
@@ -1049,6 +1606,12 @@
   "encontrado": "Haruomi Hosono — HOSONO HOUSE (1973)",
   "puntos": 110
  },
+ "Helene Fischer|Farbenspiel": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nhkiUa0flpS8nrXSzbhYs-sC21QZZgyBA",
+  "cover": "https://yt3.googleusercontent.com/_ojUxO6IadXRqMPBG1zeVrRHd3N1-uHhGgItKAsV3C2yuMqoaT_F8NutKJdTWYwA8PHdJtlAiWO6RTc=w600-h600-l90-rj",
+  "encontrado": "Helene Fischer — Farbenspiel (2013)",
+  "puntos": 110
+ },
  "Herbert Grönemeyer|4630 Bochum": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nVT8qS41SexWUxwNOk9eE1C_Tyd0Y1WDM",
   "cover": "https://yt3.googleusercontent.com/GSaroufAD0BCksrEcJDjAZPuOjxjVy2GUjY119W-WSJkxfZ72nyKd2ImZfRzTWLILYcTUn2p_VK0_lA=w600-h600-l90-rj",
@@ -1073,6 +1636,12 @@
   "encontrado": "Hiroshi Yoshimura — Green (1986)",
   "puntos": 110
  },
+ "Hombres G|Hombres G": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kDGfkykKllecqKr7oH2AdENGpxZBeXWno",
+  "cover": "https://yt3.googleusercontent.com/JO2d37titFmGVcl4Yu84SfPLV4yH4tXpcv1NmnM8oTsCRHfn0Sr1TeTp3fN-OFakFSJFc_gBUtEdVdHo=w600-h600-s-l90-rj",
+  "encontrado": "Hombres G — Hombres G (Edición 30 Aniversario) (2015)",
+  "puntos": 100
+ },
  "Hugh Masekela|Home Is Where the Music Is": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k-jQ6wzJ2rnfPWMPBn3wk8D5T-5KNAI-Q",
   "cover": "https://yt3.googleusercontent.com/2XvUpnaq8MhbjRcZJAvTV1eTtEjKm4GlAKeNzHCQsq1osqqNnV5enqUb3UePU9rtcpY7GXVhEpkV1Wki=w600-h600-s-l90-rj",
@@ -1095,6 +1664,12 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nBiQtHrvYzdlnUxorVFRFLt26DHyGy1rs",
   "cover": "https://yt3.googleusercontent.com/pZbdyjFV9pU9Q9I0P9leEb_eFBfgJ4jn1Clb4lY7tVa8DrEUzLaVUg_1P5NW_IM9KHb-aa42NAkatBFt=w600-h600-l90-rj",
   "encontrado": "IAM — L'école du micro d'argent (1999)",
+  "puntos": 100
+ },
+ "INXS|Kick": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ngN_VfhdseIO1Ett811q-M7eZK3bPfltI",
+  "cover": "https://yt3.googleusercontent.com/vxQ2wpZEa-oyB2JXxJYNDHRxcENQe441jZT1bP4z_prMAIvunbS8sdMh7aeDHlAGwQD619eniDK0tTY7=w600-h600-l90-rj",
+  "encontrado": "INXS — Kick (2011)",
   "puntos": 100
  },
  "IU|Palette": {
@@ -1121,6 +1696,18 @@
   "encontrado": "Indian Ocean — Kandisa (2000)",
   "puntos": 110
  },
+ "Indochine|3": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_moJ1knFGkA5yYXdkXniMjZCqupBnCo950",
+  "cover": "https://yt3.googleusercontent.com/Ni_eJnNGCWglQsMVXFx4GW05rk488A3clTOrIEAszQgJkXoyG72OUsXWh4LibEvdpZqqUbAngwVQKQ=w600-h600-l90-rj",
+  "encontrado": "Indochine — 3 (1985)",
+  "puntos": 110
+ },
+ "Inna|Hot": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kmDVU0vdu9X90pwJMwiZBQA1nFrLQ1l_s",
+  "cover": "https://yt3.googleusercontent.com/sbVE92t2GsEyObY3fxPKVudbj_bvtyAyYGEwEcnKFAAMmFDU10Q6f0d6ZLcXz0pk_0epygz2j9VLeBtQ=w600-h600-l90-rj",
+  "encontrado": "INNA — Hot (2025)",
+  "puntos": 100
+ },
  "Invisible|El jardín de los presentes": {
   "ytmusic": "https://music.youtube.com/browse/MPREb_j1CD3dXMN4l",
   "cover": "https://yt3.googleusercontent.com/qxAlZvTet4LuMttGS8LM_iG7Z_DNuyB6ZmJwnrDkY5nlqbTnoQXPTPQ1OZxO_z5WuJvVJsngsfVSois1mw=w600-h600-l90-rj",
@@ -1132,6 +1719,12 @@
   "cover": "https://yt3.googleusercontent.com/7U0wgGMcRQI9-_D_g8N4LFIk_NSdIAItW12O0I_OfcFStRHp5vGK8YBUx9nAZcKvSLomHp4QvC2N7dA=w600-h600-s-l90-rj",
   "encontrado": "Irakere — Irakere y son (2011)",
   "puntos": 70
+ },
+ "Iron Maiden|The Number of the Beast": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ndLkSF9ULWineh9uyddDl8m36oJZ3F6KM",
+  "cover": "https://yt3.googleusercontent.com/1yhuQ4fo3POptVGKV8Xs_u5s1swxqEK98D72hYob9FdZRGwLhwzChg51MVBT9lJRig9UydzHU-UIPAQ=w600-h600-l90-rj",
+  "encontrado": "Iron Maiden — The Number of the Beast (1982)",
+  "puntos": 110
  },
  "Israel Kamakawiwoʻole|Facing Future": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k27fFk4R158h6OJTK5CW_-v1NvNAzy8mE",
@@ -1145,6 +1738,12 @@
   "encontrado": "Iwan Fals — Sarjana muda (1990)",
   "puntos": 100
  },
+ "J Balvin|Vibras": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mSMNB_f_eVyZmllPx9LwSm5DHUkADoFR8",
+  "cover": "https://yt3.googleusercontent.com/go4837lx-jM17uwyGdk3b7ygdlRr44NiUuw-AkYt3_tS1b9PmCkz7hhW4ZNArhIfblYsrxLdXumo1jMO=w600-h600-l90-rj",
+  "encontrado": "J Balvin — Vibras (2018)",
+  "puntos": 110
+ },
  "Jacques Brel|Les Marquises": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kesr_cg2DtkpKpvaNzeRL-nJTwSQ2QXOI",
   "cover": "https://yt3.googleusercontent.com/Y5Nar1qzzcuAF5fMnqA3HrmSetck1lsP97fz39_qhwlAML3LZF_7g2soej55wt6C6-fi1qV04sNDGLRX=w600-h600-l90-rj",
@@ -1157,17 +1756,41 @@
   "encontrado": "Jaime Roos — Mediocampo (1984)",
   "puntos": 110
  },
+ "James Brown|Live at the Apollo": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nLTmd3jRBZM4_vgJNfz1eimalYNyyD1Qo",
+  "cover": "https://yt3.googleusercontent.com/JuexMkFDZiTK2qmUP9toPTQUW747oSo7YWVGGBx6g7RIVEQbxpIKfXwJCEQ8GU-KRS-S2Ey5c7tzN1hh=w600-h600-l90-rj",
+  "encontrado": "James Brown & The Famous Flames — 'Live' At The Apollo (Vol. II) (1968)",
+  "puntos": 100
+ },
  "Jan Johansson|Jazz på svenska": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l8FWFFDxZNz0EoYgQFSlrlBbLTA-RhvLI",
   "cover": "https://yt3.googleusercontent.com/wwY7ZdDWswgpW5Wf0RFNrXDLKLK4j0Clr14-LOYDhWXiVox5-Q2sYm0SLkugKnimEYeRUgk7tf4P65di=w600-h600-l90-rj",
   "encontrado": "Jan Johansson — Jazz på svenska (2005)",
   "puntos": 100
  },
+ "Jatin-Lalit|Dilwale Dulhania Le Jayenge": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_njMax3Z6ZHtuxvV8ZOvkng3WbnKNkS-kQ",
+  "cover": "https://yt3.googleusercontent.com/7SpYDhlbkAvIAQpNg8cC-qBPpnIWIb_GrLDC6U6l_-gphLzZyogOj_n_V26d3TLGt1Tgn0CuEYazHMNh=w600-h600-l90-rj",
+  "encontrado": "Jatin-lalit — Dilwale Dulhania Le Jayenge (1995)",
+  "puntos": 110
+ },
+ "Javiera Mena|Mena": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kK0QJW_0SPu0fDIZuYvtrmswCtBg8-1pM",
+  "cover": "https://yt3.googleusercontent.com/a3FPNE0Pz6npVfUAQiGAReZPWil2u4QPh_GqCuE6-wj_mQLXHDm2NuH27Uj8rsei5nf51AaCFDR8pB6T=w600-h600-l90-rj",
+  "encontrado": "Javiera Mena — Mena (2010)",
+  "puntos": 110
+ },
  "Jay Chou|Fantasy": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mcjfg-9ETB1pwyWarFTkpHTzNdHY5bMd0",
   "cover": "https://yt3.googleusercontent.com/9xTzbEHY-KZRUKn0sv7xmGNrPzEMoLEaAvGKwWA4at1acPjKma40lRTj1RN_0WPVidV636Y_WDE-LmQJ=w600-h600-s-l90-rj",
   "encontrado": "周杰倫 — 范特西 (2001, Album)",
   "manual": true
+ },
+ "Jean-Jacques Goldman|Entre gris clair et gris foncé": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lhW49LqaYP7odhbCCjBHkL8RPBe1R6pbE",
+  "cover": "https://yt3.googleusercontent.com/wNn4UDRAAWgCSRrUuwls4EzeFqiAEKPM2pOUpQoPb6Gd0uu6ngTIN-j9syyZ3qI5pE7dC5DeMswGTEwQ=w600-h600-l90-rj",
+  "encontrado": "Jean-Jacques Goldman — Entre gris clair et gris foncé (1987)",
+  "puntos": 110
  },
  "Jean-Michel Jarre|Oxygène": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_klJsN5T52zVwk4xhei21ZFcfl_YVgu30M",
@@ -1205,6 +1828,12 @@
   "encontrado": "Johnny Cash — At Folsom Prison (1968)",
   "puntos": 110
  },
+ "Johnny Hallyday|Sang pour sang": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kJ6Yi1ByW7k8Q4yT1nJrAXbdZ1c4qAlc4",
+  "cover": "https://yt3.googleusercontent.com/n9Q_IkU0C8VGHQRVVVxgAYwYQN6T7fEYEyadzbmpnfQBajzUSvT33MJJ4_jmCQY8pbc8FQSdAQEmioA=w600-h600-s-l90-rj",
+  "encontrado": "Johnny Hallyday — Sang pour sang (1999)",
+  "puntos": 110
+ },
  "Joni Mitchell|Blue": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kUVdKbI_qcwvbNBGC4xQ-fvVyk6LDtwcc",
   "cover": "https://yt3.googleusercontent.com/1Qy_KGXp3Z4ghDBWNAZximd7rhQ6_FqnzysoGs9nvBMSA3Y2CxUqRV2fRqFv67WEvkQYSnde6IWWyfQCuQ=w600-h600-l90-rj",
@@ -1234,6 +1863,18 @@
   "cover": "https://yt3.googleusercontent.com/pGCNZ7c-65SnW08D7eTX7qkuZdFmOnHg9nGqu4qgNuBiuqmF156wO4gGw3MQBVA3AcElNs5Oj_cHh0iv-w=w600-h600-l90-rj",
   "encontrado": "José Afonso — Cantigas Do Maio (2022)",
   "puntos": 100
+ },
+ "José José|Secretos": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mYoJ70RLJx_PhTDToCyhJk5HxMWwZLPAM",
+  "cover": "https://yt3.googleusercontent.com/-ayOjYKtchjTv6W86ak_Dg5PYuoW-LDUe-MdflGztdmQeIOqTAZEg32qWEaVx0QtYHmrYxJ7GeUg-0Lh=w600-h600-s-l90-rj",
+  "encontrado": "José José — Secretos (1985)",
+  "puntos": 100
+ },
+ "Jovanotti|Lorenzo 1994": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nnbLmK5JMZu45I6h-V_hbFT_9nIbGc_CM",
+  "cover": "https://yt3.googleusercontent.com/5wbRVV3aVnB_nI9u7YuaTkI67nNe3YfgfaQlooanvFkZq77Bvs_hltXIGxCur75gUYxFBm0w-9eC-eLB=w600-h600-s-l90-rj",
+  "encontrado": "Jovanotti — Lorenzo 1994 (1994)",
+  "puntos": 110
  },
  "Joy Division|Unknown Pleasures": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l-NFZBdr6G9zTUhpOs6kKxwiW4Ng6DHQE",
@@ -1283,6 +1924,12 @@
   "encontrado": "Julieta Venegas — Bueninvento (2000)",
   "puntos": 110
  },
+ "Julio Iglesias|Hey!": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kPSn4FuYkdJM9Q5boFEwpaYOcJgHlJ1yY",
+  "cover": "https://yt3.googleusercontent.com/JHEolvXI33LzgtXR2r-zUBjj78flWwEZaqU62oltZaZfdlEmwZbUTfRIN8PxAI17jI3IY9MTtevBlabV=w600-h600-s-l90-rj",
+  "encontrado": "Julio Iglesias — Hey! (1995)",
+  "puntos": 100
+ },
  "Juluka|Universal Men": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kTj-sOWTj2XODy1VWAYYJ0Xkpx01BTaP8",
   "cover": "https://yt3.googleusercontent.com/J956GOkHr4ZM64zXzBxhb0IuRX0jD1dLl0xfN_rvfIzh3g7DUg0Ae6LUe2H5A_rk5v1d6aL8FghaIZk4=w600-h600-l90-rj",
@@ -1293,6 +1940,12 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kJzoFCQFwmAu0WV12DAyugExIQGbXjiOM",
   "cover": "https://yt3.googleusercontent.com/TSQPw7dNAeAnwM1-vBBDkz6J1YwkwJBIKi1FfHDyOBOdV14eEJacZ2tCbfTrWJbf18psNtTKvwWh_Doq=w600-h600-l90-rj",
   "encontrado": "Junoon — Azadi (1997)",
+  "puntos": 110
+ },
+ "Kanye West|My Beautiful Dark Twisted Fantasy": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lh6e__g89bgNq1BF7EM9GMlXMLzwvatgA",
+  "cover": "https://yt3.googleusercontent.com/tSZcuqpZPhJIK8ItC4tkokRmIA6zEo408LFJnWb-3Nm8fv5adFiE1ArPTd_UqhaC-o8KI8tMNZIuFEo=w600-h600-l90-rj",
+  "encontrado": "Kanye West — My Beautiful Dark Twisted Fantasy (2010)",
   "puntos": 110
  },
  "Karol G|Mañana será bonito": {
@@ -1325,6 +1978,12 @@
   "encontrado": "Kendrick Lamar — To Pimp A Butterfly (2015)",
   "puntos": 110
  },
+ "Kenshi Yonezu|STRAY SHEEP": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lF6H8umI3oBJ82sO4Rx3_iTdCDa19F7Kg",
+  "cover": "https://yt3.googleusercontent.com/ihDkpi5bfGTVmbGRW6OfunzOsalzb55qSIHkQWOKAXKtYrki6AP_1HXFX4QSToJktQFiYOUm68_Ijg0=w600-h600-l90-rj",
+  "encontrado": "Kenshi Yonezu — STRAY SHEEP (2020)",
+  "puntos": 110
+ },
  "Kent|Isola": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nVVRwOWudgIXX7O4_z1P8sOdqNxh18GRk",
   "cover": "https://yt3.googleusercontent.com/lg_0a_cqc4rwj3l97sdM-RAOk952fA7b9B7iLm051Fse-n0exRNVDMWh5KI89qsB9-5_flb2YbFiwXUV=w600-h600-s-l90-rj",
@@ -1354,6 +2013,12 @@
   "cover": "https://yt3.googleusercontent.com/8p-kNEIniDDMEBefwljp3Yw2pc09M35Yw_fnEgOm3R9V9F79Dj8tZCKNLjgFoXvUogTeNR4lKeNF4Y23=w600-h600-l90-rj",
   "encontrado": "Кино — Группа крови (1988, Album)",
   "manual": true
+ },
+ "Koffi Olomidé|Loi": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mmWwwH8MXiiCdWUCp8QJg7qJwOIjnUgqU",
+  "cover": "https://yt3.googleusercontent.com/gzkcExT0_XvOIwv6KcqnebO3Wvt3IYSWMtvWRFRknUlfl60mybgdD5NbmBpnjZyQF-4bnQlijHhx3XLl=w600-h600-l90-rj",
+  "encontrado": "Koffi Olomide — Loi (1997)",
+  "puntos": 110
  },
  "Konono Nº1|Congotronics": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nGLFhYS-dxY6ykgMeS3kUmEMtziFmp0-4",
@@ -1385,10 +2050,46 @@
   "encontrado": "Krzysztof Komeda, Komeda Quintet, Zbigniew Namysłowski — Astigmatic (Polish Jazz) (1966)",
   "puntos": 110
  },
+ "Kylie Minogue|Fever": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mlVDYr00XeCX4Vc3mIXvHkKUYICjR6C6A",
+  "cover": "https://yt3.googleusercontent.com/ujQ9f_7cyeR06jT7SUGRkOKBSl--eLF_SQBrxGdHnnolw3f-ERFVNbnOI-dCd9mt-Fz1MunmhpZzNreTGA=w600-h600-l90-rj",
+  "encontrado": "Kylie Minogue — Fever (2001)",
+  "puntos": 110
+ },
+ "La Ley|Invisible": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n3AiXofPBRZRyEQdfb5x3zb9YZBpuzNGY",
+  "cover": "https://yt3.googleusercontent.com/WuSIC9l3v2mwfDjbnmqJcU_G090DBvJvslcT7mIv0hYVEJ95eECGMbb542vRntM5xtlle9sCDIvz8Abc=w600-h600-l90-rj",
+  "encontrado": "La Ley — Invisible (1995)",
+  "puntos": 110
+ },
+ "La Oreja de Van Gogh|El viaje de Copperpot": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mZxJRaOV13hMxMXLLGL01rU3C-FvLoPJY",
+  "cover": "https://yt3.googleusercontent.com/2O3pZejr5evNkaQbNSnBow0K7QVT_pEL0RmRLCx-IF6UoUfcCCaCN78TkcP18Q5sh_6p20kQIQ2S8XjJ=w600-h600-l90-rj",
+  "encontrado": "La Oreja de Van Gogh — El Viaje De Copperpot (2000)",
+  "puntos": 110
+ },
+ "La Renga|Despedazado por mil partes": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k6D9zXuyYql53DvYdZx9Y_wI5S8R7xM6w",
+  "cover": "https://yt3.googleusercontent.com/t9Tz5OKebsxWm6vyH6Rqu_zzRKhnLNhO1ATQyM9pUc7SOSBS7OJTUdex1qK1CDl_43bQNi3Js3_eicVL=w600-h600-l90-rj",
+  "encontrado": "La Renga — Despedazado Por Mil Partes (1996)",
+  "puntos": 110
+ },
+ "La Trampa|Caída libre": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mthprCYslLKraGbsPEJXZtwPlSTwW0jLw",
+  "cover": "https://yt3.googleusercontent.com/GgDn9M9BQJ3mE332DV_iVRoe1_xLu040U0zwxDa33w5tg05QBDt3MRqKaVgpIHtbApOX0UpTqCSa7zbs=w600-h600-l90-rj",
+  "encontrado": "La Trampa — Caída Libre (2002)",
+  "puntos": 110
+ },
  "La Vela Puerca|A contraluz": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lrywAHPSkbcv_lflR_OoQNHxwbD_Ir7E4",
   "cover": "https://yt3.googleusercontent.com/Mp5uoIS70RKdtkmqvKgXHxe_zktudkHYmBGqFfOp-TGhMkACYK-peS_6XBOBqRampPxcEqD6_T1n4Cyt=w600-h600-l90-rj",
   "encontrado": "La Vela Puerca — A Contraluz (2004)",
+  "puntos": 110
+ },
+ "Lady Gaga|The Fame": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kraUE5IGvAhWtLYsBO-TScCj8ehSZTclM",
+  "cover": "https://yt3.googleusercontent.com/L0931u-RfJqDBDYeyn8cq66QmdfvJ1NxwtHYvxMy9-P5YiO-wkzSzoRTGNlbUtgyhhas9ndiJWreM9Nv=w600-h600-l90-rj",
+  "encontrado": "Lady Gaga — The Fame (2008)",
   "puntos": 110
  },
  "Ladysmith Black Mambazo|Shaka Zulu": {
@@ -1402,6 +2103,12 @@
   "cover": "https://yt3.googleusercontent.com/QwKdcAN3PGF7kMVdQWbzNqUTQqONOj-xDBUGxjA2YnGv1DKunWQh3aPSPCQ4_cdZvtfzf51-tq8kQaxS=w600-h600-l90-rj",
   "encontrado": "Laibach — Opus Dei (2024)",
   "puntos": 100
+ },
+ "Laura Pausini|Laura Pausini": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mJoFH5cfD2QXseBYgKK1vkg_ozFXpy8uU",
+  "cover": "https://yt3.googleusercontent.com/GUaGUjcJy26PVywerACrSicmR0jd9RiRW6Zaj5lTCWj00YQmQPmVvSGe7H5feJg_K5CrfqXvZ8u32t2l=w600-h600-l90-rj",
+  "encontrado": "Laura Pausini — Laura Pausini (1993)",
+  "puntos": 110
  },
  "Lauryn Hill|The Miseducation of Lauryn Hill": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nwQa0ANAJciFXDP80oAntq2nOpxmXvKhw",
@@ -1457,11 +2164,35 @@
   "encontrado": "Les Rita Mitsouko — The No Comprendo (1986)",
   "puntos": 110
  },
+ "León Gieco|De Ushuaia a La Quiaca": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mFlt3iPQRkqypbEdMavSPX40FKw9nhhQs",
+  "cover": "https://yt3.googleusercontent.com/D1zsPUwD4Jfc6NBTJ0-p_HIjjPCz4rceEqUjje8ZLeM8ZcSW3gOiZBW88wj6a_WnmTSzRj3212dh4KubwA=w600-h600-l90-rj",
+  "encontrado": "León Gieco — De Ushuaia A La Quiaca (2005)",
+  "puntos": 100
+ },
+ "Libido|Hembra": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nJnly5NfH_CEReCScNxEWcqbGRUil5BOQ",
+  "cover": "https://yt3.googleusercontent.com/x5G7KEJzQDaOTNncgaTL9nWZ9MV9klTTzBF7TPIltRkt2ftTfQQTYNs8W_S6sAY1zRhCZoYDb99X49FX=w600-h600-l90-rj",
+  "encontrado": "Libido — Hembra (2000)",
+  "puntos": 110
+ },
+ "Ligabue|Buon compleanno Elvis": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nPb_hX-2ox6gh8ePzIKKyJ6fhvNrFLLf8",
+  "cover": "https://yt3.googleusercontent.com/KcfmtGPEDFqc0F8UAgwPZHMotPaDNRg7GXsnwmYbIcalKmmq8-ifyh2eLbO4-74YdBSH2i9oDaEH0shS=w600-h600-l90-rj",
+  "encontrado": "Ligabue — Buon compleanno Elvis [Remastered Version] (2009)",
+  "puntos": 100
+ },
  "Lila Downs|Border (La Línea)": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nBOyUxyK8yU72zzHlGX50NLSN_namUMHQ",
   "cover": "https://yt3.googleusercontent.com/_cRyRL3vfTm2jPzp2YrfhDLt7eoLDvkPldbFHlPPPgO_fGTQ6MPdtPtA-b1eJL5wMgHmA2XjuXAshlY=w600-h600-l90-rj",
   "encontrado": "Lila Downs — Border (2001)",
   "puntos": 90
+ },
+ "Linkin Park|Hybrid Theory": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mrubaQaZDNuaToMofbAqulkefZKRO57YM",
+  "cover": "https://yt3.googleusercontent.com/MaNaifGD0tk_nZYakbB4ivNdwt8aPS06_FUU-fZ3ZApCCiI4opGN1Ia08GNEpi1nJeriaWXoo61Ri4YyjQ=w600-h600-l90-rj",
+  "encontrado": "Linkin Park — Hybrid Theory (20th Anniversary Edition) (2020)",
+  "puntos": 100
  },
  "Lluís Llach|Viatge a Ítaca": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nD_apZmAfAn4mwWkHyFVpeV3tnNQNJZIQ",
@@ -1481,11 +2212,70 @@
   "encontrado": "Lorde — Pure Heroine (2013)",
   "puntos": 110
  },
+ "Los Abuelos de la Nada|Vasos y besos": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nFa9wvf3iurvSz3OzMlaCWGi2X-CaYYS4",
+  "cover": "https://yt3.googleusercontent.com/C7ctWJhbDNCdDmL3exmy_p489CBBFZ4NcvfhFpBHfde3WcXm17PS4geEAlKvaMo47DpnOOwpOh_6wsBd=w600-h600-s-l90-rj",
+  "encontrado": "Los Abuelos De La Nada — Vasos Y Besos (1983)",
+  "puntos": 110
+ },
  "Los Amigos Invisibles|The New Sound of the Venezuelan Gozadera": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kX2IyN3wdI5Kn5WERgkpYSSMAKlGcOgNg",
   "cover": "https://yt3.googleusercontent.com/xUQeKAxUPr2AHhAaf030Fb3JP2BAdCG1tDpDebrwZc43mfPCyb-zpvHnqiq81OSsS2pzTIwAU7jgAvI=w600-h600-l90-rj",
   "encontrado": "Los Amigos Invisibles — The New Sound of the Venezuelan Gozadera (1998)",
   "puntos": 110
+ },
+ "Los Auténticos Decadentes|Mi vida loca": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mJhGgq2W_aQBaLFZBrcNa9C9o2pSRpR3c",
+  "cover": "https://yt3.googleusercontent.com/PIgjwmeAFZNMTuRQ6pDc0CUunD2riRBBBAJVdUAgh_gWOO1JBuPak89_zhyPIsPcktayw-RKSkxJndHkxg=w600-h600-l90-rj",
+  "encontrado": "Los Auténticos Decadentes — Mi Vida Loca (1995)",
+  "puntos": 110
+ },
+ "Los Bukis|Me volví a acordar de ti": {
+  "ytmusic": null,
+  "cover": null,
+  "version": 4,
+  "candidatos": [
+   {
+    "disco": "Los Bukis — Quiereme (1992, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kL9Roupc4iqEPSviFS_vnLgZpy99wr6Vo",
+    "cover": "https://yt3.googleusercontent.com/kKRfjjfdco3kH1DzecRrpq64CfGtXl_hmKJWF-U8sHh8PNK8tNkTD9TPj68TFa9TWP4A6S2XwMSqkNLJ=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Los Bukis — Lo Más Romántico De (2021, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kJOGuIefKXGtxKjBBZdERGT0j3gnmTcOQ",
+    "cover": "https://yt3.googleusercontent.com/5wofUdweXR-K2uGHQDH2HlVWrw4HQX2RTZU7aKJNCJm5bhViYsguYcY627Ao1PSv4f-MDBMEJQ00mgw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Los Bukis — Lo Romántico De Los Bukis (2003, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mY0tupQ9e1mHSkcuJ_EsfTXcOy8VuH_W4",
+    "cover": "https://yt3.googleusercontent.com/iQRpd183OLXkanp2bYUwMEVXC_QWQlO93b4FdGtywSxDCZT-4GGxGSJzkggAXJabOX9w2nX4RBR3XDM7CQ=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Los Bukis — 20 Kilates Románticos (2015, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kkCT_exquBi-uOwqaoxLUsZw8UwVXyjFo",
+    "cover": "https://yt3.googleusercontent.com/gbtUApiwAMFekw72XEwt2tU6odgE2SaJIO0bVxmFJBCTAm9WpdVqcfYXecUhKf6aelO1HrwCtNkJhk-zig=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Kody Rivera — Me Volví A Acordar De Ti (Los 10 Botes) (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lStPoEzvEwFGUxq0apFZJyknoBXf3Lo-c",
+    "cover": "https://yt3.googleusercontent.com/KwH7jMooeLbJrpwjWJ2Q8dw6aBupgcjCeh-ZwMyFfUEpXI0dw1sLO5Wtr5p7zOWJwCjnUHOCxhf4Y9Yd=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Los Vendavales de Adan Melendez — Me Volví a Acordar de Ti (2022, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lg2W_FZIrUXiLLCYKvA8ZFpQLalO8I--Q",
+    "cover": "https://yt3.googleusercontent.com/rZxh4CMDxGBuTfgc_TGxlxR3qsFUDG4rb8CiXfsZ3nAhwQnuBmR-lf1GghXSO69c76Ab2r52ufSvkX0=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Paula Rivas — Me Volví a Acordar de Ti (2019, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n5wZNU86Pe57nIw5-0L5Ej5pQFr39xTT4",
+    "cover": "https://yt3.googleusercontent.com/E_ALaEWCl0pS1ZHiZ75NA1ojdPJIGzlqXCtEEyi0cymNFYqrs0YSBZOW95Unw8o4F7sA-gyC-JjbDSM=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Jovanko Ibarra — Me Volví A Acordar De Ti (2017, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k1TEIdkTOtsimy2EABAav-sgVwCeXM0EE",
+    "cover": "https://yt3.googleusercontent.com/jDcCZtG2KB7I_rScT8nHPUMfSO-yH0f_wI-8UGjqLoEqS_j7dwjj67t2h_A_e849k6EwJO37puxfRNJr=w600-h600-l90-rj"
+   }
+  ]
  },
  "Los Bunkers|Vida de perros": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k7LmEIeWJL-xF9ma7B85wnbu5T5Dgw85I",
@@ -1493,10 +2283,22 @@
   "encontrado": "Los Bunkers — Vida De Perros (2005)",
   "puntos": 110
  },
+ "Los Estómagos|Tango que me hiciste mal": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lPu3DFwT_mRvMdWKANiZ5Zm-le2YspXlQ",
+  "cover": "https://yt3.googleusercontent.com/4bLiYkk2I36gzslWAbg4cyQoUP6QZzQx1bX3GfHRedLrTKdjCqP8VtAOwZLR1cs7sMx5jzTcRtrnVx5q=w600-h600-l90-rj",
+  "encontrado": "Los Estomagos — Tango Que Me Hiciste Mal... (1985)",
+  "puntos": 110
+ },
  "Los Fabulosos Cadillacs|Fabulosos Calavera": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lycLi0i2flqyOED2BrUKQv3vzJdmG6EjE",
   "cover": "https://yt3.googleusercontent.com/OJy9qUkG0eptUrJbfIVm1HKABhvm71la5QYwfqqCScy79MP85dz6Cv11dWN0wIPh_prMokdO64CWt59WZQ=w600-h600-s-l90-rj",
   "encontrado": "Los Fabulosos Cadillacs — Fabulosos Calavera (1997)",
+  "puntos": 110
+ },
+ "Los Hermanos|Ventura": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kxvD_xzLmD5D5HntQZFLKZ0DCwRiqHjfc",
+  "cover": "https://yt3.googleusercontent.com/9K5009W8w8FVEwMG6HV-POLniUT9aNT-0ydOrw-VUYRXGJGZNF0CEm8ubgx1KaQ_gkHW3S530hWbI6py=w600-h600-l90-rj",
+  "encontrado": "Los Hermanos — Ventura (2003)",
   "puntos": 110
  },
  "Los Jaivas|Alturas de Machu Picchu": {
@@ -1517,6 +2319,38 @@
   "encontrado": "Los Olimareños — Todos Detrás de Momo (2018)",
   "puntos": 100
  },
+ "Los Piojos|Tercer arco": {
+  "ytmusic": null,
+  "cover": null,
+  "version": 4,
+  "candidatos": [
+   {
+    "disco": "Los Piojos — 3er Arco (1996, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mhWksmNYlH5Dtc6KKOA6OtDnU7SzRQg4U",
+    "cover": "https://yt3.googleusercontent.com/bQtA45b-dcfFDJE9r4Ddtdss1XChOMgHMfmlvquUWA7RX6iDnic3JoO3da403j8pdC4O_t2fJ3AHN8sl=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Los Piojos — Verde Paisaje del Infierno (2000, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_myl7I-SIDvEEweK5OC7Zbe4wY_ljCIpR8",
+    "cover": "https://yt3.googleusercontent.com/uonePxKJ3nVxcyV73MRnkIYLJvW_oXB43dKGJu7xZY-VA513bqIOg98bs8NjJlU1zZF_GXI6YBNs93OIrw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Los Piojos — Azul (1998, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lNyGpzmWKbDoWXgRjON7VA5vSKZ_oFOU8",
+    "cover": "https://yt3.googleusercontent.com/j6jKI3Q087kLJfHKusQrfUClhcaX0kXPdgbT0NT0llHTM-ZmpJ4MFDkPZaf7pmIJCqabXDGepu4TWUwc=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Los Piojos — Ay Ay Ay (2007, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m4k-Zd9EdvIxVSoX65nJUcEIyIFrvG24s",
+    "cover": "https://yt3.googleusercontent.com/SPXMZyQ6vjrF-k3qjQG62tsJrNAfkogOK7lK-jJj1H9rXBqfM7ThKJXwhc4qMx6CG-Q337WEcE-3HVs=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Floating Stone — Arco's Third Eye (2007, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lI5Qiuw9Uc9pQQZAlT53oPtdg9iJRI8uc",
+    "cover": "https://yt3.googleusercontent.com/bAw78VeGKHuKoB3HACkvTSW6y5-x-hfJbvXY3jCewuvoWuJ4gOQekf4NHBz7n7Lwa-KpQILj-2-PBzZ5SA=w600-h600-l90-rj"
+   }
+  ]
+ },
  "Los Planetas|Una semana en el motor de un autobús": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n_C6YnMRvA76SZFYjUbFY_hdPQmmu0N5I",
   "cover": "https://yt3.googleusercontent.com/F4jEaRl0Gg3M7pOcnpp6amjhbRq1YFDYFFvIMU0mlicqaOnZclpLq-Yjqg5k9Bpo58EiPLzPSyWGs4A=w600-h600-l90-rj",
@@ -1535,10 +2369,22 @@
   "encontrado": "Los Prisioneros — La Voz de los '80 (Edición 30 Años) (1984)",
   "puntos": 110
  },
+ "Los Rodríguez|Sin documentos": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mdvOxZYabZQkWstvRu-AAAjeMd2T66W-E",
+  "cover": "https://yt3.googleusercontent.com/t5W8sU5CJLHoST6fj9La88tHkTL_1VDSbhUjR0vJl-yYfaKMc432WMujw2vfj3gKLQ-BXfpex1mPtFye=w600-h600-l90-rj",
+  "encontrado": "Los Rodriguez — Sin Documentos (Edición Aniversario) (2014)",
+  "puntos": 100
+ },
  "Los Shakers|La conferencia secreta del Toto's Bar": {
   "ytmusic": "https://music.youtube.com/browse/MPREb_ue6opy2qaYX",
   "cover": "https://yt3.googleusercontent.com/MZv5H7-wTPZ8bRvvJ_oPDA3GcW_gDEl2gO_Jv14hmFxoWbm84XSfT2PhoMcm2pOsEXVy6kuDt45h82nm=w600-h600-l90-rj",
   "encontrado": "Los Shakers — La Conferencia Secreta Del Toto'S Bar (2011)",
+  "manual": true
+ },
+ "Los Shakers|Los Shakers": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k_M6_U-R_nAfS2zBZbBGgqyU9x3WEcOPs",
+  "cover": "https://yt3.googleusercontent.com/0WwJ0gwmjneAAvyV8yfj48JBCTQ4vP7q2q_k3KPbUyRc7nOG-RQIJMjvG3HVxqKXPXEWptIYSCM-_C4=w600-h600-l90-rj",
+  "encontrado": "Los Shakers — Los Shakers (2011)",
   "manual": true
  },
  "Los Tigres del Norte|Jefe de jefes": {
@@ -1552,6 +2398,18 @@
   "cover": "https://yt3.googleusercontent.com/cu3E-FM5WmXZOUbrvoPGVpyZ3vd-lhAebf2ehzaEzCFzQMX1Y2nRT1JxePEkMae956sKT13CzLmaQovPBw=w600-h600-l90-rj",
   "encontrado": "Los Tres — La Espada & la Pared (2013)",
   "puntos": 100
+ },
+ "Los Van Van|Llegó... Van Van": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nASzUT_D9_7p_0lhwXFCsokU1KUD2jIJE",
+  "cover": "https://yt3.googleusercontent.com/fx6d2INIm02svYxZ5ajQ4qiAMaAfZDJM7vxw3UsC8c6mO_GqJCIhVN5bpfOOzaJ2Y2lOZwKKWuySUpY=w600-h600-l90-rj",
+  "encontrado": "Los Van Van — Llego... Van Van (2007)",
+  "puntos": 100
+ },
+ "Los Ángeles Negros|Y volveré": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lywIEtCpw3WtcH6Y3S4oH8BK93nKI5IGU",
+  "cover": "https://yt3.googleusercontent.com/JzOJpdvycBLYSefXhLb4I-PhOTsjhOLdAv0yCBuN2a3W1tpAA8-7Lxs4QjHZnmbjjw-jLIFxJQZpDddAqw=w600-h600-l90-rj",
+  "encontrado": "Los Angeles Negros — Y Volvere (1970)",
+  "puntos": 110
  },
  "Love and Peace|It's Been a Long Time": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lJMpvUoOdjBLkGKtEplKsNkzKaSRfYwSw",
@@ -1595,6 +2453,12 @@
   "encontrado": "MC Solaar — Prose combat (1994)",
   "puntos": 110
  },
+ "Madonna|Like a Prayer": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nLwvnLUysLw7HGCKlBKSuTr1YQurh3C44",
+  "cover": "https://yt3.googleusercontent.com/XJLTubAnaJDmIo6Vm1Qb0AzrEpK_-g3raFScRTkPaMF0wS8xY7tMbQictXUZlIPTV7DzjG6xfTlusiEK=w600-h600-l90-rj",
+  "encontrado": "Madonna — Like a Prayer (2005)",
+  "puntos": 100
+ },
  "Madredeus|O Espírito da Paz": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n6tuul0id9Uy_svRDqyUh6BWNuqqTFCt4",
   "cover": "https://yt3.googleusercontent.com/WtsQ_l0pzd-NNafylaSYrMLXo_ZvfPf1IDqwkwubYDxkIe2toRbrrcDye84vLDwho-uWm5MZa-YeMNduRw=w600-h600-l90-rj",
@@ -1617,6 +2481,12 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mVmNI7j1JE4pOJSvF3VlGj0--0lFKyLaM",
   "cover": "https://yt3.googleusercontent.com/e0Nb-C0rJ_xdU1CcXvfqrPH5whggHkGbu7oFq6wTiTpWQFUEx74IB9MUrh32Q1BkEJi_HDbgHcH_hEok=w600-h600-l90-rj",
   "encontrado": "Maldita Vecindad — El Circo (1991)",
+  "puntos": 110
+ },
+ "Maluma|F.A.M.E.": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nGw23B5OFa2gFhibzwllhHJwr7EkQcQ84",
+  "cover": "https://yt3.googleusercontent.com/lgC-6apYtiftF_8POUtgXXM1tP94HLO4hkVKcAvnQU6Bh3-BfPr650fqwsDtoeCtxaldEO3eEc0Who2F=w600-h600-l90-rj",
+  "encontrado": "Maluma — F.A.M.E. (2018)",
   "puntos": 110
  },
  "Manal|Manal": {
@@ -1655,6 +2525,18 @@
   "encontrado": "Manuel Göttsching — E2-E4 (1981)",
   "puntos": 100
  },
+ "Maná|¿Dónde jugarán los niños?": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_neSwYIOt-O4Yn8-QZLSl6qUD-bOKqZ0KM",
+  "cover": "https://yt3.googleusercontent.com/gv9YAyUQWGG0_T5lYaSHhXo2xt-i3WD9XFYa2Z3figSTsTRvRI9AcfS1LB6o7FYU-_p8uyVNLUoikts=w600-h600-s-l90-rj",
+  "encontrado": "Maná — ¿Dónde Jugarán Los Niños? (1994)",
+  "puntos": 100
+ },
+ "Marc Anthony|Todo a su tiempo": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mtwFBRzBTEXvQx6Am8Nw_Lr3SNiRvYss4",
+  "cover": "https://yt3.googleusercontent.com/jdgsKVrlstNAwEaeltekqjpyb0iNarv1CZ4NFc09XLsPc8petCon3PgnzQIVy1YP91Hc6eK_xpJc0c4t=w600-h600-l90-rj",
+  "encontrado": "Marc Anthony — Todo A Su Tiempo (1995)",
+  "puntos": 110
+ },
  "Marek Grechuta|Korowód": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lTed_6CD7KybCG9RsdjkkwEvg88pmS8OU",
   "cover": "https://yt3.googleusercontent.com/n39JktQ1spw58jSsBtxf_lXJ98wnonSDIUkca1eBsBpWv6VRkonIu_DUuRIr4YCB3Xoxahvk_ReOdNCW=w600-h600-l90-rj",
@@ -1666,6 +2548,12 @@
   "cover": "https://yt3.googleusercontent.com/nvsSyao4y351ea2IWp8QWH_SVM0g6FoeNFXlOM9RKoP785ti1o4FEPaZvgZjGovNLgcDfG0Ek81GQ0nE9g=w600-h600-l90-rj",
   "encontrado": "Mari Boine — Gula Gula - Hør Stammødrenes Stemme (2023 Remastered) (2023)",
   "puntos": 70
+ },
+ "Maria Bethânia|Álibi": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nHQvipuDD2jEwK-BMXpHmlXOY0V0BoQ-g",
+  "cover": "https://yt3.googleusercontent.com/_i9BvZGSnVHx5VE-uEtqxHs0tKYbf6chKJXnjPlV9MMyzeepIhToeXvZJuCOuTu_SWbjgugtrVjwCHDi=w600-h600-s-l90-rj",
+  "encontrado": "Maria Bethânia — Alibi (1978)",
+  "puntos": 110
  },
  "Marisa Monte|Verde, Anil, Amarelo, Cor-de-Rosa e Carvão": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lJ5lMPUd9bi3Gd4dfzWFx5QxNYgohu8oA",
@@ -1697,6 +2585,12 @@
   "encontrado": "Marvin Gaye — What's Going On (Deluxe Edition / 50th Anniversary) (2021)",
   "puntos": 100
  },
+ "Marília Mendonça|Todos os Cantos, Vol. 1": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nQGcLFa_WlS4C0W9Wxp6_kYWYYz9H8VTY",
+  "cover": "https://yt3.googleusercontent.com/heCGIk7aDBW1XJsZQs4z4clUK4LwEaiY0NlHneJ4TPw4W2EIc4keXlE_yOb9Pm3pS4JZQZ5v7bpWRL4=w600-h600-l90-rj",
+  "encontrado": "Marília Mendonça — Todos Os Cantos, Vol. 1 (2019)",
+  "puntos": 110
+ },
  "Mashrou' Leila|Ibn El Leil": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nvGfRJhRF2Dk-58f5YTugXdV0DuPvUkTU",
   "cover": "https://yt3.googleusercontent.com/PMagK0nvmRRICnFRZVXb598dhmXlvS3xp471csoukYI8nMuv-gPjTmuLCfFDFvwFllUGiklAd275EGs=w600-h600-l90-rj",
@@ -1708,6 +2602,12 @@
   "cover": "https://yt3.googleusercontent.com/404Cm9Szlq6MCPaoZvTrAHnSxtZ-S94ZHM1TdkyZEXa0Ploie1hKYDqcGw-eDEVji75Cb5DLzB20iIJm=w600-h600-l90-rj",
   "encontrado": "Massive Attack — Blue Lines (2012 Mix/Master) (2012)",
   "puntos": 100
+ },
+ "Master KG|Jerusalema": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lApxYzVdG4M6OL8UpfC30779eQupNM-RY",
+  "cover": "https://yt3.googleusercontent.com/59_OPB5GZJ25bVSRwgBn-x_5Fe_YdAcB1np4En1I9ppJkQQzbXPU3G3FRJelfdxL86AKLNVh6epk0EDH=w600-h600-l90-rj",
+  "encontrado": "Master KG — Jerusalema (Deluxe) (2020)",
+  "puntos": 110
  },
  "Mayhem|De Mysteriis Dom Sathanas": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kVUMtWBjuOqGhqSFq2NzNRK76G6eMAkjY",
@@ -1733,11 +2633,23 @@
   "encontrado": "Mecano — Descanso Dominical (Bonus Tracks Edition) (1988)",
   "puntos": 110
  },
+ "Men at Work|Business as Usual": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m01lRp7E84m71fmSVorJueKactCFhEOk4",
+  "cover": "https://yt3.googleusercontent.com/EAT2VCtaMyv3TokdBvlDrAskjpgb1bPXBvFlQay0We8X8ZmqnQ43RNtwR9YgcDFFQUvZuD9sO9FVaKMJ=w600-h600-l90-rj",
+  "encontrado": "Men At Work — Business As Usual (1981)",
+  "puntos": 110
+ },
  "Mercedes Sosa|Mujeres argentinas": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nF9k8G-ghKE-0j2bXzkgsWAj3P8ydCp9A",
   "cover": "https://yt3.googleusercontent.com/QdaS_qU8kub5K2cwT6LtwtwGOReP8_wMos5ZW4WINYCsSnlIvqRLb00wG-QoooCZ3S7c8MPAoo52zks=w600-h600-l90-rj",
   "encontrado": "Mercedes Sosa — Mujeres Argentinas (2010)",
   "puntos": 100
+ },
+ "Metallica|Master of Puppets": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lSza7aA85vMKSEiQ0wDr1nkAXpwO80x9Q",
+  "cover": "https://yt3.googleusercontent.com/YArfdE0OKeDbWBrrps0MPrrVEzkMwu-SmUiDQV7VbfaS1eSqhA29i_IkD3RnTuG_g9MrlQQBbjCugZN0=w600-h600-l90-rj",
+  "encontrado": "Metallica — Master of Puppets (1986)",
+  "puntos": 110
  },
  "Michael Jackson|Thriller": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l1U925dsiDi2DqlG-KCbODG6BaibpxbQE",
@@ -1781,11 +2693,59 @@
   "encontrado": "Milton Nascimento, Lô Borges — Clube Da Esquina (1972)",
   "puntos": 110
  },
+ "Miranda!|Sin restricciones": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kZbZx24IMkJthyjgXzDVQ7R4NkQ_PSKQo",
+  "cover": "https://yt3.googleusercontent.com/MG1V4bdn3vTVvsT8a0qqyEyncxny8jUwRXCzR5m-t7S20om1BD3L1TDvoHO2R7I_edjlxup-sMnJi2_f8g=w600-h600-l90-rj",
+  "encontrado": "Miranda! — Sin Restricciones (2004)",
+  "puntos": 110
+ },
  "Miriam Makeba|Miriam Makeba": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n9GpEfpSD36uQ8sNnUMOvayjlXftjzU4I",
   "cover": "https://yt3.googleusercontent.com/pCTxQ1_em8rCJKbPAIJhcmgFDB_ls0Xz8fCmQzRscDVN1fSoUbZBiZ_XhHyS8f8NkK3Ggmu-rHiCE5OM=w600-h600-l90-rj",
   "encontrado": "MIRIAM MAKEBA — Miriam Makeba (2011)",
   "puntos": 100
+ },
+ "Modern Talking|The 1st Album": {
+  "ytmusic": null,
+  "cover": null,
+  "version": 4,
+  "candidatos": [
+   {
+    "disco": "Modern Talking — The First Album (1988, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mkFgv66jNxbC01jyi65SLN2ARhHXxasKQ",
+    "cover": "https://yt3.googleusercontent.com/4EX-uddC-kUXrtufa6xg17ZkC8jMm9fuu9vqbDk5MoayROUfYpVe17kDsYBWsMvpiNU-2yea7imeK1A=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Modern Talking — The Golden Years 1985-87 (2002, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nH_Debx7GZE9Wc4PIPuKtWf8qgnHw_HLA",
+    "cover": "https://yt3.googleusercontent.com/YcQLdA_W921TklKiJHUXecUgRA7p-jGbQFnJcqN5yv2imJjg0IgmQwD02S1-gApAoIspvBcoLF-f3KE=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Modern Talking — The First & Second Album (30th Anniversary Edition) (2015, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nMWWXSO7iVH-DW7Zyg_CZew6-PNVo9qmk",
+    "cover": "https://yt3.googleusercontent.com/ZIdjEyWXfrkuSK7I5PBO45DhO2A3nrOlJMG-WrsFlAoGUE8s46YF1VQrCyYd_fH7x_YMPHtApPrdbbg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Modern Talking — Let's Talk About Love (1988, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n0u28MM2bF117oKTSeUOwQGbhbHjovt4I",
+    "cover": "https://yt3.googleusercontent.com/31gQwmEGi5mGGnQf7jRHHl_mqQZPv1ZzlXigLwAWrPJmPIGHvIgXP8Ihh59aXLR7ycOqgf6Kj2XTtz-BnQ=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "King Lotuss — The First Album (2024, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mKHlx61O_fCR3BDyJlb2sopWyWfcThYq4",
+    "cover": "https://yt3.googleusercontent.com/onYEFLEYh5mkWHnBc5hxNYMDadWJ3zXPKN8st5__UPDECorRlSW7M_0xbajLojsaM0krBfrTWqustnXT=w600-h600-l90-rj"
+   },
+   {
+    "disco": "브릭 — The 1st Album (2012, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m3jiNsb0-_WK6ZQJa1IGKat6c8ZjbNKuY",
+    "cover": "https://yt3.googleusercontent.com/hzqihm3H_hSM1COsAcICkXUGV43wbftciwiToZsoGcA1WOg-XXrCiu8eGx7xAMnYLHM6rE28GVJkvnQ=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Johipmo — the 1st Album (2026, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nuL_AFPXJRQbl_0h5tsDE0fEkXIvyBb_M",
+    "cover": "https://yt3.googleusercontent.com/kjlmUhb5RskX9W5DWestnED9-EqO8XgkuPaUZ7tkf77tyJ_h0WIqGHJIgSxux71h0kzlb8CoorMIgL0m=w600-h600-l90-rj"
+   }
+  ]
  },
  "Mohamed Mounir|Shababeek": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k_DeaKt1kG2Y-PLyJ2lfu7ttTl02CghEM",
@@ -1841,6 +2801,24 @@
   "encontrado": "my bloody valentine — loveless (1991)",
   "puntos": 110
  },
+ "Mylène Farmer|L'Autre...": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lMzve-BXy5GyXY9bh05ZJLacWOZPFFDqY",
+  "cover": "https://yt3.googleusercontent.com/BulOco5Xo4IVf9zDbZpKjUxZ8r41S9mQNPEMXMN50kqb4W5pPg1D6eHDG34A6HqSua5gu9Ainso9RirT=w600-h600-s-l90-rj",
+  "encontrado": "Mylène Farmer — L'Autre (1991)",
+  "puntos": 110
+ },
+ "Márama|Todo comenzó bailando": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nTgqFvSjipd5va8ti7L03W9m8cF66sPI8",
+  "cover": "https://yt3.googleusercontent.com/kCGFJ7Yw_PwfsvbE8Trny9zSoeVq54SPs_-YcAnsFgQg-WelQRVQMBWvd_iV2OsgfbLBo8pvp6p8IS6T=w600-h600-l90-rj",
+  "encontrado": "Marama — Todo Comenzó Bailando (2015)",
+  "puntos": 110
+ },
+ "Måneskin|Teatro d'ira: Vol. I": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_njK1hBo6EsQhbjvfPA_vG2eM58bAWIsKE",
+  "cover": "https://yt3.googleusercontent.com/hxO_ffTTFP1Xyl2AnDh4FI81Q-LD9dUXqTop3o2DBUwZ-bUSPXQG69nFvgeEQ9TKzPneIhYg3UfmWz8=w600-h600-l90-rj",
+  "encontrado": "Måneskin — Teatro d'ira - Vol. I (2021)",
+  "puntos": 110
+ },
  "Nas|Illmatic": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lh8IDILeWhuRYlJsOS7DndJkBr94VnKcY",
   "cover": "https://yt3.googleusercontent.com/iZi5OosrE2sMR4X88FCFM3yBv-Uh-C-kKRbtolbVgyniO7pKHFiD3RjdLypWVnHHAzjus-eMMmfHRERq=w600-h600-l90-rj",
@@ -1853,10 +2831,28 @@
   "encontrado": "Natalia Lafourcade — Hasta la Raíz (Edición Especial) (2015)",
   "puntos": 110
  },
+ "Natalia Oreiro|Tu veneno": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lrzNZ9NkEqLBDxYSKxgGeVAXGLLSJt3N8",
+  "cover": "https://yt3.googleusercontent.com/mIDVEdhGKiuRUVvqHrWGjRBIBHu0QMjUkO2TFKXLKbwC5T9zx5vJSQBIIQBEV3dymkSHsmMc1PtUGFqs=w600-h600-l90-rj",
+  "encontrado": "Natalia Oreiro — Tu Veneno (1999)",
+  "puntos": 100
+ },
+ "Nathy Peluso|Calambre": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lXk2Wue2VRCopusZBJ5rx4F41q_5h7MuY",
+  "cover": "https://yt3.googleusercontent.com/gUOoS4LMwWZFiGaKjLhutiW5tlBGkXF_xbzh37wcT8OC7UUbF_G_l_VuKPW5rF_yXeCmg9eTg6U98x9T=w600-h600-l90-rj",
+  "encontrado": "NATHY PELUSO — Calambre (2020)",
+  "puntos": 110
+ },
  "Neil Young|After the Gold Rush": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lWFGzDJxJDubx5-hluH_jkfoestezWraQ",
   "cover": "https://yt3.googleusercontent.com/zrJZnkoiQPYkFZUKPIxJfFH9Q-wLu91sPjyCrzgcaVXgEEol572c9I_mtjePHaziWEF1anjAqdGNHW1D=w600-h600-l90-rj",
   "encontrado": "Neil Young — After the Gold Rush (2009 Remaster) (1970)",
+  "puntos": 110
+ },
+ "Nena|Nena": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kmr1A28d42H4Fa3VFWQ3Px_gEoqZorTn4",
+  "cover": "https://yt3.googleusercontent.com/JQVeGRgNEtE-TA7g7bcUCLtvrK4XVJJEDvsCn1JT8Zn_htstL8mycNykNBqkLhnjGRoypa5sUsamVw4=w600-h600-l90-rj",
+  "encontrado": "Nena — Nena (1983)",
   "puntos": 110
  },
  "Neu!|Neu!": {
@@ -1865,11 +2861,64 @@
   "encontrado": "NEU! — NEU! (2012)",
   "puntos": 100
  },
+ "NewJeans|Get Up": {
+  "ytmusic": null,
+  "cover": null,
+  "version": 4,
+  "candidatos": [
+   {
+    "disco": "NewJeans — NewJeans 2nd EP 'Get Up' (2023, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lLXcmlXKis8WKClqvQEJnL7O_jUxUXr3s",
+    "cover": "https://yt3.googleusercontent.com/FzLKj6zFEJna0gRNDeZRH4nuQwEyN-YbCaC-bIGLoia6EhirHUachdvdEdR3VdB7pArgFCW8mtpLPL0=w600-h600-l90-rj"
+   },
+   {
+    "disco": "NewJeans — NewJeans 1st EP 'New Jeans' (2022, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lxuD5WJ6rLmZZRUS9rVSot3WtE8BF4sc8",
+    "cover": "https://yt3.googleusercontent.com/yg7U52lN4NMHddFXE1de6d99puDNeC-1U6q5PnLjXPatrexqW9AOoWC8a5EJBULlXraaEWU8OvKrFYrp1A=w600-h600-l90-rj"
+   },
+   {
+    "disco": "The Remix Station, 로피 뮤직 — If NewJeans Made LoFi… (2024, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lAU3hG0MKJnLcp7lT0uAW9_t-nJD_PWoI",
+    "cover": "https://yt3.googleusercontent.com/979U8FTuDJcf6F9k2zvYzIPVAIh86u2-WrfHt7wNO5Xpjf_aFdWHebXzNbJAf8Bmfc16711_MYr9JlT4DA=w600-h600-l90-rj"
+   },
+   {
+    "disco": "The Dreamer Piano — NewJeans Piano Collection, Vol. 1 (2024, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mW4HfPLY-b3OBa1CSo_xPJZGF5Gav_PTA",
+    "cover": "https://yt3.googleusercontent.com/mx_gi3Zr9MzixlpFgXKculCiNmbdqqX4btS6efArK-G8Og4p3eKB1hPoo6_fP_4wXUpFuaeLgJf4YaY4WQ=w600-h600-l90-rj"
+   },
+   {
+    "disco": "King Sunny Ade — Get Up (1990, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kwtKXgzYiEchWbMg83Qq2ru4ulKuwYsI8",
+    "cover": "https://yt3.googleusercontent.com/zLCjlQ-DMsV1fnlzrTqSkmK47yEGJ3DuNYOKST_wmEoYSWhj9aYk7us8xLD8LzDdtMqiYRzMoPQPQ2Yr=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Daslickmane — Get up (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lRbJUJRbPMHutUkk76LTuEfoZqM2mdpgQ",
+    "cover": "https://yt3.googleusercontent.com/LUCmqMFKJBgFsWqtReL9p8Z06gIiwyn2P09wcaHU8RgojfFfuUlLn_whnQZq2GyAJmM_hxu_bHIHQ_Ni=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Nate Dogg — Get Up (2003, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kX15JKj56IS--zHuAtDY84-8UJWeWLw7Q",
+    "cover": "https://yt3.googleusercontent.com/1cggi_tRwmvu95hqVZTohtzpIySRaRNFujiPE9jjCqUUwetyyCZ-V0gCb3XOaFR7x6Z56i40SAQbZuBI=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Motivation For Life — Get Up (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kl7y5wWPUax-cppOcYDX3NcBex19MfYx0",
+    "cover": "https://yt3.googleusercontent.com/Z7CJzA_QlvvL2Yw3yDYTIPJt1SlOdf3N2ssr2kMLsKpAnjHj2pH3MlAkvuBwFbXJ7fp4rvM439SJ0gi7zQ=w600-h600-l90-rj"
+   }
+  ]
+ },
  "Nick Cave and the Bad Seeds|The Boatman's Call": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m62NBYUeT6F-FcULEUA4RfiwyIWfE5emY",
   "cover": "https://yt3.googleusercontent.com/hkHACooMS4NG0lz45fAqtavgyx_OZeTqT4iaqHEXtsWpq5T38h6lX2QeljGRjE0m2Ko5UmPloE_6RTpvBA=w600-h600-l90-rj",
   "encontrado": "Nick Cave & The Bad Seeds — The Boatman's Call (2011 - Remaster) (1997)",
   "puntos": 110
+ },
+ "Nightwish|Once": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lXzGUVs_phNtEguid99ru6rBokMQDHwhQ",
+  "cover": "https://yt3.googleusercontent.com/Ovm1iw4v5xdz_6qqJcKdliuzg4230p2w3vVaCqSxWy6IzK5qRz2sUBXtbjNHC-mM4zlWzTFwRzyN-UQ=w600-h600-l90-rj",
+  "encontrado": "Nightwish — Once (2021)",
+  "puntos": 100
  },
  "Nina Hagen Band|Nina Hagen Band": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kCn_R2TLgmqYExDBBHh32j6mSGcXkXvaI",
@@ -1935,6 +2984,24 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m56nU4mN8C-UlEJ9brb2DsGM7fZosbaaw",
   "cover": "https://yt3.googleusercontent.com/8o_npyfTMfZQxcmG9o609vPYJAKaGSe6gXWpMeiHJnSsdV_s72XNxpRalgFLuivrZtOY6GnYIkx-rhY=w600-h600-l90-rj",
   "encontrado": "Nusrat Fateh Ali Khan — Shahen-Shah (Real World Gold) (2015)",
+  "puntos": 100
+ },
+ "O-Zone|DiscO-Zone": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lcUTgo_zo7CproN3iZIw_sh7Hk-mkQ8TE",
+  "cover": "https://yt3.googleusercontent.com/093f4jJCt0FmBh8WcC8pXMgOu_kX0CfwJC2N1x81Nm7Hkku2y0wR1Z9t_McoWtsk4OgY05my7091jbWR-g=w600-h600-l90-rj",
+  "encontrado": "O-Zone — DiscO-Zone (2003)",
+  "puntos": 110
+ },
+ "ONE OK ROCK|Ambitions": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nXl6iTXXc_-w6GgjleHIH0bPkBcXpXvEU",
+  "cover": "https://yt3.googleusercontent.com/1G4Av46VZALzYgWQ8qoEn7MviEQfeBACcp5yen21kWpumaD1k01uJSeVTQ_Yq1AwVmV4yLPge-rdyY0=w600-h600-l90-rj",
+  "encontrado": "ONE OK ROCK — Ambitions (2017)",
+  "puntos": 110
+ },
+ "Oasis|(What's the Story) Morning Glory?": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kunInnOpcKECWIBQGB0Qj6ZjquxDvfckg",
+  "cover": "https://yt3.googleusercontent.com/fyQACpdbGxnxcwWa6ogy2qujdidjDvv3WvpGJRthh8ffCCAYs85MnKp1tQ4tpNhZLvizPhYE7T0kiMDI=w600-h600-l90-rj",
+  "encontrado": "Oasis — (What's The Story) Morning Glory? (2014)",
   "puntos": 100
  },
  "Ofra Haza|Yemenite Songs": {
@@ -2003,6 +3070,24 @@
   "encontrado": "Osibisa — Osibisa (1971)",
   "puntos": 110
  },
+ "PNL|Dans la légende": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nWZwM5bpCPKP4TqnX0ZkxbhGxPb34HdsY",
+  "cover": "https://yt3.googleusercontent.com/vqJm-6XrXmmk4kwH749J8K97JrAvO0D48-fBb9NMyrp4o1FS9bW1Ot_1I1AcbJUx_DDcas4ruCEH0Z8=w600-h600-l90-rj",
+  "encontrado": "PNL — Dans la légende (2016)",
+  "puntos": 110
+ },
+ "PSY|PSY 6 (Six Rules), Part 1": {
+  "ytmusic": null,
+  "cover": null,
+  "version": 4,
+  "candidatos": [
+   {
+    "disco": "PSY — SIX RULES, Part 1 (2012, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lYkxZsBhIzkjxkltUK3k8vdt8IDTuQLvw",
+    "cover": "https://yt3.googleusercontent.com/zCv7rmhnyBrEBtY_ULN4G1GHLNMe3V12h9oBODXaoIkDsuEfCYZLMptxqymvjk1rx3IdBafVsPNnOHg=w600-h600-l90-rj"
+   }
+  ]
+ },
  "Paco de Lucía|Fuente y caudal": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k1Pjk0MaBukt5yuBexhw-X7JC08SRAL08",
   "cover": "https://yt3.googleusercontent.com/YzW3wA2YF8BhqlFuU42oN5BD5ROMWu-o8dQcTdiSynNkwMIokzU-dxcRKlg7Ru6xJUG3qcnUzPOGCXTtrw=w600-h600-l90-rj",
@@ -2039,6 +3124,12 @@
   "encontrado": "Patti Smith — Horses (Legacy Edition) (1975)",
   "puntos": 110
  },
+ "Paul Kalkbrenner|Berlin Calling": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nmP9dO8BZ-n5oXECEBhijjH5qKAlF3XGw",
+  "cover": "https://yt3.googleusercontent.com/sRPF4Pjm4LZNGvqt7SMUvXpgXmhtnadbn-ssIX9IRlTrEnJImpgidjGEBq9j8vzWTaR5mBljIKQb0BcN=w600-h600-l90-rj",
+  "encontrado": "Paul Kalkbrenner — Berlin Calling (The Soundtrack By Paul Kalkbrenner) (2008)",
+  "puntos": 110
+ },
  "Paulinho da Viola|Nervos de Aço": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lqB51woXS7kwiUKFHjPISxkvDoGYoGbHE",
   "cover": "https://yt3.googleusercontent.com/IghR2EGaj5pRIs7vrvxul9BxjUArHsRgL7eQujgYZNMJusCb7Oi-eTmKT8iCP7ZpxKhd3wC6KXAxefQ=w600-h600-l90-rj",
@@ -2057,10 +3148,22 @@
   "encontrado": "Pescado Rabioso — Artaud (1973)",
   "puntos": 110
  },
+ "Peso Pluma|Génesis": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nf51BJalRfwOQHV5HblLrTRiAvA4Ta-Dw",
+  "cover": "https://yt3.googleusercontent.com/0EFnQzgDuo1knRgOVTFeajx7nxqF8lZ-MvaDibDv62BO5MzL-hmE1diFYJz9aQIn1GMJJ7jwmKk5WnmG=w600-h600-l90-rj",
+  "encontrado": "Peso Pluma — GÉNESIS (2023)",
+  "puntos": 110
+ },
  "Peter Fox|Stadtaffe": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l_jdnskw4iCqONONrhTGYwWLedts5oukM",
   "cover": "https://yt3.googleusercontent.com/3tUCZZ8HidLaief8O5K6e7APJQW9P1k_KR8glmU6aWjkv7sTy0yzTUNrq6sg_tM261Dx-u3h38mZSTor=w600-h600-l90-rj",
   "encontrado": "Peter Fox — Stadtaffe (2008)",
+  "puntos": 110
+ },
+ "Peter Tosh|Legalize It": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k4eLDldmX7LgfR4Dgd2nL6KAKr9ltRi0U",
+  "cover": "https://yt3.googleusercontent.com/xVh4ryglkNrcmEq321uzG4EQybXDw26PzT4SfGdsfsYWqjJO0GuFWRdVly17pmbOnSIFmNTljfLhzeY=w600-h600-l90-rj",
+  "encontrado": "Peter Tosh — Legalize It (1976)",
   "puntos": 110
  },
  "Phoenix|Cantofabule": {
@@ -2068,6 +3171,12 @@
   "cover": "https://yt3.googleusercontent.com/IRMSsCKu7Y-FK2i-Tyegq4Pr4uvYpnwl1XK49DqPAMiebg48_ir4DgCFdIQnYtnHmpf75gOTdhK1x2Nv=w600-h600-l90-rj",
   "encontrado": "Phoenix — Cantafabule (1975)",
   "puntos": 75
+ },
+ "Phoenix|Wolfgang Amadeus Phoenix": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nYu36677_kHTnl3MB2emGWb9UTcKt3OPM",
+  "cover": "https://yt3.googleusercontent.com/atX0HYZyj-i1Wce_xYDBQN0RpA4bd2ae-eiF5ovyAVvJSACnVLnAn2Q5Yi1ulA0ON4PCrOlCrN3h0kI=w600-h600-l90-rj",
+  "encontrado": "Phoenix — Wolfgang Amadeus Phoenix (2009)",
+  "puntos": 110
  },
  "Pink Floyd|The Dark Side of the Moon": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lrCrcAdxFG4aMzMrebs7o9TU384xyF240",
@@ -2115,6 +3224,12 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kj3bRiY4AWPAfIZ3HFe66YiYB-sKbug-0",
   "cover": "https://yt3.googleusercontent.com/BWz1TypZPFmmm62kKqm9TKP6kpf99V0Ln9eoetNTljEw-WwNtS0fTYtsHZAp1wvWTwQLScwdE1R2be0m=w600-h600-l90-rj",
   "encontrado": "Public Enemy — It Takes A Nation Of Millions To Hold Us Back (1988)",
+  "puntos": 110
+ },
+ "Queen|A Night at the Opera": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mQGa-V4qspfisNHu1kXthY1w93yJNT0rw",
+  "cover": "https://yt3.googleusercontent.com/nLn1gxvYiZqzXOY9HyUXVXbFtmR5nhY8sDpbvBT1aw-Ejjsz__Nz90sZoc4nZgff2sf8WjowuVRVBlBTww=w600-h600-l90-rj",
+  "encontrado": "Queen — A Night At The Opera (1975)",
   "puntos": 110
  },
  "Quilapayún|Cantata Santa María de Iquique": {
@@ -2177,17 +3292,78 @@
   "encontrado": "Raul Seixas — \"Krig-Ha, Bandolo\" (1973)",
   "puntos": 110
  },
+ "Rauw Alejandro|Vice Versa": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n7TsTfaJWU4PWbx-ALU6rzvo4n3AXXua8",
+  "cover": "https://yt3.googleusercontent.com/PGZvpR1LqIYvJd9g_CB0n_3EDumnPAA4kDo7vUqLhQ5vkrwwaNsEkc6jnsmx-ZwPenhnDmNq3Tvt_urCiA=w600-h600-l90-rj",
+  "encontrado": "Rauw Alejandro — VICE VERSA (2021)",
+  "puntos": 110
+ },
  "Ravi Shankar & Ali Akbar Khan|In Concert 1972": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lrwkQ_akumU9156Eoe3ChlFR2n6Cltb0o",
   "cover": "https://yt3.googleusercontent.com/v32faIzcEcEm0UbxAGplV9ebKO0YGLzSlQ4fkiAaCYC5BJ2aIS1TXqByDWqI76X_yf-SOD4niibx-a0U=w600-h600-l90-rj",
   "encontrado": "Ravi Shankar, Ali Akbar Khan — In Concert 1972 (2020, Single)",
   "manual": true
  },
+ "Rawayana|¿Quién trae las cornetas?": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k44ZTBUkrUC-IrSmgKGBJ9IdTSGjmJyIg",
+  "cover": "https://yt3.googleusercontent.com/S5Gt1N6qogU9st5mcvDeL1AZDfN3lZj9DqGu4UzEo_4c51GclMK5OHWMvTLsEpAhJMpfkWw4wndh6XNX=w600-h600-l90-rj",
+  "encontrado": "Rawayana — ¿Quién trae las cornetas? (2023)",
+  "puntos": 110
+ },
+ "Red Hot Chili Peppers|Californication": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kTnNQq084U1cNShZyo2NpbMRg2-bbuMco",
+  "cover": "https://yt3.googleusercontent.com/X1AmAdIuHAwKhvQ84pqdZhERpWqfDeDM9i8XSnrDTISy7xtdflSXEoQiQyDJfZ6NDi3vh399e_MAcdvJ=w600-h600-l90-rj",
+  "encontrado": "Red Hot Chili Peppers — Californication (2004)",
+  "puntos": 100
+ },
+ "Rema|Rave & Roses": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nl_5iiyL6nR3dXbi1PWuLDsZyYDFXWVUU",
+  "cover": "https://yt3.googleusercontent.com/wQ51viYHy2IXMw_YPLQv0O869rYBjIWVJ1f52osf9HcDckL7Lc5DVRBI0yYw_3sWwJBOCFDGRRQ60xSJ=w600-h600-l90-rj",
+  "encontrado": "Rema — Rave & Roses (2021)",
+  "puntos": 100
+ },
  "Remmy Ongala & Orchestre Super Matimila|Songs for the Poor Man": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kEwvW9KVpJheblbRqUlqPHJ2gq4JgqQzc",
   "cover": "https://yt3.googleusercontent.com/7kcK8hWElRxcfOp0MkB6XIgS1j65HBhxXadGp_mQIA0-bI7-ZHf26uQXnLNnUxDBE6HN1BzeENEAYOn8=w600-h600-l90-rj",
   "encontrado": "Remmy Ongala, Orchestre Super Matimila — Songs for the Poor Man (1989)",
   "puntos": 110
+ },
+ "Renaud|Morgane de toi": {
+  "ytmusic": null,
+  "cover": null,
+  "version": 4,
+  "candidatos": [
+   {
+    "disco": "Renaud — Mistral gagnant (2010, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kUHovH8P__RO1_m0pM8S3zBVkgpkMc8R4",
+    "cover": "https://yt3.googleusercontent.com/uK5Awxc23QfCd0baBl0jHPOUlAm1YEoa-DcMveB894k4TbfTI_7AUM-sDurBJX66a06vaGtGfB8xy2s_=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Renaud — Morgane de toi (Live à La Cigale, 2007) (2025, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nzzn-03xxCjmA9qnaOsvHsByhdvx0scB8",
+    "cover": "https://yt3.googleusercontent.com/aP0TUw048WJ7dg_b20OAWuFSVGuam8JYAzXzECVoW2k6SRrtcgVIVdNQB2I9uS5jMGzuy0EWI8E3smF2=w600-h600-l90-rj"
+   },
+   {
+    "disco": "NéoS — Morgane De Toi (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l9kxS3BRtXISMt2Vr-GvQ4_6Si5lGe4Dw",
+    "cover": "https://yt3.googleusercontent.com/7Abz8-epa8gIgJCxrFWAvjsqSFF4yENJ-bbHInq8ZdUCWzm5S17uQnD6bBlYX6Nds9UTaUwalxEZqVbW=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Renaud — Tournée d'enfer (Live) (2003, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m_slZ1E0KGfVhZFVnoIDDa1wF4VhBORIE",
+    "cover": "https://yt3.googleusercontent.com/ahwg7xvngTQ3EoCWBbirbSrPNKCRI8CweKX6d3mb-ABF_uOx7mqgYUCXBru59otrL5nEDM-UYF2EVW8=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Lisa Léonne — Morgane De Toi (2023, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nmpDFrS46MJA0PuyZgZXJdegFBZA71JkI",
+    "cover": "https://yt3.googleusercontent.com/vHwkRCMTIc07pb4xjqJlbGrpo9EztAGVJAKi99X2713QvgW_ME9wEunUWZk9lnB2yiWyxBS-hBSPW8m_=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Renaud — Marchand de cailloux (2010, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_laRrf0GbB9QvXmXNA4YgifXpJsRUmLYTA",
+    "cover": "https://yt3.googleusercontent.com/mZRqKTM_wM6vwEkVTyn4wVFrlDPlngWXypN7M9bTSkq_R5B5jX1-ppFoCU3fqCLEdinZZxIAT0fhcNrG=w600-h600-l90-rj"
+   }
+  ]
  },
  "Republika|Nowe sytuacje": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m6RmZWDLrV_PMrbkyXcUfcdOO2WHa0UmA",
@@ -2201,11 +3377,77 @@
   "encontrado": "Ricardo Arjona — Si El Norte Fuera El Sur (1996)",
   "puntos": 110
  },
+ "Ricky Martin|Vuelve": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lsFWz32jSwz8TMFy3pzuYjE3sn0p09m8w",
+  "cover": "https://yt3.googleusercontent.com/-5ERglsl89vXAab0pvyySDBaMiIYp7XJrcQG9_gyHXih_AOzdn1xFo0bgJ5fL7yvaeeDj_eBzq89bvI=w600-h600-s-l90-rj",
+  "encontrado": "Ricky Martin — Vuelve (1998)",
+  "puntos": 110
+ },
+ "Rihanna|Good Girl Gone Bad": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kmBj_RPVd1OX5fKpW1aApHNqf2_Qxg8To",
+  "cover": "https://yt3.googleusercontent.com/YJYuSXvbZnUZk72qEDK7hGdzxxswTb8TUfWIz-rO6i5e05Icr8lFRTxvqtarVqwA3YD6KyhpXjPqee9v=w600-h600-s-l90-rj",
+  "encontrado": "Rihanna — Good Girl Gone Bad (2007)",
+  "puntos": 110
+ },
+ "Rita Lee & Tutti Frutti|Fruto Proibido": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ljQeSWE5wF4mnrJ7Hu22ERd0h-eP42Bps",
+  "cover": "https://yt3.googleusercontent.com/PP5Sb5d5aoxV80zYs-Sd81Ihg8qdA-cZ6fU-bqXkOrW4sG07BRsbSfGrnduBH7wGEy17lqOj0DDOdS5D=w600-h600-l90-rj",
+  "encontrado": "Rita Lee — Fruto Proibido (1975)",
+  "puntos": 110
+ },
+ "Roberto Carlos|Roberto Carlos": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kA6lHNUkPfTDAfGnHUnoAtOPNAnqiWJZ4",
+  "cover": "https://yt3.googleusercontent.com/8hiLPbqO3yqdr4xPpbH3oBp96Iv6UXvyeMYnKGnxXndWmkZKS6vQ0vJVHh1qJ2oMNRJ1y-aBs8tu_IZLPg=w600-h600-l90-rj",
+  "encontrado": "Roberto Carlos — Roberto Carlos (1971 Remasterizado) (1971)",
+  "puntos": 110
+ },
  "Rockdrigo González|Hurbanistorias": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nvCrpLoQxm-rajxxlHb-SCIlxLvxbn-KM",
   "cover": "https://yt3.googleusercontent.com/m0YhfPlOQd5th_Qw25QKtVdJmNc5z3saRBQGpd3P0npiBCxgOD9wbbcivdjywyoT9DFhxhJ_Inht9q8=w600-h600-l90-rj",
   "encontrado": "Rodrigo González — Hurbanistorias (1983, Album)",
   "manual": true
+ },
+ "Rodrigo|A 2000": {
+  "ytmusic": null,
+  "cover": null,
+  "version": 4,
+  "candidatos": [
+   {
+    "disco": "Mustafunk — Rodrigo a 2000 (2020, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mlPPAjDmUiZwXKo2IolPyFYMVv8xdKIsw",
+    "cover": "https://yt3.googleusercontent.com/woHImPmeHU5RZ05hg4bePNZGVm0-6IiXc6c1XiH0tLcVbOQuX-2HfgH7Mqwmhlvb54Qotvv9_LIBbgET=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Rodrigo — Cuarteto Caractieristico (A2000) (2000, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k39FGJp5xtbvRj_KyKp3M9UoQfTwe3KT8",
+    "cover": "https://yt3.googleusercontent.com/w1FopZRx_NFiK3ZQo5OXqQYYN8jQLdNrZ8pEykBcoLOoVhAKKOdXa-ATKT4tI7evnaOHqKq9yECXi3cm=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Rodrigo — Rodrigo en el Luna Park (2001, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kfgYFCo-At4bjJuXq8seBQOxgm7nA4Nxs",
+    "cover": "https://yt3.googleusercontent.com/mbto_hyH6UwM2JagNk9bCbA4RRfqYdHIX-Wuki-PwaFUKsXOP9I4ZmpeHsx0-hjkvxKcmvscJF88E6-0lQ=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Rodrigo — Rodrigo - La leyenda continua (2010, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mRfC7PRT1j3EciWJxBC6PlfH3vkdwlNos",
+    "cover": "https://yt3.googleusercontent.com/GgkPNJaWT-GnZV_9fmTdsX6AQb7m-tjwYDSJjavvGb5jTryhVvU28vke_U1J6DaVPm6m8Yp-8CFlSlMI=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Pablo Sensei — A 2000 (2020, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kgBwR-SGQ1JwaSzEcQecKS8LKb3Hykqvg",
+    "cover": "https://yt3.googleusercontent.com/Yc-VoHzSXZsbLZ-kkC_1LPv-Y9q2xy0hy7R_aJocmIl2Ms9PnHgzaMILju5iwmdal11WuktSX6Sjk1mI=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Benj! — A 2000 (2024, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m553DiGYtgAycbi1XR5qBIyZSbXA3YuV0",
+    "cover": "https://yt3.googleusercontent.com/BFhmTp8SeA8EUpuKEFKzEwTLsbSlR8Fpj8NbUD4iEllusF-yUgg11EYBs00mQ4nZjIudJtxyYrfT7FE=w600-h600-l90-rj"
+   },
+   {
+    "disco": "albi05 — a 2000 la para (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kOvdMbJeKhBNCk-0MrFPC680pb_sfuYNw",
+    "cover": "https://yt3.googleusercontent.com/J_Eoush0KPs0-tPDV40Vvx1-qmqPSaJ8G0-XlX1zbiGTz6ZQqyYcIzS1PwEDsT55cnZS5qSzjAzOhvce=w600-h600-l90-rj"
+   }
+  ]
  },
  "Rokia Traoré|Tchamantché": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kz52q5BSOkjAgqMpfDnxCnFfCnR_NzgWQ",
@@ -2219,11 +3461,70 @@
   "encontrado": "ROSALÍA — El Mal Querer (2018)",
   "puntos": 110
  },
+ "Roxette|Joyride": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kltOiS8woe1cKe4iZIOcVIAseeFK1ZaoE",
+  "cover": "https://yt3.googleusercontent.com/m0Nd320WP1Nkxvg5VMbWv7M-SmYRkeup3uUgDuC4NcWv0aKcjj9Y-t36_UMNYecOj6mg7wr8p9s7ZvnTFw=w600-h600-l90-rj",
+  "encontrado": "Roxette — Joyride (1991)",
+  "puntos": 110
+ },
  "Rubén Blades y Seis del Solar|Buscando América": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kAqnAmo0mOvXR2V0Jq75cl9nz6G3mcR2M",
   "cover": "https://yt3.googleusercontent.com/u8_ojEV16Hlkt3avHe6Doo-uyfvjmZSwZIOIrpggE9bor7SvUGE6eZZfft2gAa4OqHUQ-RXY0A4ZzZuz=w600-h600-l90-rj",
   "encontrado": "Rubén Blades, Seis Del Solar — Buscando América (1984)",
   "puntos": 110
+ },
+ "Rubén Rada|Montevideo": {
+  "ytmusic": null,
+  "cover": null,
+  "version": 4,
+  "candidatos": [
+   {
+    "disco": "Rubén Rada — La cosa se pone negra (1983, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lT_3-lwdvXjqUidgazld6Wnu1l9Stlr-U",
+    "cover": "https://yt3.googleusercontent.com/H9N6vp-8sq-QRe1hSvAHTxtZKxKHFEdr_jsizXX3z4YFNnRxIeEfc7A_x0UceN-__OuD0oqbtIO47vYCYg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Ruben Rada — El Álbum Negro (2011, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mUXgHOqWm0dCfB7Rt0O0e8_rWsv1tJeMQ",
+    "cover": "https://yt3.googleusercontent.com/_ZDexTEnnc1_PGOSObci3vUiEnFZ-x7KB3OYcGRAwbnaRoOxRhps3ecWV3MgO7ZK_sn21jcMUOAnJ5tp=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Ruben Rada — Parte de la Historia (En Vivo) (2020, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mDJni7RvSTna-PoWpDlb770xOUw0QKM1Q",
+    "cover": "https://yt3.googleusercontent.com/lONJDNtvL1fvWcBg4CjQeA-emTRKLFRI0Qq_dD5eK4FrEk-xxpckhgy1gFCk_x-Tn81CVLPDQX08Uig=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Ruben Rada, Agarrate Catalina, QUIÉN VA A CANTAR? — QUIÉN VA A CANTAR? #2 (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n83UmgT1LBHsPhleD-26ywXAAPtJRwUcw",
+    "cover": "https://yt3.googleusercontent.com/XgDhyGB1IQmupT4FDW2xLUSy-CDjBvoK-pSp82mNTwIURz-GNcJxwzTkocbNDDZjHynrr587oIMyzsBG=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Lucio Agustin — Montevideo (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m4-gh1u5UwI1mXyKCINgdUhe37La_LFww",
+    "cover": "https://yt3.googleusercontent.com/PizjOp2V-78jg2uzEMnxo5QygQ98pq8xN0RHU9zVjsqW7vd-Lq_-RSiJCmPMB4CH93VFg_lb4OmB0FO0=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Magnifico — Montevideo, Bog Te Video/ Montevideo, Vidimo Se (Extended Edition) (2013, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lGR3u6m5dVBMdau_TilzIif1Y9XyYEcQc",
+    "cover": "https://yt3.googleusercontent.com/-VNKQldjOYG08DCTqiUtw7pcAO0hqN-N8Mf1ra8KN3QyO-cjEq_tV3sSafl-5HoF9Qc705_oEOofmjTt=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Montevideo — Montevideo (2013, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lM30h8qJAUlYwdqogFJVgdp5bB5u9cCn8",
+    "cover": "https://yt3.googleusercontent.com/JahWHBDXeh5Z6LHYzRSKsBY90AkUm0pjtj2wk2YH4uRsyTCDdxdoMmJOfpaCr0Ha_tw6met50R0j_pmM=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Los Traidores — Montevideo Agoniza (1986, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lEX3GPMd42FrRMAU9Rrif7WHsQpifJOyk",
+    "cover": "https://yt3.googleusercontent.com/Vm5nHhE15ocirIw4a7m72xVvXKzG48iDOYaePIrTlk5Cw2IAD4Z3K8xVxC-mbGUTJd8ePLmIrnHXDrke=w600-h600-l90-rj"
+   }
+  ]
+ },
+ "Rush|Moving Pictures": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kqF9F8pTNDZKZ6Rhz9I0eEiVwr0QjWPSw",
+  "cover": "https://yt3.googleusercontent.com/YJHmW2gvvVA3a65T23cDInJ_kP-0feOWr2sg0x-Pr1S1w-ksteTH2gs69dOFXB4yiZ5vN4Yh-lw9HpuE=w600-h600-l90-rj",
+  "encontrado": "Rush — Moving Pictures (2011)",
+  "puntos": 100
  },
  "Rustavi Choir|Georgian Voices": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k-7hXU-kImKx_8mCqHTrgT_8ZQhVKQJO4",
@@ -2277,6 +3578,24 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kvJeuDMtqrl1DLEp6SHt7IegWq3wnmK2g",
   "cover": "https://yt3.googleusercontent.com/_hgmJ7VHnR4Klrq-nyGaEg6oAZRDaQ6tEilin2qg2vq42LoynarZyQ3UFZi5IYn0IQWz6HyRxuuzw4Em=w600-h600-l90-rj",
   "encontrado": "Sauti Sol — Live and Die in Afrika (feat. Amos & Josh) (2015)",
+  "puntos": 110
+ },
+ "Scorpions|Love at First Sting": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l8gSdCYf8J790fi2CIzMgxlIFVJUCk0w4",
+  "cover": "https://yt3.googleusercontent.com/6QFGpyMXToUmfrvOGezOl3VWIUy9SrG3oMMAgC8NwwzTkLK53EZFHKfFuPTVj7cf1S-WBrireQUKLAGG=w600-h600-l90-rj",
+  "encontrado": "Scorpions — Love At First Sting (1984)",
+  "puntos": 110
+ },
+ "Sean Paul|Dutty Rock": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n81JZOUCXp5bS9qJOHBzWmIO4UPxJeKTM",
+  "cover": "https://yt3.googleusercontent.com/KSVwGU4SITBPG4Zb4F-mnDyG0XLEyO2LCy3TsnNjNeM3sAn0s45JfzCqKcYbfopJ6pYhHjs2bAjenUVcyg=w600-h600-l90-rj",
+  "encontrado": "Sean Paul — Dutty Rock (20th Anniversary) (2022)",
+  "puntos": 100
+ },
+ "Sech|Sueños": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lgK3pyEHNWzPq9S1_lN2_9Vxza9BK6_rA",
+  "cover": "https://yt3.googleusercontent.com/WkhkB14WOYDe538_pawcZDh975HD9Xed5TWjuULM_BtT0r8bjEtkWgCynGOTEH7Tni0vQdIGDtTcEgJBaw=w600-h600-l90-rj",
+  "encontrado": "Sech — Sueños (2019)",
   "puntos": 110
  },
  "Secos & Molhados|Secos & Molhados": {
@@ -2345,6 +3664,12 @@
   "encontrado": "Sezen Aksu — Gülümse (1991)",
   "puntos": 110
  },
+ "Shaggy|Hot Shot": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_maLoIW3YVnN0Ay4x2O1VIVQKwCIJ20a1k",
+  "cover": "https://yt3.googleusercontent.com/9iCF54IEuRNu0yULGMBTQGyWn2Y1VhDQ6MpYWCezom6feVnSDrfcint1-jVKncD74X14Q4W3fbJ2XYMD=w600-h600-s-l90-rj",
+  "encontrado": "Shaggy — Hot Shot (2000)",
+  "puntos": 110
+ },
  "Shakira|¿Dónde están los ladrones?": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k5TDrC2HCw9Dctfi_3naU1Jzcc-vqujqU",
   "cover": "https://yt3.googleusercontent.com/Tef2nf86fLVjae6IHlnTrzAJK3IugZTwPXi-rvucDoyuPmdi6tyRMTToJPV6XdHQTwlrViMEoJdJvmTM=w600-h600-l90-rj",
@@ -2355,6 +3680,12 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lOJzuGgfmZwOoJfqtnO1IVRGee7MwmvUY",
   "cover": "https://yt3.googleusercontent.com/9ZH-5711dHKyqlS6GrnvMzqPMaJZp925k0rbuZmoX8jKzya-tiG06Y9tprLSIt5KQ5odsjGZ_JdWvn-Ixw=w600-h600-l90-rj",
   "encontrado": "Shakti — Natural Elements (feat. John McLaughlin) (1977)",
+  "puntos": 110
+ },
+ "Shania Twain|Come On Over": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nwrgxs5jOtyEsUIqUugaXumWJTo01LPyM",
+  "cover": "https://yt3.googleusercontent.com/dNoU-qX3YESLk61mHlMivE8Jg6O_SZorPNTIjiNFK8Ztw3iaeWpWL_HswDNI8HR9reixgzSdEDt5jJrU=w600-h600-l90-rj",
+  "encontrado": "Shania Twain — Come On Over (1997)",
   "puntos": 110
  },
  "Shiina Ringo|Shōso Strip": {
@@ -2375,6 +3706,12 @@
   "encontrado": "Various Artist — Call Of The Valley (1968, Album)",
   "manual": true
  },
+ "Sia|1000 Forms of Fear": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kSTiHRyCsUGTrvIcNa3XBxITERYhmmMaw",
+  "cover": "https://yt3.googleusercontent.com/YTKwsJicv1Hi6R5qJpgiBAkNcWPYOVSGMsqRM8bmhKuMHDWk2zJ3ee3UcT930KmId02LYThjfGoBAEib=w600-h600-l90-rj",
+  "encontrado": "Sia — 1000 Forms Of Fear (Deluxe Version) (2015)",
+  "puntos": 100
+ },
  "Sigur Rós|Ágætis byrjun": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kS0xK-8stFnvAtN5wIIAidUD2MAXSOxAI",
   "cover": "https://yt3.googleusercontent.com/7ublWR5H0jONYPdLfPXtVaCarbnHrCM9YsBQLejVAVZ1DXEb-b0cS44aclA0sbTRjWDexWwR1ujDotgi=w600-h600-l90-rj",
@@ -2391,6 +3728,12 @@
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mxu3AtfWTJGhmAxLZD-Xv64a2oQ6Xh1Dg",
   "cover": "https://yt3.googleusercontent.com/_KxfzfiaPUDN8Vbr_HXMWPeB0339Y2VAJ0SugLgQ3xuvNuf3PNowLeIYFoOF4TtPMH6bBSSQj_VIi2A=w600-h600-l90-rj",
   "encontrado": "Silvio Rodríguez — Días y Flores (1975)",
+  "puntos": 110
+ },
+ "Simon & Garfunkel|Bridge over Troubled Water": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mce00rQ-71wrhnKWQ4QbNqON4BFCaIEVQ",
+  "cover": "https://yt3.googleusercontent.com/aRoEPZaBuEWiV94BDqWdajwGZYhh65T2W0ltw5xZtuTwbx2VnyW7lvRKMd6T-CouqDBho909R7QZwNxO=w600-h600-l90-rj",
+  "encontrado": "Simon & Garfunkel — Bridge Over Troubled Water (1970)",
   "puntos": 110
  },
  "Sinéad O'Connor|I Do Not Want What I Haven't Got": {
@@ -2416,6 +3759,12 @@
   "cover": "https://yt3.googleusercontent.com/mcoXx08XO1pmHBE4qSpUAdE2BJfsBcH7ulBPt22orS3-FFORH2o3XwEVwID7zdWu2DqLmWzPLloX9lo=w600-h600-s-l90-rj",
   "encontrado": "Souad Massi — Deb (2003)",
   "puntos": 110
+ },
+ "Spice Girls|Spice": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mO3Aznze09NEINWvP0j-jklETAir1Fatc",
+  "cover": "https://yt3.googleusercontent.com/SvkSU5VAfMGUQKGKfjp5Enp04puplMOrNrouFQRFOxwGh1aZJRO_jmOrSag_5KgUgb16-vEIXNWVtjQ=w600-h600-l90-rj",
+  "encontrado": "Spice Girls — Spice (25th Anniversary Deluxe Edition) (2021)",
+  "puntos": 100
  },
  "Stavros Xarchakos|Rembetiko": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mjyc8uhIO2GCII3cNthQBaJgltOzIDY2U",
@@ -2495,6 +3844,24 @@
   "encontrado": "Taraf De Haidouks — Band Of Gypsies (2005)",
   "puntos": 100
  },
+ "Tarkan|Karma": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mjQZVqXRnRdjC0H4RNbWffiMqpzZ125wE",
+  "cover": "https://yt3.googleusercontent.com/M5ZJeg-Mt-VUyQ6qYGBuUEd_1yUPSbvhT-bBVq_qXkIHJ-HSZlJa0EgK8K11KAn7aqNRkCAbMMZaoWM=w600-h600-l90-rj",
+  "encontrado": "Tarkan — Karma (2001)",
+  "puntos": 110
+ },
+ "Taylor Swift|1989": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n8mGmmk-aCPt9QQ9dOLQAHj0fDa7bBuLA",
+  "cover": "https://yt3.googleusercontent.com/xlHRih4BZH9CMxxYRc7IYy2ssXT8gvA8ItKoByOGKtUuC0QX7ISvLkTNARz3AlaAaSiu5v-fMJCgw2UU=w600-h600-l90-rj",
+  "encontrado": "Taylor Swift — 1989 (2014)",
+  "puntos": 110
+ },
+ "Teddy Afro|Tikur Sew": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lZ7wGjYLk1tfGOSDOuQElSRprp6E_0VKk",
+  "cover": "https://yt3.googleusercontent.com/O2DqBfhkiYZyx2FtpiZK064APG27C6LTNckElGuHnq3pwKlpyeUH5BFw0XAmtFrMSIWvVS-XNlyG19I=w600-h600-l90-rj",
+  "encontrado": "Teddy Afro — Tikur Sew (2012)",
+  "puntos": 110
+ },
  "Tego Calderón|El Abayarde": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kU22-XqtGhkxEMzBXW7tytOm9VTaJIHlU",
   "cover": "https://yt3.googleusercontent.com/7oO30SQlZL84pzcIJff-g5VwtZjQMp7HA-Qds2Y9viRCudYvXtTsVnZjOO1GdZ8YDE_75DAD2lQ7PmPHcQ=w600-h600-l90-rj",
@@ -2506,6 +3873,12 @@
   "cover": "https://yt3.googleusercontent.com/VmkrDvHq2XXUz4m6FycPd01V94frD6M9VFhCZ7TuYWjcrvYbqEtzVYC61pQTxrk3XTF51Jz2BtsaHeI=w600-h600-l90-rj",
   "encontrado": "鄧麗君 — 淡淡幽情 (1982, Album)",
   "manual": true
+ },
+ "Thalía|Amor a la mexicana": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nXynbvVpNkxBWLfDwU3vKnoXp926rShSc",
+  "cover": "https://yt3.googleusercontent.com/e7UntbnArSV6wiFANNrOcwWo-jqkI3ovDSWC-vwTXDhGGOssRJV_ZGSvk4x7ITtqZ-bpKOpzKDQaBnQp=w600-h600-l90-rj",
+  "encontrado": "Thalia — Amor A La Mexicana (1997)",
+  "puntos": 110
  },
  "The Avalanches|Since I Left You": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lGGl_5apnzIiw1RjFZTutVpfunbGixiLA",
@@ -2543,16 +3916,52 @@
   "encontrado": "The Congos — Heart Of The Congos (1993)",
   "puntos": 100
  },
+ "The Cranberries|No Need to Argue": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ml0VwWt_W2CmyVfC1s2zDAtQNszCUf_CM",
+  "cover": "https://yt3.googleusercontent.com/81cXwXuv1aOxCikSYqw5WET4FkiaNg5uKhTnDB4h0PL37adgl-1B3DBbvlopWpamwTQbt_ge9rm8pdQ-oA=w600-h600-l90-rj",
+  "encontrado": "The Cranberries — No Need to Argue (2020)",
+  "puntos": 100
+ },
+ "The Cure|Disintegration": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mUuAURd9jPo3N3xkkMSWV4isdR3gNSMb0",
+  "cover": "https://yt3.googleusercontent.com/JlWrMKAGSwJLCa-MdDIx3LvtaKJ-isVSfmCTzY3oQxw2TEn3Pig4m36OhzPPHYZD--ObNFAA6SuIrawO8g=w600-h600-s-l90-rj",
+  "encontrado": "The Cure — Disintegration (2010)",
+  "puntos": 100
+ },
+ "The Doors|The Doors": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ncguZB2yUq0StUzwpUWz7qaNJO-lcAeis",
+  "cover": "https://yt3.googleusercontent.com/fG_wvUBJhkBYEH7LWvnxjMTpc_z_s4aGmzeg5s5QeD_6tWxRL6iFcgNSrO9fcJVqTNNFi7bDW1Vze-Sn=w600-h600-l90-rj",
+  "encontrado": "The Doors — The Doors (1967)",
+  "puntos": 110
+ },
  "The Hu|The Gereg": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kdVqxkMoXOP5GAv3vHe-mQO6kTqr0vVEA",
   "cover": "https://yt3.googleusercontent.com/1LvTNoNcwmAkJjVhhRIWFGwcsWoaQPW1rjuiH9KhNslVbUSArrnDnZjy-RIprs3dW_93sDUkMpYeGBC7=w600-h600-l90-rj",
   "encontrado": "The HU — The Gereg (Deluxe Edition) (2020)",
   "puntos": 100
  },
+ "The Jimi Hendrix Experience|Are You Experienced": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n64_HXAiX0TjY749vjmYR9jJ822quWyf0",
+  "cover": "https://yt3.googleusercontent.com/UXsMsB1vi3c8yMqWbTatjMvxVN0GIwBW8c8dXrpDcT1iuY83RAw9F67l3nh-ZMHtcYuZxjpPwWGpaYe9=w600-h600-l90-rj",
+  "encontrado": "The Jimi Hendrix Experience — Are You Experienced (2022)",
+  "puntos": 100
+ },
+ "The Notorious B.I.G.|Ready to Die": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mXhuBRiTG1-w3MMfdV2DK7u14ts8qnaX0",
+  "cover": "https://yt3.googleusercontent.com/vtJVQUqWvvWrtwLNeQmh8s7SP0o2U4LQPk8wtEJM4ASV71JbLNEIO0fxGe7OHCnG9chFcpWYGV1hbUgd=w600-h600-l90-rj",
+  "encontrado": "Notorious B.I.G. — Ready to Die (The Remaster) (1994)",
+  "puntos": 110
+ },
  "The Plastic People of the Universe|Egon Bondy's Happy Hearts Club Banned": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kNM_-pz3TitCq1bk6KWvSsoygTF_6kaQE",
   "cover": "https://yt3.googleusercontent.com/-VW4eaWEPPs_52Cdvo1j0pqG9Jakh_E1ZYPXYrUVFN8hwYAB18b1uiPfJX7S7E8iXRizqcfDQLwvS36v=w600-h600-l90-rj",
   "encontrado": "The Plastic People of the Universe — Egon Bondy's Happy Hearts Club Banned (2021)",
+  "puntos": 100
+ },
+ "The Police|Synchronicity": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l3Q0zm7W0xO_x5pfhRggYxsdfvsuibpDQ",
+  "cover": "https://yt3.googleusercontent.com/T7DmCZNyDKIqSLg2bx6K1LqrTXJepEcYi2j4X4P6OopJRsEJ2s9Tk-pGifYS1aXc-P2tv0YPZNnzRBTpcA=w600-h600-l90-rj",
+  "encontrado": "The Police — Synchronicity (Super Deluxe Edition) (2024)",
   "puntos": 100
  },
  "The Rolling Stones|Exile on Main St.": {
@@ -2585,6 +3994,18 @@
   "encontrado": "The Wailers — Catch A Fire (2001)",
   "puntos": 100
  },
+ "The Weeknd|After Hours": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l4UqNJCpAF3kNaV37LHdRc_A07MmVdiSU",
+  "cover": "https://yt3.googleusercontent.com/JDKz3Anlyo49xBhFcFx13QD_Tk4-kqdiYTo15gtkL93nE8biWyZ7o0BPyW6RnXVxcXaJ5DgU5nJ_0NjJ=w600-h600-l90-rj",
+  "encontrado": "The Weeknd — After Hours (2020)",
+  "puntos": 110
+ },
+ "The Who|Who's Next": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lhXxzMEgoGbPzobcXcvaSxrbO9uLy-uww",
+  "cover": "https://yt3.googleusercontent.com/U6mihsJ9wBru37J2jvXUmUGOrVmfu4uf8mH3BfwkXHsSiSPZ4xJJVMuvdg_Z0Lu9JkIjuVcOU_YzlKA=w600-h600-l90-rj",
+  "encontrado": "The Who — Who's Next (Remastered 2022) (1971)",
+  "puntos": 110
+ },
  "The Young Gods|L'Eau rouge": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nKpmmvgJfofaboiAOL1Xme8f6mcICg4Ug",
   "cover": "https://yt3.googleusercontent.com/jj8WHS8Rvptc1JKVC7OiJOVdvgEvIKK7wcMqdBAQRTm5AUAYOTd0VpbT-SPggSEByZYYXCqanYEYv0jNow=w600-h600-s-l90-rj",
@@ -2602,6 +4023,18 @@
   "cover": "https://yt3.googleusercontent.com/V9SI7o2qKU_qqF_wKAo3anQ0rijePqILS05fbmE8HngPBx83E4nlVnEC3BVOGVRZAsLuOjkt8gANWPDqJw=w600-h600-l90-rj",
   "encontrado": "Tinariwen — Aman Iman: Water Is Life (2007)",
   "puntos": 80
+ },
+ "Titãs|Cabeça Dinossauro": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kxNdhs6KQTUArZltvQydn-UWh6lib7NTE",
+  "cover": "https://yt3.googleusercontent.com/RetXAJhM6nLgcb9ZoewXw5G1WIlo8oiTTLSoJsVHefyDcG3Df7pJqJ11rqtwSs8k89R5M-drTfMlqDk=w600-h600-s-l90-rj",
+  "encontrado": "Titãs — Cabeça Dinossauro (2008)",
+  "puntos": 100
+ },
+ "Tiziano Ferro|Rosso relativo": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n07SQrDFSL3t2Zw84zTJ9DfgAA-xHmWFw",
+  "cover": "https://yt3.googleusercontent.com/lvgaB_1WxXt6VH5-GIVuRq7CQWE8tZESnDa5AeN-scRbtpGZbCqJtJuRKaZm0VurCs_NbJnXS9U2gMA4=w600-h600-l90-rj",
+  "encontrado": "Tiziano Ferro — Rosso relativo (2001)",
+  "puntos": 110
  },
  "Tocotronic|Digital ist besser": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k-PkK-b4sUdB3MAKn6djyaz-uK6XqEii0",
@@ -2645,6 +4078,12 @@
   "encontrado": "Triana — El Patio 50 Aniversario (2025, Album)",
   "manual": true
  },
+ "Tyla|Tyla": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nW4mjzPlB6YeidemuOQMOVPMvyRDFEs4Q",
+  "cover": "https://yt3.googleusercontent.com/3h6Jfh6CZpO3PiovGANDnPSjETv8ktCNvOJqdNXupxB1ersWJBH-PWXBIRskDwNvulukSosq4c8beNM=w600-h600-l90-rj",
+  "encontrado": "Tyla — TYLA (2024)",
+  "puntos": 110
+ },
  "U2|The Joshua Tree": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mDvq8gfn5yGDKxZZL8_8gAVG_N34WOPy4",
   "cover": "https://yt3.googleusercontent.com/LUdNRygrKp6UDjvavpPcW8F7uTCcbRiVQ6MIbCPitSCQTw5XRTNRf_clPy3psZd_WjrVuKYF4KM5JAvt=w600-h600-l90-rj",
@@ -2669,11 +4108,29 @@
   "encontrado": "Vainica Doble — Heliotropo (1973)",
   "puntos": 110
  },
+ "Vangelis|Chariots of Fire": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lkHoq84JxhDV9-7EHWX48-f0zUxdyFizY",
+  "cover": "https://yt3.googleusercontent.com/63WZQrxEvHymM4wXZr5RfasXsIuVNBDHp7rrNkzn2v8owI1_IYkw2suhHUDw072glJ1owkpGo5EydPHe=w600-h600-l90-rj",
+  "encontrado": "Vangelis — Chariots Of Fire (Original Motion Picture Soundtrack / Remastered) (1981)",
+  "puntos": 110
+ },
+ "Varios artistas|Aashiqui 2": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kDxY4xsmWdGvYXIzj1bhPEDBkd7cqOTCY",
+  "cover": "https://yt3.googleusercontent.com/3q33amH9hzn1dO8IeAX7TMb1QtEVfvVbqd2eSCaelOXNVmfMjbpDYdqD2HSiXtNP6i5Es7oynkWU2NfOXA=w600-h600-l90-rj",
+  "encontrado": "Jeet Gannguli, Ankit Tiwari, Mithoon — Aashiqui 2 (2013)",
+  "puntos": 110
+ },
  "Varios artistas|Cambodian Rocks": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l5bEF9ldDLvcp30buGbCiDYReIJyoEGI0",
   "cover": "https://yt3.googleusercontent.com/Ie1a9FEbntaQzZJnERcSVXKERyRz_iKHLgaoFZCfP_rd7zEHRLSWRBdKzoHxlOXEyQs3bibKjqgT3n4H=w600-h600-l90-rj",
   "encontrado": "Various Artists — Cambodian Rocks (1974)",
   "puntos": 100
+ },
+ "Varios artistas|Saturday Night Fever": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nqylnKg3q93dwt-m3m3sSq3jZQcr1huRo",
+  "cover": "https://yt3.googleusercontent.com/Xq7Exaw8sR1LI3ZNOc7jRe1bLKIHgSps3mYVHEGanUgDFhlahPllZoW4bXh4u9_q2xKF6BETZg6Sgd4xNw=w600-h600-l90-rj",
+  "encontrado": "Various Artists — Saturday Night Fever (The Original Movie Soundtrack) (1977)",
+  "puntos": 110
  },
  "Varios artistas|The Harder They Come": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kZUsfjOz0DBSAWO4CzoQIi7zKVOUKaVO8",
@@ -2711,11 +4168,59 @@
   "encontrado": "Veneno — Veneno (1977)",
   "puntos": 110
  },
+ "Vicente Fernández|Para siempre": {
+  "ytmusic": null,
+  "cover": null,
+  "version": 4,
+  "candidatos": [
+   {
+    "disco": "Vicente Fernández — Vicente Fernandez Para Siempre (2007, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lLmiREEHVVIaKI7IenQn61bhPG06K5KL0",
+    "cover": "https://yt3.googleusercontent.com/sl3b10iS4C7SxSrWtoQXsXQ15efwTHEiDQp-4lmGaoTdVQ1SbYgITkFIekgkMVjS43rZDmRso_2utfzoig=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Vicente Fernández — Mi Viejo (1991, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kKTK8iAX2wzvs19ZxFmeHj91cFkqvX8Po",
+    "cover": "https://yt3.googleusercontent.com/BYCN0XNeQIKaRt-uqCuki8wGcNqREXMt-Yt4uAGL6yYjwZCQyzbZ7mmadcOUSTcV2y-pjFQoitnULWfw6A=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Vicente Fernández — Entre El Amor Y Yo (1998, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lehrAa1A82vEdoB1WNXR-Xbu3EXGBZARM",
+    "cover": "https://yt3.googleusercontent.com/I1m5AHsmwr-Tadi4WGQ8ZCeDihZAtQ8CNHF717bUIuUtjsCSA3Jt_4s3-EWzzgFolvUgsQ6s6G094kw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Vicente Fernández — Por Tu Maldito Amor (1990, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kShYipLfW4jeqpdotQIx_UflkeXptVFW0",
+    "cover": "https://yt3.googleusercontent.com/A4ato9GFqmPdkYAWAYfyUSKnMJ4HcQdOu1wFzC1ngIZbGfQIxZOxCjA7Ug0YR0OfUgg04IXlZruywgyv=w600-h600-l90-rj"
+   },
+   {
+    "disco": "ForeverSongs — Para Siempre, Miledy (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kCvzpWKmBzKr2Bwm6TZzHbePWI97MlplE",
+    "cover": "https://yt3.googleusercontent.com/EQLUXz6VEyHetvMa1cRb_Qtryk03vGeYJ-Ln2wAT-z54oSsabvHJyRaTJAL0UI5SU3lytoePstwI6wrh=w600-h600-l90-rj"
+   },
+   {
+    "disco": "ForeverSongs — Contigo Para Siempre Liseth (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lQQM6U9EkrYi2frcKO5p5PbAoRolVFHdM",
+    "cover": "https://yt3.googleusercontent.com/SU8Esv1ldakVW83fcVGjwt8viuc2H53Uk_asaYlVIOsawOWvjwsMWQAVqNoZoVnORpVgDuM-KQHHUbOh6Q=w600-h600-l90-rj"
+   },
+   {
+    "disco": "ForeverSongs — Para Siempre Contigo, Nilmar (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mgRpTd5a8uP5AaA8K_ioiFdJ2oXgWvbbo",
+    "cover": "https://yt3.googleusercontent.com/ye-IHMqHO5th5_qVdpZO3lBv4-TLEEwqa9u-2rNZM2eAK0eT-73bq8xGEt0WDBAny3UiVEfKxuCJ-dCP=w600-h600-l90-rj"
+   }
+  ]
+ },
  "Violeta Parra|Las últimas composiciones": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kAZQd0EtzcQXuQMkcT2r-4F0RMc8CGaYs",
   "cover": "https://yt3.googleusercontent.com/EVS0mIdE2NQ5a5bRCX-IUgoiXQCzGOE7clbpZqtvBPOJXoJsvVT5uia_LkvvN5gSO6zl2IkzOqFOdkMKXQ=w600-h600-l90-rj",
   "encontrado": "Violeta Parra — Las Últimas Composiciones (2023)",
   "puntos": 100
+ },
+ "Virus|Locura": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mp3gdQh3T1XJA8FInpW1s7sCKE1afEyF0",
+  "cover": "https://yt3.googleusercontent.com/hZgZnABLsxbTC9OZdXts6ZCqqGllPZf_mQI9z4yzJPxvOy0yrE80ln7XC2-WWqtqfI4J0TSr4f-f5nm_=w600-h600-l90-rj",
+  "encontrado": "Virus — Locura (1985)",
+  "puntos": 110
  },
  "Víctor Jara|Pongo en tus manos abiertas": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mVW0kC5EReN5HLdiMfbYMiO_Dsvci-Uyc",
@@ -2735,6 +4240,12 @@
   "encontrado": "Waldemar Bastos — Pretaluz (Backlight) (1998)",
   "puntos": 110
  },
+ "Whitney Houston|Whitney Houston": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lG8c9wSlA0cVadZMrcUrrgI1KpIovK8y0",
+  "cover": "https://yt3.googleusercontent.com/ZYoQlEDiPgpJeMO-aWBEE3SJyZ01jgbG1Ba43sfPyPDVhWZviCtqR499bXzWeKG3LzsC4CNaaNFFV4mt=w600-h600-l90-rj",
+  "encontrado": "Whitney Houston — Whitney Houston (1985)",
+  "puntos": 110
+ },
  "William Onyeabor|Atomic Bomb": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kucAlkoB7SNM-bmr4t9ju_aZOsUZysz_Q",
   "cover": "https://yt3.googleusercontent.com/b_s_vuwRYay4BOoxUD2gP9N1Q1cnVVpWTO1uuc74Omg9E6mTGgY9Jf1bcMrmXU15zmzSkcSNd6TpNms=w600-h600-l90-rj",
@@ -2747,11 +4258,23 @@
   "encontrado": "Willie Colón, Rubén Blades — Siembra (1978)",
   "puntos": 110
  },
+ "Wisin & Yandel|Pa'l mundo": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_klSKaA5qIAypwbPooQCS856uR0_0jjjfU",
+  "cover": "https://yt3.googleusercontent.com/ul7xMtCBlsMbvsygI8DG-HkjM2i2u6jdIqehER-3Daj52S_BCvQ0QhKJD5ljO1BXOiB3QuNkFriw9Hc=w600-h600-s-l90-rj",
+  "encontrado": "Wisin & Yandel — Pa'l Mundo (2005)",
+  "puntos": 110
+ },
  "Wizkid|Made in Lagos": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_msM4IMceDL_sZkpYjckR-vofYBmBlOFmw",
   "cover": "https://yt3.googleusercontent.com/MiuVqSrrsM9oCvqQr8YuecWLEHwEI7pREEObDJAimaV-lyc6a3W6-jcWLCSyeYw5bvLxnW1Q8CAlTjg=w600-h600-l90-rj",
   "encontrado": "Wizkid — Made In Lagos: Deluxe Edition (2021)",
   "puntos": 70
+ },
+ "Wos|Caravana": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ltX_DWeoWM10O7HG4rXubHYOdfzCJb99E",
+  "cover": "https://yt3.googleusercontent.com/KA4-TZ-UDa7Zr_79CwYsybenG_jhUYcGZlhNtV9qu-0rB2XkDC3_Bf_dUpcPBZzH5nhR-S5nbw3GaVU=w600-h600-l90-rj",
+  "encontrado": "WOS — CARAVANA (2019)",
+  "puntos": 110
  },
  "Wu-Tang Clan|Enter the Wu-Tang (36 Chambers)": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nysk5zmSkNeO06IpaImRO7kzoP0Iw8YSs",
@@ -2764,6 +4287,18 @@
   "cover": "https://yt3.googleusercontent.com/XGE-g6E_bybM1j7KFILT1r44td8wxHo2CHRMFvbfwWGCp5edzFuUNzUwnLmurQwaj2ThMuwPiJue-472=w600-h600-l90-rj",
   "encontrado": "X JAPAN — BLUE BLOOD REMASTERED EDITION (2008)",
   "puntos": 70
+ },
+ "Xutos & Pontapés|Circo de Feras": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nwIDQUdMyVxLYnJvGPrONy4SHYFP_WwrI",
+  "cover": "https://yt3.googleusercontent.com/gKwbQxQ6LZRYCkDpCKbNDtACuRWT4LDpQTjYai7AInqTPfmaH5xRB1sbEFAptINFED-dsencDUeCnGHLaQ=w600-h600-s-l90-rj",
+  "encontrado": "Xutos & Pontapés — Circo De Feras (1987)",
+  "puntos": 110
+ },
+ "YOASOBI|THE BOOK": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k4cmWyB5cAixdkEkidgnSKbtGX2PGt2Nc",
+  "cover": "https://yt3.googleusercontent.com/sSicL8DW8R3MvJHZTJXcnpVLePKSVyHRYl-GpBCOWzULQOqRut_C3nd2hpOYkpXFWE2xPIW--qY4hym1TA=w600-h600-l90-rj",
+  "encontrado": "YOASOBI — THE BOOK (2021)",
+  "puntos": 110
  },
  "Yellow Magic Orchestra|Solid State Survivor": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n-5DGlBFDq3baxVAH8Ly6GhO9rpFGqYLE",
@@ -2801,6 +4336,18 @@
   "encontrado": "Youssou N'Dour, Le Super Etoile De Dakar — Immigrés (1988)",
   "puntos": 100
  },
+ "Yuna|Chapters": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kDRz7sQqLLFQBWfPlkum6W3zhnCB0xLlY",
+  "cover": "https://yt3.googleusercontent.com/0c_5UWgoDb3HQQgrgMMm2dQcynldEfwSbCLr3WrUAK777TY4y5ivhzfOM8u-tilXdjpd-6xRl16uThdR=w600-h600-l90-rj",
+  "encontrado": "Yuna — Chapters (Deluxe) (2016)",
+  "puntos": 110
+ },
+ "Zaz|Zaz": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_krIrignnCMIoV3ZZP8KcI4sN8cK9fbKn0",
+  "cover": "https://yt3.googleusercontent.com/IEDnYYf1dRTMB6fKDOMdMRY9VZwB84tf3fF85gPN6u9FUZ9podaRKFcyCnlNT7NI0150AHW9jaIMH9e6=w600-h600-l90-rj",
+  "encontrado": "Zaz — Zaz (2010)",
+  "puntos": 110
+ },
  "Zemfira|Prosti menya moya lyubov": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n8_3Ksxo2n1O3KxrJ0miSgTFdGQlfX7t8",
   "cover": "https://yt3.googleusercontent.com/DgbRHpFGiirlXk1gB5yqFWSIYglrJ96LrJX3elx2xgUPtrl3Rcwu0StIOrIte0V0z4DpH9XaMrEH7_kr=w600-h600-l90-rj",
@@ -2819,10 +4366,28 @@
   "encontrado": "Zoé — Memo Rex Commander y el Corazón Atómico de la Vía Láctea (2006)",
   "puntos": 110
  },
+ "Zucchero|Oro incenso & birra": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mxsmc9JxFB8flQCFQLbFS0BWnoldeowJA",
+  "cover": "https://yt3.googleusercontent.com/q-nHLDYXfnffQ5tUBG5oTIinsuoMAwsuLPwq0-iMZnNnUiO5IYuW-dMH9RHW5M08zcgKwqj_PFeYB3sE=w600-h600-l90-rj",
+  "encontrado": "Zucchero — Oro Incenso & Birra (30th Anniversary Edition / Remastered 2019) (1989)",
+  "puntos": 110
+ },
+ "a-ha|Hunting High and Low": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m3CXT7JnsCsOyqS0KmRyNVbvtUlonQpeo",
+  "cover": "https://yt3.googleusercontent.com/8YZqnYRc52GUz0iyQTRZvzh8RSbCNTTC0NSrpRlKf8UfSyu87K7ziegM8aFfAyMgUXBisxT_weHb4pFE=w600-h600-l90-rj",
+  "encontrado": "a-ha — Hunting High and Low (2007)",
+  "puntos": 100
+ },
  "múm|Finally We Are No One": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mQVz1fxGM3Nvc2txRpE3CfYXjazaevhsU",
   "cover": "https://yt3.googleusercontent.com/lfzLM376NHlmHFalFEKVY6akTsYRG5hk6CQTeyAGXiiv3NaVFkrLF-kOtXSQFAn2klb8ApDsApnxYzgj=w600-h600-l90-rj",
   "encontrado": "múm — Finally We Are No One (2002)",
+  "puntos": 110
+ },
+ "t.A.T.u.|200 km/h in the Wrong Lane": {
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kmK9LnUyMOPsVsOgw9MrXKYOJhh1FxIXM",
+  "cover": "https://yt3.googleusercontent.com/OXlYwtEcRZzvCbXSmmWpAcCx90-GUr0lqka9aA_iDFDx_mPbSb0clhTKtwyLOygetOtQ2Hs6AO-w6Nlg=w600-h600-l90-rj",
+  "encontrado": "t.A.T.u. — 200 KM/H In The Wrong Lane (2002)",
   "puntos": 110
  },
  "Šarlo Akrobata|Bistriji ili tuplji čovek biva kad...": {
@@ -2830,11 +4395,5 @@
   "cover": "https://yt3.googleusercontent.com/Ubb_7EbYosScu6lvfL5hntPL9FGoqU8YfXbPh4SP2fmsCpkvVJUx44II7EB4jYQBH-bbLvDHHG8DcayI=w600-h600-l90-rj",
   "encontrado": "Šarlo Akrobata — Bistriji Ili Tuplji Čovek Biva Kad... (1981)",
   "puntos": 110
- },
- "Los Shakers|Los Shakers": {
-  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k_M6_U-R_nAfS2zBZbBGgqyU9x3WEcOPs",
-  "cover": "https://yt3.googleusercontent.com/0WwJ0gwmjneAAvyV8yfj48JBCTQ4vP7q2q_k3KPbUyRc7nOG-RQIJMjvG3HVxqKXPXEWptIYSCM-_C4=w600-h600-l90-rj",
-  "encontrado": "Los Shakers — Los Shakers (2011)",
-  "manual": true
  }
 }
