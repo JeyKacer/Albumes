@@ -7,7 +7,7 @@ export const PAISES = {
   CO: ['Colombia', LAT], VE: ['Venezuela', LAT], PE: ['Perú', LAT], BO: ['Bolivia', LAT], GT: ['Guatemala', LAT],
   PA: ['Panamá', LAT], CU: ['Cuba', LAT], PR: ['Puerto Rico', LAT], DO: ['República Dominicana', LAT],
   JM: ['Jamaica', LAT], TT: ['Trinidad y Tobago', LAT], HT: ['Haití', LAT], GP: ['Guadalupe', LAT],
-  PY: ['Paraguay', LAT], EC: ['Ecuador', LAT], CR: ['Costa Rica', LAT], NI: ['Nicaragua', LAT], HN: ['Honduras', LAT], SV: ['El Salvador', LAT],
+  BB: ['Barbados', LAT], PY: ['Paraguay', LAT], EC: ['Ecuador', LAT], CR: ['Costa Rica', LAT], NI: ['Nicaragua', LAT], HN: ['Honduras', LAT], SV: ['El Salvador', LAT],
 
   FR: ['Francia', EUR], BE: ['Bélgica', EUR], CH: ['Suiza', EUR], DE: ['Alemania', EUR], AT: ['Austria', EUR],
   IT: ['Italia', EUR], ES: ['España', EUR], PT: ['Portugal', EUR], NL: ['Países Bajos', EUR], SE: ['Suecia', EUR],
@@ -15,7 +15,7 @@ export const PAISES = {
   LV: ['Letonia', EUR], LT: ['Lituania', EUR], GR: ['Grecia', EUR], PL: ['Polonia', EUR], CZ: ['Chequia', EUR],
   SK: ['Eslovaquia', EUR], HU: ['Hungría', EUR], RU: ['Rusia', EUR], UA: ['Ucrania', EUR], BY: ['Bielorrusia', EUR],
   RS: ['Serbia', EUR], HR: ['Croacia', EUR], BA: ['Bosnia y Herzegovina', EUR], SI: ['Eslovenia', EUR],
-  MK: ['Macedonia del Norte', EUR], AL: ['Albania', EUR], RO: ['Rumania', EUR], BG: ['Bulgaria', EUR],
+  MD: ['Moldavia', EUR], MK: ['Macedonia del Norte', EUR], AL: ['Albania', EUR], RO: ['Rumania', EUR], BG: ['Bulgaria', EUR],
 
   NG: ['Nigeria', AFR], GH: ['Ghana', AFR], ML: ['Malí', AFR], SN: ['Senegal', AFR], GN: ['Guinea', AFR],
   CI: ['Costa de Marfil', AFR], BJ: ['Benín', AFR], NE: ['Níger', AFR], MR: ['Mauritania', AFR], GM: ['Gambia', AFR],

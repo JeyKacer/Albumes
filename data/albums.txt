@@ -519,3 +519,199 @@ Gurrumul | Gurrumul | 2008 | AU | Folk yolŋu
 Tame Impala | Lonerism | 2012 | AU | Rock psicodélico
 Lorde | Pure Heroine | 2013 | NZ | Pop
 Alien Weaponry | Tū | 2018 | NZ | Metal en maorí
+
+
+# ───────── Agregados: artistas populares de cada país
+León Gieco | De Ushuaia a La Quiaca | 1985 | AR | Folklore, rock
+Los Abuelos de la Nada | Vasos y besos | 1983 | AR | Rock pop
+Virus | Locura | 1985 | AR | New wave
+Los Auténticos Decadentes | Mi vida loca | 1995 | AR | Rock, cumbia
+La Renga | Despedazado por mil partes | 1996 | AR | Rock
+Los Piojos | Tercer arco | 1996 | AR | Rock
+Bersuit Vergarabat | Libertinaje | 1998 | AR | Rock
+Rodrigo | A 2000 | 1999 | AR | Cuarteto
+Babasónicos | Jessico | 2001 | AR | Rock pop
+Miranda! | Sin restricciones | 2004 | AR | Electropop
+Wos | Caravana | 2019 | AR | Rap
+Nathy Peluso | Calambre | 2020 | AR | Rap, soul
+Duki | Desde el fin del mundo | 2021 | AR | Trap
+Los Shakers | Los Shakers | 1965 | UY | Beat
+Los Estómagos | Tango que me hiciste mal | 1985 | UY | Post-punk
+Rubén Rada | Montevideo | 1996 | UY | Candombe, pop
+Natalia Oreiro | Tu veneno | 2000 | UY | Pop
+La Trampa | Caída libre | 2002 | UY | Rock
+Márama | Todo comenzó bailando | 2015 | UY | Cumbia pop
+Roberto Carlos | Roberto Carlos | 1971 | BR | Pop romántico
+Rita Lee & Tutti Frutti | Fruto Proibido | 1975 | BR | Rock
+Maria Bethânia | Álibi | 1978 | BR | MPB
+Djavan | Luz | 1982 | BR | MPB
+Titãs | Cabeça Dinossauro | 1986 | BR | Rock
+Cazuza | Ideologia | 1988 | BR | Rock
+Los Hermanos | Ventura | 2003 | BR | Rock alternativo
+Criolo | Nó na Orelha | 2011 | BR | Rap
+Marília Mendonça | Todos os Cantos, Vol. 1 | 2019 | BR | Sertanejo
+Anitta | Versions of Me | 2022 | BR | Pop
+Los Ángeles Negros | Y volveré | 1970 | CL | Balada
+La Ley | Invisible | 1995 | CL | Rock
+Javiera Mena | Mena | 2010 | CL | Electropop
+José José | Secretos | 1983 | MX | Balada
+El Tri | Simplemente | 1984 | MX | Rock
+Los Bukis | Me volví a acordar de ti | 1986 | MX | Grupero
+Maná | ¿Dónde jugarán los niños? | 1992 | MX | Rock pop
+Thalía | Amor a la mexicana | 1997 | MX | Pop
+Vicente Fernández | Para siempre | 2007 | MX | Ranchera
+Peso Pluma | Génesis | 2023 | MX | Corridos tumbados
+Grupo Niche | No hay quinto malo | 1984 | CO | Salsa
+J Balvin | Vibras | 2018 | CO | Reguetón
+Maluma | F.A.M.E. | 2018 | CO | Reguetón
+Franco De Vita | Extranjero | 1990 | VE | Pop
+Rawayana | ¿Quién trae las cornetas? | 2023 | VE | Pop, reggae
+Libido | Hembra | 2000 | PE | Rock
+Gian Marco | A tiempo | 2002 | PE | Pop
+Los Van Van | Llegó... Van Van | 1999 | CU | Songo, timba
+Gente de Zona | Visualízate | 2016 | CU | Cubatón
+Ricky Martin | Vuelve | 1998 | PR | Pop
+Don Omar | The Last Don | 2003 | PR | Reguetón
+Wisin & Yandel | Pa'l mundo | 2005 | PR | Reguetón
+Rauw Alejandro | Vice Versa | 2021 | PR | Reguetón, pop
+El Alfa | El Hombre | 2018 | DO | Dembow
+Peter Tosh | Legalize It | 1976 | JM | Reggae
+Shaggy | Hot Shot | 2000 | JM | Reggae pop
+Sean Paul | Dutty Rock | 2002 | JM | Dancehall
+Sech | Sueños | 2019 | PA | Reguetón
+Rihanna | Good Girl Gone Bad | 2007 | BB | Pop, R&B
+Elvis Presley | Elvis Presley | 1956 | US | Rock and roll
+Ella Fitzgerald & Louis Armstrong | Ella and Louis | 1956 | US | Jazz vocal
+James Brown | Live at the Apollo | 1963 | US | Soul
+The Jimi Hendrix Experience | Are You Experienced | 1967 | US | Rock psicodélico
+The Doors | The Doors | 1967 | US | Rock
+Simon & Garfunkel | Bridge over Troubled Water | 1970 | US | Folk rock
+Bruce Springsteen | Born to Run | 1975 | US | Rock
+Eagles | Hotel California | 1976 | US | Rock
+Whitney Houston | Whitney Houston | 1985 | US | Pop, R&B
+Metallica | Master of Puppets | 1986 | US | Thrash metal
+Guns N' Roses | Appetite for Destruction | 1987 | US | Hard rock
+Madonna | Like a Prayer | 1989 | US | Pop
+Dr. Dre | The Chronic | 1992 | US | Hip hop
+The Notorious B.I.G. | Ready to Die | 1994 | US | Hip hop
+Marc Anthony | Todo a su tiempo | 1995 | US | Salsa
+2Pac | All Eyez on Me | 1996 | US | Hip hop
+Red Hot Chili Peppers | Californication | 1999 | US | Rock
+Eminem | The Marshall Mathers LP | 2000 | US | Hip hop
+Linkin Park | Hybrid Theory | 2000 | US | Nu metal
+Green Day | American Idiot | 2004 | US | Punk rock
+Lady Gaga | The Fame | 2008 | US | Pop
+Kanye West | My Beautiful Dark Twisted Fantasy | 2010 | US | Hip hop
+Taylor Swift | 1989 | 2014 | US | Pop
+Billie Eilish | When We All Fall Asleep, Where Do We Go? | 2019 | US | Pop
+The Who | Who's Next | 1971 | GB | Rock
+Queen | A Night at the Opera | 1975 | GB | Rock
+Fleetwood Mac | Rumours | 1977 | GB | Rock pop
+Varios artistas | Saturday Night Fever | 1977 | GB | Disco
+Iron Maiden | The Number of the Beast | 1982 | GB | Heavy metal
+The Police | Synchronicity | 1983 | GB | New wave
+Dire Straits | Brothers in Arms | 1985 | GB | Rock
+George Michael | Faith | 1987 | GB | Pop
+The Cure | Disintegration | 1989 | GB | Rock gótico
+Depeche Mode | Violator | 1990 | GB | Synth pop
+Oasis | (What's the Story) Morning Glory? | 1995 | GB | Britpop
+Spice Girls | Spice | 1996 | GB | Pop
+Coldplay | A Rush of Blood to the Head | 2002 | GB | Rock alternativo
+Adele | 21 | 2011 | GB | Pop, soul
+Arctic Monkeys | AM | 2013 | GB | Indie rock
+Dua Lipa | Future Nostalgia | 2020 | GB | Pop
+Rush | Moving Pictures | 1981 | CA | Rock progresivo
+Alanis Morissette | Jagged Little Pill | 1995 | CA | Rock alternativo
+Céline Dion | Falling into You | 1996 | CA | Pop
+Shania Twain | Come On Over | 1997 | CA | Country pop
+Drake | Take Care | 2011 | CA | Hip hop, R&B
+The Weeknd | After Hours | 2020 | CA | Pop, R&B
+Enya | Watermark | 1988 | IE | New age
+The Cranberries | No Need to Argue | 1994 | IE | Rock alternativo
+Men at Work | Business as Usual | 1981 | AU | New wave
+INXS | Kick | 1987 | AU | Rock
+Crowded House | Woodface | 1991 | AU | Pop rock
+Kylie Minogue | Fever | 2001 | AU | Pop
+Sia | 1000 Forms of Fear | 2014 | AU | Pop
+Charles Aznavour | La Bohème | 1966 | FR | Chanson
+Renaud | Morgane de toi | 1983 | FR | Chanson
+Indochine | 3 | 1985 | FR | New wave
+Jean-Jacques Goldman | Entre gris clair et gris foncé | 1987 | FR | Pop rock
+Mylène Farmer | L'Autre... | 1991 | FR | Pop
+Francis Cabrel | Samedi soir sur la Terre | 1994 | FR | Chanson
+Johnny Hallyday | Sang pour sang | 1999 | FR | Rock
+David Guetta | One Love | 2009 | FR | House
+Phoenix | Wolfgang Amadeus Phoenix | 2009 | FR | Indie pop
+Zaz | Zaz | 2010 | FR | Chanson, jazz
+PNL | Dans la légende | 2016 | FR | Rap
+Aya Nakamura | Nakamura | 2018 | FR | Afropop
+Angèle | Brol | 2018 | BE | Pop
+Boney M. | Nightflight to Venus | 1978 | DE | Disco
+Nena | Nena | 1983 | DE | Neue Deutsche Welle
+Scorpions | Love at First Sting | 1984 | DE | Hard rock
+Alphaville | Forever Young | 1984 | DE | Synth pop
+Modern Talking | The 1st Album | 1985 | DE | Eurodisco
+Die Ärzte | Die Bestie in Menschengestalt | 1993 | DE | Punk rock
+Die Toten Hosen | Opium fürs Volk | 1996 | DE | Punk rock
+Paul Kalkbrenner | Berlin Calling | 2008 | DE | Techno
+Helene Fischer | Farbenspiel | 2013 | DE | Schlager
+Zucchero | Oro incenso & birra | 1989 | IT | Rock, blues
+Laura Pausini | Laura Pausini | 1993 | IT | Pop
+Eros Ramazzotti | Tutte storie | 1993 | IT | Pop rock
+Jovanotti | Lorenzo 1994 | 1994 | IT | Pop, rap
+Ligabue | Buon compleanno Elvis | 1995 | IT | Rock
+Andrea Bocelli | Romanza | 1997 | IT | Pop lírico
+Adriano Celentano | Io non so parlar d'amore | 1999 | IT | Pop
+Tiziano Ferro | Rosso relativo | 2001 | IT | Pop, R&B
+Måneskin | Teatro d'ira: Vol. I | 2021 | IT | Rock
+Julio Iglesias | Hey! | 1980 | ES | Balada
+Hombres G | Hombres G | 1985 | ES | Pop rock
+Los Rodríguez | Sin documentos | 1993 | ES | Rock
+Alejandro Sanz | Más | 1997 | ES | Pop
+Estopa | Estopa | 1999 | ES | Rumba rock
+La Oreja de Van Gogh | El viaje de Copperpot | 2000 | ES | Pop
+Enrique Iglesias | Escape | 2001 | ES | Pop
+Amaral | Estrella de mar | 2002 | ES | Pop rock
+Fito & Fitipaldis | Por la boca vive el pez | 2006 | ES | Rock
+Xutos & Pontapés | Circo de Feras | 1987 | PT | Rock
+Dulce Pontes | Lágrimas | 1993 | PT | Fado, pop
+Golden Earring | Moontan | 1973 | NL | Rock
+Europe | The Final Countdown | 1986 | SE | Hard rock
+Roxette | Joyride | 1991 | SE | Pop rock
+Ace of Base | Happy Nation | 1992 | SE | Europop
+Avicii | True | 2013 | SE | EDM
+a-ha | Hunting High and Low | 1985 | NO | Synth pop
+Aurora | All My Demons Greeting Me as a Friend | 2016 | NO | Art pop
+Aqua | Aquarium | 1997 | DK | Eurodance
+HIM | Razorblade Romance | 2000 | FI | Rock gótico
+Nightwish | Once | 2004 | FI | Metal sinfónico
+Vangelis | Chariots of Fire | 1981 | GR | Banda sonora
+Dawid Podsiadło | Małomiasteczkowy | 2018 | PL | Pop
+t.A.T.u. | 200 km/h in the Wrong Lane | 2002 | RU | Pop
+Inna | Hot | 2009 | RO | Dance pop
+O-Zone | DiscO-Zone | 2003 | MD | Eurodance
+Tarkan | Karma | 2001 | TR | Pop
+Davido | A Good Time | 2019 | NG | Afrobeats
+Ayra Starr | 19 & Dangerous | 2021 | NG | Afrobeats
+Rema | Rave & Roses | 2022 | NG | Afrobeats
+Master KG | Jerusalema | 2020 | ZA | House
+Tyla | Tyla | 2024 | ZA | Amapiano, pop
+Diamond Platnumz | A Boy from Tandale | 2018 | TZ | Bongo flava
+Koffi Olomidé | Loi | 1997 | CD | Soukous
+Fally Ipupa | Tokooos | 2017 | CD | Rumba, afropop
+Cheb Mami | Meli Meli | 1998 | DZ | Raï
+Teddy Afro | Tikur Sew | 2012 | ET | Pop etíope
+BABYMETAL | BABYMETAL | 2014 | JP | Kawaii metal
+ONE OK ROCK | Ambitions | 2017 | JP | Rock
+Kenshi Yonezu | STRAY SHEEP | 2020 | JP | J-pop
+Fujii Kaze | HELP EVER HURT NEVER | 2020 | JP | J-pop
+YOASOBI | THE BOOK | 2021 | JP | J-pop
+PSY | PSY 6 (Six Rules), Part 1 | 2012 | KR | K-pop
+BIGBANG | MADE | 2016 | KR | K-pop
+BLACKPINK | THE ALBUM | 2020 | KR | K-pop
+NewJeans | Get Up | 2023 | KR | K-pop
+Jatin-Lalit | Dilwale Dulhania Le Jayenge | 1995 | IN | Banda sonora
+Varios artistas | Aashiqui 2 | 2013 | IN | Banda sonora
+Diljit Dosanjh | G.O.A.T. | 2020 | IN | Pop panyabí
+Atif Aslam | Jal Pari | 2004 | PK | Pop rock
+Yuna | Chapters | 2016 | MY | R&B
