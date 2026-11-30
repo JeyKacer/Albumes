@@ -331,6 +331,27 @@ const routes = {
     return json({ total: tot.n, paises: tot.paises, regiones: results });
   },
 
+  // Diagnóstico temporal de las consultas externas (sin datos privados).
+  'GET diag': async () => {
+    const probar = async (url, init) => {
+      const t = Date.now();
+      try {
+        const r = await fetch(url, { ...init, signal: AbortSignal.timeout(6000) });
+        const texto = await r.text();
+        return { status: r.status, ms: Date.now() - t, tipo: r.headers.get('content-type'), inicio: texto.slice(0, 160) };
+      } catch (e) {
+        return { error: String(e), ms: Date.now() - t };
+      }
+    };
+    return json({
+      itunes: await probar('https://itunes.apple.com/search?term=Souad+Massi+Deb&entity=album&limit=3&country=US'),
+      musicbrainz: await probar('https://musicbrainz.org/ws/2/release-group/?query=releasegroup%3A%22Artaud%22&fmt=json&limit=1', {
+        headers: { 'User-Agent': 'AtlasDeDiscos/0.1 (diagnostico)', accept: 'application/json' },
+      }),
+      deezer: await probar('https://api.deezer.com/search/album?q=Souad%20Massi&limit=1'),
+    });
+  },
+
   'POST registro': async ({ request, env }) => {
     const b = await readBody(request);
     const username = String(b.username || '').trim();
@@ -553,7 +574,7 @@ const routes = {
   },
 };
 
-const PUBLIC = new Set(['GET resumen', 'POST registro', 'POST entrar', 'POST salir', 'GET yo', 'GET albumes', 'GET album']);
+const PUBLIC = new Set(['GET diag', 'GET resumen', 'POST registro', 'POST entrar', 'POST salir', 'GET yo', 'GET albumes', 'GET album']);
 
 export async function onRequest(context) {
   const { request, env, params } = context;
