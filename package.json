@@ -1,0 +1,14 @@
+{
+  "name": "atlas-de-discos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed": "node scripts/generar-seed.mjs",
+    "verificar": "node scripts/verificar-anios.mjs",
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

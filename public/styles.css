@@ -1,0 +1,122 @@
+/* Atlas de Discos
+   Idea visual: cada disco lleva un "obi" (la faja de papel de las ediciones japonesas)
+   del color de su región. El color siempre significa región; el dorado, puntaje. */
+
+:root {
+  --tinta: #161a33;
+  --tinta-suave: #565c78;
+  --papel: #f2f4f8;
+  --hoja: #ffffff;
+  --linea: #d5dae5;
+  --oro: #f2b01e;
+  --error: #b3261e;
+  --region: var(--tinta);
+  --obi-tinta: #fff;
+  --star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z'/%3E%3C/svg%3E");
+  --ancho: 34rem;
+  font-family: Archivo, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-stretch: 100%;
+  color: var(--tinta);
+  background: var(--papel);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; min-height: 100dvh; display: flex; flex-direction: column; font-size: 1rem; line-height: 1.5; }
+h1, h2, h3, p, ul, ol { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 3px solid var(--tinta); outline-offset: 2px; border-radius: 2px; }
+[hidden] { display: none !important; }
+
+/* ── cabecera y navegación */
+.cabecera { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1.5rem; padding: 1rem 1.25rem .75rem; max-width: 64rem; width: 100%; margin: 0 auto; }
+.marca { font-stretch: 125%; font-weight: 800; font-size: 1.05rem; letter-spacing: -.01em; text-decoration: none; }
+#nav { display: flex; gap: 1.1rem; }
+#nav a { text-decoration: none; font-weight: 500; color: var(--tinta-suave); padding: .35rem 0; border-bottom: 3px solid transparent; }
+#nav a[aria-current="page"] { color: var(--tinta); border-bottom-color: var(--tinta); }
+
+main { flex: 1; width: 100%; max-width: 64rem; margin: 0 auto; padding: .5rem 1.25rem 3rem; outline: none; }
+.columna { max-width: var(--ancho); }
+.pie { display: flex; gap: 1rem; justify-content: center; padding: 1.25rem; color: var(--tinta-suave); font-size: .9rem; }
+
+/* ── tipografía */
+.titular { font-stretch: 125%; font-weight: 850; font-size: clamp(2.2rem, 9vw, 4.5rem); line-height: .98; letter-spacing: -.03em; text-wrap: balance; }
+.titulo { font-stretch: 118%; font-weight: 800; font-size: clamp(1.5rem, 5vw, 2.1rem); line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
+.subtitulo { font-weight: 700; font-size: 1.15rem; margin: 2.25rem 0 .75rem; }
+.artista { font-size: 1.15rem; font-weight: 500; margin-top: .3rem; }
+.dato { color: var(--tinta-suave); }
+.chico { font-size: .9rem; }
+
+/* ── la funda con su obi */
+.funda { position: relative; display: grid; grid-template-columns: 17% 1fr; aspect-ratio: 1; width: 100%; max-width: 26rem; background: var(--tinta); color: #fff; overflow: hidden; box-shadow: 0 1px 0 rgba(22, 26, 51, .25), 0 18px 40px -18px rgba(22, 26, 51, .55); }
+.obi { background: var(--region); color: var(--obi-tinta); writing-mode: vertical-rl; transform: rotate(180deg); display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; font-stretch: 75%; font-weight: 700; font-size: clamp(.8rem, 3.2vw, 1rem); letter-spacing: .02em; white-space: nowrap; z-index: 1; }
+.obi span:last-child { font-weight: 500; }
+.tapa { position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding: 8%; min-width: 0; }
+.tapa strong { font-stretch: 125%; font-weight: 850; font-size: clamp(1.2rem, 6.5vw, 2.1rem); line-height: 1; letter-spacing: -.02em; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; overflow: hidden; }
+.tapa em { font-style: normal; font-weight: 500; margin-top: .6rem; opacity: .8; }
+.tapa img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+.ficha { display: grid; gap: 1.5rem 2.5rem; align-items: start; }
+@media (min-width: 52rem) { .ficha { grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); } }
+
+.escuchar { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+
+/* ── estrellas */
+.estrellas { position: relative; display: inline-block; width: var(--w, 15rem); max-width: 100%; aspect-ratio: 5 / 1; vertical-align: middle; }
+.estrellas .relleno { position: absolute; inset: 0; background: linear-gradient(90deg, var(--oro) calc(var(--v, 0) * 20%), var(--linea) 0); -webkit-mask: var(--star) 0 0 / 20% 100% repeat-x; mask: var(--star) 0 0 / 20% 100% repeat-x; }
+.estrellas .zonas { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(10, 1fr); }
+.estrellas .zonas button { background: none; border: 0; padding: 0; cursor: pointer; border-radius: 0; min-height: 0; }
+.estrellas.mini { --w: 5.5rem; }
+.puntaje { display: flex; align-items: center; gap: .9rem; flex-wrap: wrap; }
+.puntaje output { font-stretch: 125%; font-weight: 800; font-size: 1.6rem; min-width: 2.2ch; font-variant-numeric: tabular-nums; }
+
+/* ── formularios y botones */
+label { display: block; font-weight: 600; margin: 1rem 0 .3rem; }
+input[type="text"], input[type="password"], textarea, select { width: 100%; font: inherit; color: inherit; background: var(--hoja); border: 1.5px solid var(--linea); border-radius: 6px; padding: .65rem .75rem; }
+input:focus-visible, textarea:focus-visible, select:focus-visible { outline-offset: 0; border-color: var(--tinta); }
+textarea { min-height: 5.5rem; resize: vertical; }
+.ayuda { color: var(--tinta-suave); font-size: .875rem; margin-top: .3rem; }
+.error { color: var(--error); font-weight: 600; margin-top: .75rem; }
+.boton { font: inherit; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: .55rem 1.1rem; border-radius: 6px; border: 1.5px solid var(--tinta); background: var(--tinta); color: #fff; cursor: pointer; text-decoration: none; }
+.boton.claro { background: transparent; color: var(--tinta); }
+.boton:disabled { opacity: .5; cursor: default; }
+.enlace { font: inherit; background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; }
+.acciones { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.25rem; align-items: center; }
+.pestanas { display: flex; gap: 1.25rem; margin-top: 2.5rem; border-bottom: 1.5px solid var(--linea); }
+.pestanas button { font: inherit; font-weight: 700; background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1.5px; padding: .5rem 0; color: var(--tinta-suave); cursor: pointer; }
+.pestanas button[aria-selected="true"] { color: var(--tinta); border-bottom-color: var(--tinta); }
+
+/* ── franja de regiones (portada, historial) */
+.franja { display: flex; height: 1.1rem; margin: 1.75rem 0 1rem; background: var(--linea); }
+.franja i { background: var(--region); min-width: 3px; }
+.leyenda { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .3rem 1.5rem; }
+.leyenda li { display: flex; gap: .6rem; align-items: baseline; }
+.leyenda li::before { content: ""; flex: none; width: .7rem; height: .7rem; background: var(--region); }
+.leyenda b { font-variant-numeric: tabular-nums; }
+
+/* ── listas de discos */
+.lista > li { display: grid; grid-template-columns: auto 1fr auto; gap: .2rem .9rem; align-items: center; padding: .7rem 0; border-bottom: 1px solid var(--linea); }
+.lista a { text-decoration: none; }
+.lista a:hover strong { text-decoration: underline; }
+.lomo { width: .55rem; align-self: stretch; min-height: 2.6rem; background: var(--region); }
+.lista strong { display: block; font-weight: 700; line-height: 1.25; }
+.lista .lado { text-align: right; white-space: nowrap; }
+.pais { font-weight: 700; margin: 1.5rem 0 .1rem; }
+
+.resumen { display: flex; flex-wrap: wrap; gap: .5rem 2.5rem; margin-top: 1rem; }
+.resumen b { display: block; font-stretch: 125%; font-weight: 800; font-size: 1.9rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+
+/* ── grupo */
+.integrantes > li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .45rem 0; border-bottom: 1px solid var(--linea); }
+.dia { padding: 1.1rem 0; border-bottom: 1px solid var(--linea); }
+.dia .integrantes > li:last-child { border-bottom: 0; padding-bottom: 0; }
+.dia header { display: grid; grid-template-columns: auto 1fr auto; gap: .9rem; align-items: center; margin-bottom: .4rem; }
+.invitacion { display: flex; gap: .5rem; margin-top: .4rem; }
+.invitacion input { font-variant-numeric: tabular-nums; }
+.resena { padding: .9rem 0; border-bottom: 1px solid var(--linea); }
+.resena p { margin-top: .3rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+#aviso { position: fixed; left: 50%; bottom: 1.25rem; transform: translateX(-50%); background: var(--tinta); color: #fff; padding: .6rem 1rem; border-radius: 6px; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity .2s; max-width: calc(100vw - 2rem); }
+#aviso.visible { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { #aviso { transition: none; } }

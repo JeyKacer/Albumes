@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atlas de Discos</title>
+  <meta name="description" content="Un disco por día, de todo el mundo. Escuchalo, puntualo y comparalo con tu grupo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="cabecera">
+    <a class="marca" href="#/">Atlas de Discos</a>
+    <nav id="nav" aria-label="Secciones" hidden>
+      <a href="#/" data-ruta="hoy">Hoy</a>
+      <a href="#/historial" data-ruta="historial">Historial</a>
+      <a href="#/grupo" data-ruta="grupo">Grupo</a>
+      <a href="#/catalogo" data-ruta="catalogo">Catálogo</a>
+    </nav>
+  </header>
+  <main id="vista" tabindex="-1"></main>
+  <footer class="pie" id="pie" hidden>
+    <span id="quien"></span>
+    <button type="button" class="enlace" id="salir">Cerrar sesión</button>
+  </footer>
+  <div id="aviso" role="status" aria-live="polite"></div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

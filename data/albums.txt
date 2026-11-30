@@ -1,0 +1,542 @@
+# Catálogo de Atlas de Discos
+# Formato: Artista | Título | Año | Código de país (ISO) | Género
+# Las líneas que empiezan con # se ignoran. Después de editar: npm run seed
+
+# ───────── Argentina
+Astor Piazzolla | Tango: Zero Hour | 1986 | AR | Tango nuevo
+Almendra | Almendra | 1969 | AR | Rock
+Manal | Manal | 1970 | AR | Blues rock
+Sui Generis | Vida | 1972 | AR | Folk rock
+Pescado Rabioso | Artaud | 1973 | AR | Rock
+Invisible | El jardín de los presentes | 1976 | AR | Rock progresivo
+Serú Girán | La grasa de las capitales | 1979 | AR | Rock
+Mercedes Sosa | Mujeres argentinas | 1969 | AR | Folklore
+Charly García | Clics modernos | 1983 | AR | Rock
+Sumo | Divididos por la felicidad | 1985 | AR | Post-punk
+Patricio Rey y sus Redonditos de Ricota | Oktubre | 1986 | AR | Rock
+Soda Stereo | Canción animal | 1990 | AR | Rock
+Fito Páez | El amor después del amor | 1992 | AR | Rock pop
+Divididos | La era de la boludez | 1993 | AR | Rock
+Gilda | Corazón valiente | 1995 | AR | Cumbia
+Los Fabulosos Cadillacs | Fabulosos Calavera | 1997 | AR | Rock fusión
+Andrés Calamaro | Alta suciedad | 1997 | AR | Rock
+Gustavo Cerati | Bocanada | 1999 | AR | Rock electrónico
+Juana Molina | Segundo | 2000 | AR | Folktrónica
+Dillom | Post mortem | 2021 | AR | Rap
+
+# ───────── Uruguay
+Los Shakers | La conferencia secreta del Toto's Bar | 1968 | UY | Beat
+Daniel Viglietti | Canciones para el hombre nuevo | 1968 | UY | Canto popular
+Totem | Totem | 1971 | UY | Candombe beat
+Los Olimareños | Todos detrás de Momo | 1971 | UY | Canto popular
+Eduardo Mateo | Mateo solo bien se lame | 1972 | UY | Candombe beat
+Opa | Goldenwings | 1976 | UY | Jazz fusión
+El Kinto | Circa 1968 | 1977 | UY | Candombe beat
+Alfredo Zitarrosa | Guitarra negra | 1977 | UY | Milonga
+Jaime Roos | Mediocampo | 1984 | UY | Murga, candombe
+Fernando Cabrera | El tiempo está después | 1989 | UY | Canción
+Jorge Drexler | Eco | 2004 | UY | Canción
+Buenos Muchachos | Amanecer búho | 2004 | UY | Rock
+El Cuarteto de Nos | Raro | 2006 | UY | Rock
+
+# ───────── Brasil
+João Gilberto | Chega de Saudade | 1959 | BR | Bossa nova
+Baden Powell & Vinicius de Moraes | Os Afro-sambas | 1966 | BR | Samba
+Varios artistas | Tropicália ou Panis et Circencis | 1968 | BR | Tropicália
+Os Mutantes | Os Mutantes | 1968 | BR | Tropicália
+Chico Buarque | Construção | 1971 | BR | MPB
+Gal Costa | Fa-Tal: Gal a Todo Vapor | 1971 | BR | MPB
+Novos Baianos | Acabou Chorare | 1972 | BR | MPB
+Milton Nascimento & Lô Borges | Clube da Esquina | 1972 | BR | MPB
+Caetano Veloso | Transa | 1972 | BR | MPB
+Gilberto Gil | Expresso 2222 | 1972 | BR | MPB
+Arthur Verocai | Arthur Verocai | 1972 | BR | MPB orquestal
+Secos & Molhados | Secos & Molhados | 1973 | BR | Glam rock
+Raul Seixas | Krig-ha, Bandolo! | 1973 | BR | Rock
+Paulinho da Viola | Nervos de Aço | 1973 | BR | Samba
+Elis Regina & Tom Jobim | Elis & Tom | 1974 | BR | Bossa nova
+Jorge Ben | A Tábua de Esmeralda | 1974 | BR | Samba rock
+Tim Maia | Racional (Vol. 1) | 1975 | BR | Soul
+Jorge Ben | África Brasil | 1976 | BR | Samba funk
+Cartola | Cartola | 1976 | BR | Samba
+Tom Zé | Estudando o Samba | 1976 | BR | Samba experimental
+Legião Urbana | Dois | 1986 | BR | Rock
+Chico Science & Nação Zumbi | Da Lama ao Caos | 1994 | BR | Manguebeat
+Marisa Monte | Verde, Anil, Amarelo, Cor-de-Rosa e Carvão | 1994 | BR | MPB
+Sepultura | Roots | 1996 | BR | Metal
+Racionais MC's | Sobrevivendo no Inferno | 1997 | BR | Rap
+Elza Soares | A Mulher do Fim do Mundo | 2015 | BR | Samba experimental
+
+# ───────── Chile
+Violeta Parra | Las últimas composiciones | 1966 | CL | Folklore
+Víctor Jara | Pongo en tus manos abiertas | 1969 | CL | Nueva canción
+Quilapayún | Cantata Santa María de Iquique | 1970 | CL | Nueva canción
+Los Jaivas | Alturas de Machu Picchu | 1981 | CL | Rock andino
+Los Prisioneros | La voz de los '80 | 1984 | CL | New wave
+Los Prisioneros | Corazones | 1990 | CL | Synth pop
+Los Tres | La espada & la pared | 1995 | CL | Rock
+Los Bunkers | Vida de perros | 2005 | CL | Rock
+Ana Tijoux | 1977 | 2010 | CL | Rap
+Mon Laferte | Mon Laferte Vol. 1 | 2015 | CL | Pop
+
+# ───────── México
+Rockdrigo González | Hurbanistorias | 1984 | MX | Rock rupestre
+Juan Gabriel | Juan Gabriel en el Palacio de Bellas Artes | 1990 | MX | Ranchera, balada
+Maldita Vecindad y los Hijos del Quinto Patio | El circo | 1991 | MX | Ska rock
+Luis Miguel | Romance | 1991 | MX | Bolero
+Caifanes | El silencio | 1992 | MX | Rock
+Café Tacvba | Re | 1994 | MX | Rock fusión
+Los Tigres del Norte | Jefe de jefes | 1997 | MX | Norteño
+Molotov | ¿Dónde jugarán las niñas? | 1997 | MX | Rap rock
+Julieta Venegas | Bueninvento | 2000 | MX | Rock pop
+Lila Downs | Border (La Línea) | 2001 | MX | Folk
+Zoé | Memo Rex Commander y el Corazón Atómico de la Vía Láctea | 2006 | MX | Rock
+Natalia Lafourcade | Hasta la raíz | 2015 | MX | Pop folk
+Silvana Estrada | Marchita | 2022 | MX | Canción
+
+# ───────── Colombia, Venezuela, Andes, Centroamérica
+Joe Arroyo y La Verdad | Musa original | 1986 | CO | Salsa
+Carlos Vives | Clásicos de la provincia | 1993 | CO | Vallenato
+Totó la Momposina | La candela viva | 1993 | CO | Cumbia, bullerengue
+Aterciopelados | La pipa de la paz | 1996 | CO | Rock
+Shakira | ¿Dónde están los ladrones? | 1998 | CO | Pop rock
+Juanes | Un día normal | 2002 | CO | Pop rock
+Bomba Estéreo | Amanecer | 2015 | CO | Electrocumbia
+Karol G | Mañana será bonito | 2023 | CO | Reguetón
+Aldemaro Romero | Dinner in Caracas | 1955 | VE | Orquestal
+Los Amigos Invisibles | The New Sound of the Venezuelan Gozadera | 1998 | VE | Funk
+Yma Sumac | Voice of the Xtabay | 1950 | PE | Exótica
+Chabuca Granda | Cada canción con su razón | 1981 | PE | Vals criollo
+Susana Baca | Susana Baca | 1997 | PE | Música afroperuana
+Los Kjarkas | Canto a la mujer de mi pueblo | 1981 | BO | Folklore andino
+Ricardo Arjona | Si el norte fuera el sur | 1996 | GT | Pop
+Rubén Blades y Seis del Solar | Buscando América | 1984 | PA | Salsa
+
+# ───────── Caribe
+Cachao y su Ritmo Caliente | Descargas: Cuban Jam Sessions in Miniature | 1957 | CU | Descarga
+Celia Cruz | Son con guaguancó | 1966 | CU | Son, guaguancó
+Silvio Rodríguez | Días y flores | 1975 | CU | Nueva trova
+Irakere | Irakere | 1979 | CU | Jazz afrocubano
+Buena Vista Social Club | Buena Vista Social Club | 1997 | CU | Son
+Orishas | A lo cubano | 1999 | CU | Rap
+Willie Colón & Rubén Blades | Siembra | 1978 | PR | Salsa
+Héctor Lavoe | Comedia | 1978 | PR | Salsa
+Tego Calderón | El Abayarde | 2002 | PR | Reguetón
+Daddy Yankee | Barrio fino | 2004 | PR | Reguetón
+Calle 13 | Entren los que quieran | 2010 | PR | Rap
+Bad Bunny | Un verano sin ti | 2022 | PR | Reguetón
+Juan Luis Guerra y 4.40 | Bachata rosa | 1990 | DO | Bachata, merengue
+Varios artistas | The Harder They Come | 1972 | JM | Reggae
+The Wailers | Catch a Fire | 1973 | JM | Reggae
+Burning Spear | Marcus Garvey | 1975 | JM | Reggae
+The Upsetters | Super Ape | 1976 | JM | Dub
+Augustus Pablo | King Tubbys Meets Rockers Uptown | 1976 | JM | Dub
+Bob Marley & The Wailers | Exodus | 1977 | JM | Reggae
+The Congos | Heart of the Congos | 1977 | JM | Reggae
+Calypso Rose | Far from Home | 2016 | TT | Calipso
+Boukman Eksperyans | Vodou Adjae | 1991 | HT | Mizik rasin
+Kassav' | Vini pou | 1987 | GP | Zouk
+
+# ───────── Francia, Bélgica, Suiza
+Georges Brassens | Les Copains d'abord | 1964 | FR | Chanson
+Brigitte Fontaine | Comme à la radio | 1969 | FR | Chanson experimental
+Barbara | L'Aigle noir | 1970 | FR | Chanson
+Léo Ferré | Amour Anarchie | 1970 | FR | Chanson
+Serge Gainsbourg | Histoire de Melody Nelson | 1971 | FR | Pop orquestal
+Françoise Hardy | La Question | 1971 | FR | Chanson
+Magma | Mëkanïk Dëstruktïẁ Kömmandöh | 1973 | FR | Zeuhl
+Jean-Michel Jarre | Oxygène | 1976 | FR | Electrónica
+Les Rita Mitsouko | The No Comprendo | 1986 | FR | Pop
+Mano Negra | Puta's Fever | 1989 | FR | Rock fusión
+MC Solaar | Prose combat | 1994 | FR | Rap
+IAM | L'École du micro d'argent | 1997 | FR | Rap
+Air | Moon Safari | 1998 | FR | Downtempo
+Alain Bashung | Fantaisie militaire | 1998 | FR | Rock
+Manu Chao | Clandestino | 1998 | FR | Fusión latina
+Daft Punk | Discovery | 2001 | FR | House
+Noir Désir | Des visages des figures | 2001 | FR | Rock
+Christine and the Queens | Chaleur humaine | 2014 | FR | Synth pop
+Jacques Brel | Les Marquises | 1977 | BE | Chanson
+Front 242 | Front by Front | 1988 | BE | EBM
+Stromae | Racine carrée | 2013 | BE | Pop electrónico
+The Young Gods | L'Eau rouge | 1989 | CH | Rock industrial
+
+# ───────── Alemania, Austria
+Can | Tago Mago | 1971 | DE | Krautrock
+Neu! | Neu! | 1972 | DE | Krautrock
+Popol Vuh | Hosianna Mantra | 1972 | DE | Krautrock
+Ton Steine Scherben | Keine Macht für Niemand | 1972 | DE | Rock
+Can | Future Days | 1973 | DE | Krautrock
+Faust | Faust IV | 1973 | DE | Krautrock
+Kraftwerk | Autobahn | 1974 | DE | Electrónica
+Tangerine Dream | Phaedra | 1974 | DE | Electrónica
+Harmonia | Musik von Harmonia | 1974 | DE | Krautrock
+Kraftwerk | Trans-Europa Express | 1977 | DE | Electrónica
+Nina Hagen Band | Nina Hagen Band | 1978 | DE | Punk
+Fehlfarben | Monarchie und Alltag | 1980 | DE | Post-punk
+Deutsch Amerikanische Freundschaft | Alles ist gut | 1981 | DE | EBM
+Manuel Göttsching | E2-E4 | 1984 | DE | Electrónica
+Herbert Grönemeyer | 4630 Bochum | 1984 | DE | Rock pop
+Einstürzende Neubauten | Halber Mensch | 1985 | DE | Industrial
+Tocotronic | Digital ist besser | 1995 | DE | Indie rock
+Rammstein | Mutter | 2001 | DE | Metal industrial
+Peter Fox | Stadtaffe | 2008 | DE | Rap, dancehall
+Falco | Falco 3 | 1985 | AT | Pop
+
+# ───────── Italia
+Ennio Morricone | Il buono, il brutto, il cattivo | 1966 | IT | Banda sonora
+Fabrizio De André | Non al denaro non all'amore né al cielo | 1971 | IT | Canción de autor
+Lucio Battisti | Il mio canto libero | 1972 | IT | Pop
+Premiata Forneria Marconi | Storia di un minuto | 1972 | IT | Rock progresivo
+Banco del Mutuo Soccorso | Darwin! | 1972 | IT | Rock progresivo
+Francesco Guccini | Radici | 1972 | IT | Canción de autor
+Area | Arbeit macht frei | 1973 | IT | Jazz rock
+Lucio Battisti | Anima latina | 1974 | IT | Pop progresivo
+Francesco De Gregori | Rimmel | 1975 | IT | Canción de autor
+Goblin | Profondo rosso | 1975 | IT | Banda sonora
+Lucio Dalla | Lucio Dalla | 1979 | IT | Canción de autor
+Pino Daniele | Nero a metà | 1980 | IT | Blues napolitano
+Franco Battiato | La voce del padrone | 1981 | IT | Pop
+Vasco Rossi | Bollicine | 1983 | IT | Rock
+Fabrizio De André | Crêuza de mä | 1984 | IT | Folk mediterráneo
+Paolo Conte | Paolo Conte | 1984 | IT | Canción, jazz
+CCCP Fedeli alla linea | Affinità-divergenze fra il compagno Togliatti e noi | 1986 | IT | Punk
+
+# ───────── España, Portugal
+Joan Manuel Serrat | Mediterráneo | 1971 | ES | Canción de autor
+Paco de Lucía | Fuente y caudal | 1973 | ES | Flamenco
+Vainica Doble | Heliotropo | 1973 | ES | Pop
+Mikel Laboa | Bat-Hiru | 1974 | ES | Canción vasca
+Triana | El patio | 1975 | ES | Rock andaluz
+Lole y Manuel | Nuevo día | 1975 | ES | Flamenco
+Lluís Llach | Viatge a Ítaca | 1975 | ES | Nova cançó
+Veneno | Veneno | 1977 | ES | Rock flamenco
+Camarón de la Isla | La leyenda del tiempo | 1979 | ES | Flamenco
+Radio Futura | La canción de Juan Perro | 1987 | ES | Rock
+Mecano | Descanso dominical | 1988 | ES | Pop
+Héroes del Silencio | Senderos de traición | 1990 | ES | Rock
+Extremoduro | Agila | 1996 | ES | Rock
+Enrique Morente & Lagartija Nick | Omega | 1996 | ES | Flamenco rock
+Los Planetas | Una semana en el motor de un autobús | 1998 | ES | Indie rock
+Joaquín Sabina | 19 días y 500 noches | 1999 | ES | Canción de autor
+Rosalía | El mal querer | 2018 | ES | Flamenco pop
+C. Tangana | El madrileño | 2021 | ES | Pop
+Carlos Paredes | Guitarra portuguesa | 1967 | PT | Guitarra portuguesa
+Amália Rodrigues | Com que voz | 1970 | PT | Fado
+José Afonso | Cantigas do Maio | 1971 | PT | Canción de intervención
+António Variações | Anjo da guarda | 1983 | PT | Pop
+Madredeus | O Espírito da Paz | 1994 | PT | Folk
+Mariza | Fado em mim | 2001 | PT | Fado
+
+# ───────── Norte de Europa
+Focus | Moving Waves | 1971 | NL | Rock progresivo
+Doe Maar | Skunk | 1981 | NL | Ska pop
+Altın Gün | Gece | 2019 | NL | Psicodelia anatolia
+Jan Johansson | Jazz på svenska | 1964 | SE | Jazz
+Bo Hansson | Sagan om ringen | 1970 | SE | Rock progresivo
+ABBA | Arrival | 1976 | SE | Pop
+Kent | Isola | 1997 | SE | Rock
+Dungen | Ta det lugnt | 2004 | SE | Rock psicodélico
+Mari Boine | Gula Gula | 1989 | NO | Joik, folk sami
+Mayhem | De Mysteriis Dom Sathanas | 1994 | NO | Black metal
+Röyksopp | Melody A.M. | 2001 | NO | Electrónica
+Björk | Homogenic | 1997 | IS | Art pop
+Sigur Rós | Ágætis byrjun | 1999 | IS | Post-rock
+múm | Finally We Are No One | 2002 | IS | Electrónica
+Pekka Pohjola | Harakka Bialoipokku | 1974 | FI | Jazz rock
+Värttinä | Oi Dai | 1991 | FI | Folk
+Gasolin' | Gas 5 | 1975 | DK | Rock
+Arvo Pärt | Tabula Rasa | 1984 | EE | Clásica contemporánea
+
+# ───────── Europa central, oriental y Balcanes
+Mikis Theodorakis | To Axion Esti | 1964 | GR | Oratorio popular
+Manos Hadjidakis | Gioconda's Smile | 1965 | GR | Orquestal
+Aphrodite's Child | 666 | 1972 | GR | Rock progresivo
+Stavros Xarchakos | Rembetiko | 1983 | GR | Rebético
+Krzysztof Komeda | Astigmatic | 1966 | PL | Jazz
+Czesław Niemen | Enigmatic | 1970 | PL | Rock progresivo
+Marek Grechuta | Korowód | 1971 | PL | Poesía cantada
+Republika | Nowe sytuacje | 1983 | PL | New wave
+Behemoth | The Satanist | 2014 | PL | Metal extremo
+Marta Kubišová | Songy a balady | 1969 | CZ | Pop
+The Plastic People of the Universe | Egon Bondy's Happy Hearts Club Banned | 1978 | CZ | Rock experimental
+Omega | 10000 lépés | 1969 | HU | Rock
+Muzsikás | The Bartók Album | 1999 | HU | Folk
+Alla Pugacheva | Zerkalo dushi | 1978 | RU | Pop
+Akvarium | Radio Africa | 1983 | RU | Rock
+Kino | Gruppa krovi | 1988 | RU | Post-punk
+Grazhdanskaya Oborona | Vsyo idyot po planu | 1988 | RU | Punk
+Zemfira | Prosti menya moya lyubov | 2000 | RU | Rock
+DakhaBrakha | Shlyakh | 2016 | UA | Folk experimental
+Molchat Doma | Etazhi | 2018 | BY | Post-punk
+Šarlo Akrobata | Bistriji ili tuplji čovek biva kad... | 1981 | RS | Post-punk
+Idoli | Odbrana i poslednji dani | 1982 | RS | New wave
+Azra | Sunčana strana ulice | 1981 | HR | New wave
+Bijelo Dugme | Bitanga i princeza | 1979 | BA | Rock
+Goran Bregović | Underground | 1995 | BA | Banda sonora balcánica
+Laibach | Opus Dei | 1987 | SI | Industrial
+Phoenix | Cantofabule | 1975 | RO | Rock progresivo
+Taraf de Haïdouks | Band of Gypsies | 2001 | RO | Música gitana
+Le Mystère des Voix Bulgares | Le Mystère des Voix Bulgares | 1975 | BG | Coral tradicional
+
+# ───────── África occidental
+Fela Kuti & Africa 70 | Expensive Shit | 1975 | NG | Afrobeat
+Fela Kuti & Africa 70 | Zombie | 1977 | NG | Afrobeat
+William Onyeabor | Atomic Bomb | 1978 | NG | Funk electrónico
+King Sunny Adé | Juju Music | 1982 | NG | Jùjú
+Chief Stephen Osita Osadebe | Osondi Owendi | 1984 | NG | Highlife
+Asa | Asa | 2007 | NG | Soul
+Burna Boy | African Giant | 2019 | NG | Afrobeats
+Wizkid | Made in Lagos | 2020 | NG | Afrobeats
+Osibisa | Osibisa | 1971 | GH | Afro rock
+Ebo Taylor | Ebo Taylor | 1977 | GH | Highlife, afrobeat
+Black Sherif | The Villain I Never Was | 2022 | GH | Rap
+Salif Keita | Soro | 1987 | ML | Afropop mandinga
+Toumani Diabaté | Kaira | 1988 | ML | Kora
+Oumou Sangaré | Moussolou | 1989 | ML | Wassoulou
+Ali Farka Touré & Ry Cooder | Talking Timbuktu | 1994 | ML | Blues del desierto
+Amadou & Mariam | Dimanche à Bamako | 2004 | ML | Afropop
+Ali Farka Touré & Toumani Diabaté | In the Heart of the Moon | 2005 | ML | Kora, guitarra
+Tinariwen | Aman Iman | 2007 | ML | Blues tuareg
+Bassekou Kouyaté & Ngoni Ba | Segu Blue | 2007 | ML | Ngoni
+Rokia Traoré | Tchamantché | 2008 | ML | Canción
+Fatoumata Diawara | Fatou | 2011 | ML | Wassoulou, folk
+Orchestra Baobab | Pirates Choice | 1982 | SN | Afrocubano
+Youssou N'Dour | Immigrés | 1984 | SN | Mbalax
+Baaba Maal & Mansour Seck | Djam Leelii | 1989 | SN | Folk fulani
+Cheikh Lô | Né la thiass | 1996 | SN | Mbalax
+Youssou N'Dour | Egypt | 2004 | SN | Música sufí
+Bembeya Jazz National | Regard sur le passé | 1969 | GN | Orquesta mandinga
+Mory Kanté | Akwaba Beach | 1987 | GN | Afropop
+Alpha Blondy | Jerusalem | 1986 | CI | Reggae
+Angélique Kidjo | Logozo | 1991 | BJ | Afropop
+Orchestre Poly-Rythmo de Cotonou | The Vodoun Effect | 2008 | BJ | Afrofunk
+Bombino | Nomad | 2013 | NE | Blues tuareg
+Mdou Moctar | Afrique Victime | 2021 | NE | Rock tuareg
+Dimi Mint Abba & Khalifa Ould Eide | Moorish Music from Mauritania | 1990 | MR | Música mora
+Noura Mint Seymali | Tzenni | 2014 | MR | Música mora
+Sona Jobarteh | Fasiya | 2011 | GM | Kora
+S.E. Rogie | Dead Men Don't Smoke Marijuana | 1994 | SL | Palm wine
+Cesária Évora | Miss Perfumado | 1992 | CV | Morna
+Cesária Évora | Cesária | 1995 | CV | Morna
+Mayra Andrade | Navega | 2006 | CV | Canción
+
+# ───────── África central, oriental y austral
+Manu Dibango | Soul Makossa | 1972 | CM | Makossa
+Francis Bebey | African Electronic Music 1975–1982 | 2011 | CM | Electrónica
+Franco & Tabu Ley Rochereau | Omona Wapi | 1983 | CD | Rumba congoleña
+Franco et le TPOK Jazz | Mario | 1985 | CD | Rumba congoleña
+Papa Wemba | Emotion | 1995 | CD | Soukous
+Konono Nº1 | Congotronics | 2004 | CD | Likembé eléctrico
+Staff Benda Bilili | Très très fort | 2009 | CD | Rumba
+Bonga | Angola 72 | 1972 | AO | Semba
+Waldemar Bastos | Pretaluz | 1998 | AO | Canción
+Mulatu Astatke | Mulatu of Ethiopia | 1972 | ET | Ethio-jazz
+Mahmoud Ahmed | Erè mèla mèla | 1975 | ET | Ethio-jazz
+Hailu Mergia & The Walias | Tche Belew | 1977 | ET | Ethio-jazz
+Aster Aweke | Aster | 1989 | ET | Pop etíope
+Emahoy Tsegué-Maryam Guèbrou | Éthiopiques 21: Piano Solo | 2006 | ET | Piano
+Dur-Dur Band | Volume 5 | 1987 | SO | Funk somalí
+Ayub Ogada | En Mana Kuoyo | 1993 | KE | Nyatiti
+Sauti Sol | Live and Die in Afrika | 2015 | KE | Afropop
+Remmy Ongala & Orchestre Super Matimila | Songs for the Poor Man | 1989 | TZ | Rumba
+Geoffrey Oryema | Exile | 1990 | UG | Canción
+WITCH | Lazy Bones!! | 1975 | ZM | Zamrock
+Bhundu Boys | Shabini | 1986 | ZW | Jit
+Thomas Mapfumo | Corruption | 1989 | ZW | Chimurenga
+Oliver Mtukudzi | Tuku Music | 1999 | ZW | Tuku
+Jaojoby | Salegy! | 1992 | MG | Salegy
+Miriam Makeba | Miriam Makeba | 1960 | ZA | Canción
+Hugh Masekela | Home Is Where the Music Is | 1972 | ZA | Jazz
+Dollar Brand | Mannenberg – 'Is Where It's Happening' | 1974 | ZA | Jazz del Cabo
+Juluka | Universal Men | 1979 | ZA | Maskandi rock
+Varios artistas | The Indestructible Beat of Soweto | 1985 | ZA | Mbaqanga
+Ladysmith Black Mambazo | Shaka Zulu | 1987 | ZA | Isicathamiya
+Lucky Dube | Prisoner | 1989 | ZA | Reggae
+Brenda Fassie | Memeza | 1997 | ZA | Kwaito pop
+Black Coffee | Subconsciously | 2021 | ZA | House
+
+# ───────── Norte de África
+Idir | A Vava Inouva | 1976 | DZ | Canción cabila
+Cheb Khaled & Safy Boutella | Kutché | 1988 | DZ | Raï
+Khaled | Khaled | 1992 | DZ | Raï
+Rachid Taha | Diwân | 1998 | DZ | Chaabi rock
+Souad Massi | Deb | 2003 | DZ | Folk
+The Master Musicians of Joujouka | Brian Jones Presents the Pipes of Pan at Joujouka | 1971 | MA | Música sufí
+Hindi Zahra | Handmade | 2010 | MA | Folk
+Anouar Brahem | Le Pas du chat noir | 2002 | TN | Laúd, jazz
+Emel Mathlouthi | Kelmti Horra | 2012 | TN | Canción
+Umm Kulthum | Enta Omri | 1964 | EG | Tarab
+Umm Kulthum | Alf Leila wa Leila | 1969 | EG | Tarab
+Hamza El Din | Escalay: The Water Wheel | 1971 | EG | Laúd nubio
+Mohamed Mounir | Shababeek | 1981 | EG | Pop nubio
+Amr Diab | Nour El Ain | 1996 | EG | Pop
+Aziza Brahim | Soutak | 2014 | EH | Blues saharaui
+
+# ───────── Medio Oriente y Cáucaso
+Erkin Koray | Elektronik Türküler | 1974 | TR | Psicodelia anatolia
+Barış Manço | 2023 | 1975 | TR | Rock progresivo
+Selda Bağcan | Selda | 1976 | TR | Folk psicodélico
+Sezen Aksu | Gülümse | 1991 | TR | Pop
+Mohammad-Reza Shajarian | Bidad | 1985 | IR | Música clásica persa
+Mohsen Namjoo | Toranj | 2007 | IR | Fusión persa
+Kourosh Yaghmaei | Back from the Brink | 2011 | IR | Rock psicodélico
+Fairuz | Wahdon | 1979 | LB | Canción, jazz
+Ziad Rahbani | Houdou Nisbi | 1985 | LB | Jazz oriental
+Fairuz | Kifak Inta | 1991 | LB | Canción
+Mashrou' Leila | Ibn El Leil | 2015 | LB | Indie pop
+Omar Souleyman | Wenu Wenu | 2013 | SY | Dabke electrónico
+Arik Einstein | Poozy | 1969 | IL | Rock
+Kaveret | Sipurei Poogy | 1973 | IL | Rock
+Ofra Haza | Yemenite Songs | 1984 | IL | Canción yemenita
+Le Trio Joubran | Majâz | 2007 | PS | Laúd
+Djivan Gasparyan | I Will Not Be Sad in This World | 1989 | AM | Duduk
+Rustavi Choir | Georgian Voices | 1989 | GE | Polifonía georgiana
+Aziza Mustafa Zadeh | Aziza Mustafa Zadeh | 1991 | AZ | Jazz mugam
+
+# ───────── Japón
+Happy End | Kazemachi Roman | 1971 | JP | Folk rock
+Flower Travellin' Band | Satori | 1971 | JP | Rock pesado
+Haruomi Hosono | Hosono House | 1973 | JP | Folk rock
+Akiko Yano | Japanese Girl | 1976 | JP | Pop
+Ryo Fukui | Scenery | 1976 | JP | Jazz
+Taeko Ohnuki | Sunshower | 1977 | JP | City pop
+Yellow Magic Orchestra | Solid State Survivor | 1979 | JP | Synth pop
+Ryuichi Sakamoto | B-2 Unit | 1980 | JP | Electrónica
+RC Succession | Rhapsody | 1980 | JP | Rock
+Eiichi Ohtaki | A Long Vacation | 1981 | JP | City pop
+Tatsuro Yamashita | For You | 1982 | JP | City pop
+Casiopea | Mint Jams | 1982 | JP | Jazz fusión
+Midori Takada | Through the Looking Glass | 1983 | JP | Ambient, percusión
+Mariya Takeuchi | Variety | 1984 | JP | City pop
+Hiroshi Yoshimura | Green | 1986 | JP | Ambient
+The Blue Hearts | The Blue Hearts | 1987 | JP | Punk
+Geinoh Yamashirogumi | Akira | 1988 | JP | Banda sonora
+X Japan | Blue Blood | 1989 | JP | Metal
+Les Rallizes Dénudés | '77 Live | 1991 | JP | Noise rock
+Fishmans | Long Season | 1996 | JP | Dream pop
+Cornelius | Fantasma | 1997 | JP | Shibuya-kei
+Hikaru Utada | First Love | 1999 | JP | J-pop
+Boredoms | Vision Creation Newsun | 1999 | JP | Rock experimental
+Shiina Ringo | Shōso Strip | 2000 | JP | Rock
+Number Girl | Sappukei | 2000 | JP | Rock alternativo
+Nujabes | Modal Soul | 2005 | JP | Hip hop instrumental
+Perfume | Game | 2008 | JP | Electropop
+
+# ───────── Corea, China, Mongolia
+Kim Jung Mi | Now | 1973 | KR | Folk psicodélico
+Shin Joong Hyun & Yup Juns | Shin Joong Hyun & Yup Juns | 1974 | KR | Rock psicodélico
+Sanullim | Vol. 1: Ani Beolsseo | 1977 | KR | Rock
+Love and Peace | It's Been a Long Time | 1978 | KR | Funk
+Deulgukhwa | Deulgukhwa | 1985 | KR | Rock
+Yoo Jae-ha | Because I Love You | 1987 | KR | Balada
+Seo Taiji and Boys | Seo Taiji and Boys | 1992 | KR | Pop, new jack swing
+IU | Palette | 2017 | KR | K-pop
+BTS | Love Yourself: Tear | 2018 | KR | K-pop
+Leenalchi | Sugungga | 2020 | KR | Pansori pop
+Parannoul | To See the Next Part of the Dream | 2021 | KR | Shoegaze
+Cui Jian | Rock 'n' Roll on the New Long March | 1989 | CN | Rock
+Dou Wei | Black Dream | 1994 | CN | Rock
+Omnipotent Youth Society | Omnipotent Youth Society | 2010 | CN | Indie rock
+Lo Ta-yu | Zhi hu zhe ye | 1982 | TW | Rock
+Teresa Teng | Dandan youqing | 1983 | TW | Pop mandarín
+Jay Chou | Fantasy | 2001 | TW | Mandopop
+Sam Hui | Games Gamblers Play | 1974 | HK | Cantopop
+Faye Wong | Fuzao | 1996 | HK | Dream pop
+The Hu | The Gereg | 2019 | MN | Folk metal
+
+# ───────── Sur y sudeste de Asia
+Shivkumar Sharma, Brij Bhushan Kabra & Hariprasad Chaurasia | Call of the Valley | 1967 | IN | Clásica indostaní
+Ananda Shankar | Ananda Shankar | 1970 | IN | Raga rock
+Ravi Shankar & Ali Akbar Khan | In Concert 1972 | 1973 | IN | Clásica indostaní
+R.D. Burman | Sholay | 1975 | IN | Banda sonora
+Shakti | Natural Elements | 1977 | IN | Fusión
+Charanjit Singh | Synthesizing: Ten Ragas to a Disco Beat | 1982 | IN | Electrónica
+A.R. Rahman | Roja | 1992 | IN | Banda sonora
+A.R. Rahman | Dil Se.. | 1998 | IN | Banda sonora
+Indian Ocean | Kandisa | 2000 | IN | Rock fusión
+Nazia Hassan | Disco Deewane | 1981 | PK | Disco
+Nusrat Fateh Ali Khan | Shahen-Shah | 1989 | PK | Qawwali
+Nusrat Fateh Ali Khan | Mustt Mustt | 1990 | PK | Qawwali fusión
+Junoon | Azadi | 1997 | PK | Rock sufí
+Arooj Aftab | Vulture Prince | 2021 | PK | Canción, jazz
+Sevara Nazarkhan | Yol Bolsin | 2003 | UZ | Folk
+Guruh Gipsy | Guruh Gipsy | 1977 | ID | Rock progresivo
+Chrisye | Badai Pasti Berlalu | 1977 | ID | Pop
+Iwan Fals | Sarjana Muda | 1981 | ID | Folk
+Senyawa | Alkisah | 2021 | ID | Experimental
+Juan de la Cruz Band | Himig Natin | 1973 | PH | Rock
+Freddie Aguilar | Anak | 1978 | PH | Folk
+Eraserheads | Cutterpillow | 1995 | PH | Rock alternativo
+Carabao | Made in Thailand | 1984 | TH | Rock
+Varios artistas | The Sound of Siam | 2010 | TH | Luk thung, molam
+Varios artistas | Cambodian Rocks | 1996 | KH | Rock
+Varios artistas | Saigon Rock & Soul | 2010 | VN | Rock, soul
+Siti Nurhaliza | Cindai | 1997 | MY | Pop malayo
+
+# ───────── Estados Unidos
+Miles Davis | Kind of Blue | 1959 | US | Jazz
+John Coltrane | A Love Supreme | 1965 | US | Jazz
+Bob Dylan | Highway 61 Revisited | 1965 | US | Folk rock
+Nina Simone | Pastel Blues | 1965 | US | Jazz, blues
+The Beach Boys | Pet Sounds | 1966 | US | Pop
+The Velvet Underground & Nico | The Velvet Underground & Nico | 1967 | US | Rock
+Aretha Franklin | I Never Loved a Man the Way I Love You | 1967 | US | Soul
+Johnny Cash | At Folsom Prison | 1968 | US | Country
+Marvin Gaye | What's Going On | 1971 | US | Soul
+Patti Smith | Horses | 1975 | US | Punk
+Stevie Wonder | Songs in the Key of Life | 1976 | US | Soul
+Ramones | Ramones | 1976 | US | Punk
+Talking Heads | Remain in Light | 1980 | US | New wave
+Michael Jackson | Thriller | 1982 | US | Pop
+Prince and the Revolution | Purple Rain | 1984 | US | Pop, funk
+Public Enemy | It Takes a Nation of Millions to Hold Us Back | 1988 | US | Hip hop
+Nirvana | Nevermind | 1991 | US | Grunge
+Wu-Tang Clan | Enter the Wu-Tang (36 Chambers) | 1993 | US | Hip hop
+Israel Kamakawiwoʻole | Facing Future | 1993 | US | Música hawaiana
+Nas | Illmatic | 1994 | US | Hip hop
+Selena | Amor prohibido | 1994 | US | Tejano
+Lauryn Hill | The Miseducation of Lauryn Hill | 1998 | US | R&B, hip hop
+Kendrick Lamar | To Pimp a Butterfly | 2015 | US | Hip hop
+Beyoncé | Lemonade | 2016 | US | R&B
+
+# ───────── Reino Unido, Irlanda, Canadá
+The Beatles | Revolver | 1966 | GB | Rock
+The Beatles | Abbey Road | 1969 | GB | Rock
+Black Sabbath | Paranoid | 1970 | GB | Heavy metal
+Led Zeppelin | Led Zeppelin IV | 1971 | GB | Rock
+David Bowie | The Rise and Fall of Ziggy Stardust and the Spiders from Mars | 1972 | GB | Glam rock
+The Rolling Stones | Exile on Main St. | 1972 | GB | Rock
+Pink Floyd | The Dark Side of the Moon | 1973 | GB | Rock progresivo
+Sex Pistols | Never Mind the Bollocks, Here's the Sex Pistols | 1977 | GB | Punk
+The Clash | London Calling | 1979 | GB | Punk
+Joy Division | Unknown Pleasures | 1979 | GB | Post-punk
+Kate Bush | Hounds of Love | 1985 | GB | Art pop
+The Smiths | The Queen Is Dead | 1986 | GB | Indie rock
+Massive Attack | Blue Lines | 1991 | GB | Trip hop
+Aphex Twin | Selected Ambient Works 85–92 | 1992 | GB | Electrónica
+Portishead | Dummy | 1994 | GB | Trip hop
+Radiohead | OK Computer | 1997 | GB | Rock alternativo
+Super Furry Animals | Mwng | 2000 | GB | Rock en galés
+Amy Winehouse | Back to Black | 2006 | GB | Soul
+Planxty | Planxty | 1973 | IE | Folk irlandés
+U2 | The Joshua Tree | 1987 | IE | Rock
+Sinéad O'Connor | I Do Not Want What I Haven't Got | 1990 | IE | Pop rock
+My Bloody Valentine | Loveless | 1991 | IE | Shoegaze
+Leonard Cohen | Songs of Leonard Cohen | 1967 | CA | Folk
+Neil Young | After the Gold Rush | 1970 | CA | Folk rock
+Joni Mitchell | Blue | 1971 | CA | Folk
+Harmonium | Si on avait besoin d'une cinquième saison | 1975 | CA | Folk progresivo
+Arcade Fire | Funeral | 2004 | CA | Indie rock
+Tanya Tagaq | Animism | 2014 | CA | Canto de garganta inuit
+
+# ───────── Oceanía
+AC/DC | Back in Black | 1980 | AU | Hard rock
+Midnight Oil | Diesel and Dust | 1987 | AU | Rock
+Yothu Yindi | Tribal Voice | 1991 | AU | Rock yolŋu
+Nick Cave and the Bad Seeds | The Boatman's Call | 1997 | AU | Rock
+The Avalanches | Since I Left You | 2000 | AU | Plunderphonics
+Gurrumul | Gurrumul | 2008 | AU | Folk yolŋu
+Tame Impala | Lonerism | 2012 | AU | Rock psicodélico
+Lorde | Pure Heroine | 2013 | NZ | Pop
+Alien Weaponry | Tū | 2018 | NZ | Metal en maorí

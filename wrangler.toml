@@ -1,0 +1,8 @@
+name = "atlas-de-discos"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "atlas-de-discos"
+database_id = "bc34e526-d6f8-4cb0-abfa-8dddcc23e0b1"
