@@ -60,6 +60,10 @@ INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('
   ON CONFLICT(artist, title) DO UPDATE SET year=excluded.year, country=excluded.country, code=excluded.code, region=excluded.region, genre=excluded.genre;
 INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('Jorge Drexler', 'Eco', 2004, 'Uruguay', 'UY', 'América Latina y Caribe', 'Canción')
   ON CONFLICT(artist, title) DO UPDATE SET year=excluded.year, country=excluded.country, code=excluded.code, region=excluded.region, genre=excluded.genre;
+INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('No Te Va Gustar', 'Aunque cueste ver el sol', 2004, 'Uruguay', 'UY', 'América Latina y Caribe', 'Rock')
+  ON CONFLICT(artist, title) DO UPDATE SET year=excluded.year, country=excluded.country, code=excluded.code, region=excluded.region, genre=excluded.genre;
+INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('La Vela Puerca', 'A contraluz', 2004, 'Uruguay', 'UY', 'América Latina y Caribe', 'Rock, ska')
+  ON CONFLICT(artist, title) DO UPDATE SET year=excluded.year, country=excluded.country, code=excluded.code, region=excluded.region, genre=excluded.genre;
 INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('Buenos Muchachos', 'Amanecer búho', 2004, 'Uruguay', 'UY', 'América Latina y Caribe', 'Rock')
   ON CONFLICT(artist, title) DO UPDATE SET year=excluded.year, country=excluded.country, code=excluded.code, region=excluded.region, genre=excluded.genre;
 INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('El Cuarteto de Nos', 'Raro', 2006, 'Uruguay', 'UY', 'América Latina y Caribe', 'Rock')
@@ -862,6 +866,8 @@ INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('
   ON CONFLICT(artist, title) DO UPDATE SET year=excluded.year, country=excluded.country, code=excluded.code, region=excluded.region, genre=excluded.genre;
 INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('Siti Nurhaliza', 'Cindai', 1997, 'Malasia', 'MY', 'Asia', 'Pop malayo')
   ON CONFLICT(artist, title) DO UPDATE SET year=excluded.year, country=excluded.country, code=excluded.code, region=excluded.region, genre=excluded.genre;
+INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('Frank Sinatra', 'In the Wee Small Hours', 1955, 'Estados Unidos', 'US', 'Mundo anglo', 'Pop vocal')
+  ON CONFLICT(artist, title) DO UPDATE SET year=excluded.year, country=excluded.country, code=excluded.code, region=excluded.region, genre=excluded.genre;
 INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('Miles Davis', 'Kind of Blue', 1959, 'Estados Unidos', 'US', 'Mundo anglo', 'Jazz')
   ON CONFLICT(artist, title) DO UPDATE SET year=excluded.year, country=excluded.country, code=excluded.code, region=excluded.region, genre=excluded.genre;
 INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('John Coltrane', 'A Love Supreme', 1965, 'Estados Unidos', 'US', 'Mundo anglo', 'Jazz')
@@ -923,6 +929,8 @@ INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('
 INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('The Rolling Stones', 'Exile on Main St.', 1972, 'Reino Unido', 'GB', 'Mundo anglo', 'Rock')
   ON CONFLICT(artist, title) DO UPDATE SET year=excluded.year, country=excluded.country, code=excluded.code, region=excluded.region, genre=excluded.genre;
 INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('Pink Floyd', 'The Dark Side of the Moon', 1973, 'Reino Unido', 'GB', 'Mundo anglo', 'Rock progresivo')
+  ON CONFLICT(artist, title) DO UPDATE SET year=excluded.year, country=excluded.country, code=excluded.code, region=excluded.region, genre=excluded.genre;
+INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('Elton John', 'Goodbye Yellow Brick Road', 1973, 'Reino Unido', 'GB', 'Mundo anglo', 'Pop rock')
   ON CONFLICT(artist, title) DO UPDATE SET year=excluded.year, country=excluded.country, code=excluded.code, region=excluded.region, genre=excluded.genre;
 INSERT INTO albums (artist, title, year, country, code, region, genre) VALUES ('Sex Pistols', 'Never Mind the Bollocks, Here''s the Sex Pistols', 1977, 'Reino Unido', 'GB', 'Mundo anglo', 'Punk')
   ON CONFLICT(artist, title) DO UPDATE SET year=excluded.year, country=excluded.country, code=excluded.code, region=excluded.region, genre=excluded.genre;

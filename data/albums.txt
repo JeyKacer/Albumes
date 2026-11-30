@@ -36,6 +36,8 @@ Alfredo Zitarrosa | Guitarra negra | 1977 | UY | Milonga
 Jaime Roos | Mediocampo | 1984 | UY | Murga, candombe
 Fernando Cabrera | El tiempo está después | 1989 | UY | Canción
 Jorge Drexler | Eco | 2004 | UY | Canción
+No Te Va Gustar | Aunque cueste ver el sol | 2004 | UY | Rock
+La Vela Puerca | A contraluz | 2004 | UY | Rock, ska
 Buenos Muchachos | Amanecer búho | 2004 | UY | Rock
 El Cuarteto de Nos | Raro | 2006 | UY | Rock
 
@@ -475,6 +477,7 @@ Varios artistas | Saigon Rock & Soul | 2010 | VN | Rock, soul
 Siti Nurhaliza | Cindai | 1997 | MY | Pop malayo
 
 # ───────── Estados Unidos
+Frank Sinatra | In the Wee Small Hours | 1955 | US | Pop vocal
 Miles Davis | Kind of Blue | 1959 | US | Jazz
 John Coltrane | A Love Supreme | 1965 | US | Jazz
 Bob Dylan | Highway 61 Revisited | 1965 | US | Folk rock
@@ -508,6 +511,7 @@ Led Zeppelin | Led Zeppelin IV | 1971 | GB | Rock
 David Bowie | The Rise and Fall of Ziggy Stardust and the Spiders from Mars | 1972 | GB | Glam rock
 The Rolling Stones | Exile on Main St. | 1972 | GB | Rock
 Pink Floyd | The Dark Side of the Moon | 1973 | GB | Rock progresivo
+Elton John | Goodbye Yellow Brick Road | 1973 | GB | Pop rock
 Sex Pistols | Never Mind the Bollocks, Here's the Sex Pistols | 1977 | GB | Punk
 The Clash | London Calling | 1979 | GB | Punk
 Joy Division | Unknown Pleasures | 1979 | GB | Post-punk
