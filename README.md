@@ -45,8 +45,8 @@ npm run verificar
 - **Disco del día:** se sortea entre los que todavía no te tocaron. El día cambia a la medianoche de tu zona horaria. Los discos que no puntuaste quedan en el historial y se pueden puntuar después.
 - **Grupos:** cada persona puede estar en un grupo a la vez. Todo el grupo recibe el mismo disco; el día cambia según la zona horaria de quien creó el grupo. Los puntajes de los demás se ven recién cuando ponés el tuyo.
 - **Cuentas:** usuario y contraseña. Las contraseñas se guardan con PBKDF2-SHA256 (100.000 iteraciones) y sal por usuario; la sesión es una cookie `HttpOnly`. Tras 10 intentos fallidos, el usuario queda bloqueado 15 minutos.
-- **Tapas:** la primera vez que sale un disco, el servidor lo busca en MusicBrainz y guarda su identificador; la imagen viene de Cover Art Archive. Si no hay tapa, queda la funda tipográfica.
-- **Escuchar:** los botones abren una búsqueda del disco en Spotify, YouTube Music y Apple Music.
+- **Enlaces y tapas:** están precalculados en `data/enlaces.json` (enlace directo al álbum en YouTube Music y tapa). Los genera la GitHub Action "Enlaces y tapas" con `scripts/resolver_ytmusic.py`, que usa `ytmusicapi` (librería no oficial). Corre sola cuando cambia `data/albums.txt`. Los discos que no encuentra quedan listados en `data/enlaces-pendientes.txt` y siguen con el botón de búsqueda; para fijar uno a mano, editá su entrada en `enlaces.json` y agregale `"manual": true`.
+- **Escuchar:** botón directo a YouTube Music cuando hay enlace; Spotify abre la búsqueda en la pestaña de álbumes.
 
 ## Lo que todavía no tiene
 

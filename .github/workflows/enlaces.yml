@@ -1,0 +1,54 @@
+name: Enlaces y tapas
+
+# Busca en YouTube Music los discos nuevos del catálogo y guarda enlace directo y tapa.
+# Corre sola cuando cambia data/albums.txt; también se puede lanzar a mano desde la pestaña Actions.
+on:
+  workflow_dispatch:
+    inputs:
+      reintentar:
+        description: Volver a buscar los discos que quedaron sin enlace
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - data/albums.txt
+      - scripts/resolver_ytmusic.py
+      - .github/workflows/enlaces.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: enlaces
+  cancel-in-progress: false
+
+jobs:
+  resolver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install ytmusicapi==1.12.4
+      - name: Buscar discos en YouTube Music
+        run: python scripts/resolver_ytmusic.py ${{ inputs.reintentar && '--reintentar' || '' }}
+      - name: Regenerar los datos del sitio
+        run: node scripts/generar-seed.mjs
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/enlaces.json data/enlaces-pendientes.txt datos/instalacion.js seed.sql
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+          else
+            git commit -m "Enlaces y tapas de YouTube Music"
+            git pull --rebase origin main
+            git push
+          fi

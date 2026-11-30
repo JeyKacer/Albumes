@@ -62,11 +62,12 @@ const funda = (a) => `
 function escuchar(a) {
   const q = encodeURIComponent((a.artist === 'Varios artistas' ? '' : a.artist + ' ') + a.title);
   const destinos = [
-    ['Buscar en Spotify', `https://open.spotify.com/search/${q}/albums`],
-    ['Buscar en YouTube Music', `https://music.youtube.com/search?q=${q}`],
-    a.links?.apple ? ['Abrir en Apple Music', a.links.apple] : ['Buscar en Apple Music', `https://music.apple.com/search?term=${q}`],
+    a.links?.ytmusic
+      ? ['Abrir en YouTube Music', a.links.ytmusic, 'boton']
+      : ['Buscar en YouTube Music', `https://music.youtube.com/search?q=${q}`, 'boton claro'],
+    ['Buscar en Spotify', `https://open.spotify.com/search/${q}/albums`, 'boton claro'],
   ];
-  return `<div class="escuchar">${destinos.map(([n, u]) => `<a class="boton claro" href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join('')}</div>`;
+  return `<div class="escuchar">${destinos.map(([n, u, c]) => `<a class="${c}" href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join('')}</div>`;
 }
 
 function selector(valor) {

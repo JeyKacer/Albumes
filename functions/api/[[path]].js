@@ -154,7 +154,7 @@ async function ensureCover(env, album) {
 }
 
 // Tapa y enlace directo: si el catálogo ya los trae, se usan; si no, MusicBrainz como respaldo de la tapa.
-// (La tienda de Apple rechaza las consultas hechas desde Cloudflare, así que eso se precalcula aparte.)
+// (Enlaces y tapas se precalculan con scripts/resolver_ytmusic.py; las tiendas rechazan consultas hechas desde Cloudflare.)
 async function completar(env, album) {
   if (!album.cover_url) await ensureCover(env, album);
 }
@@ -169,7 +169,7 @@ const albumOut = (a) => ({
   region: a.region,
   genre: a.genre,
   cover: a.cover_url || (a.mbid ? `https://coverartarchive.org/release-group/${a.mbid}/front-500` : null),
-  links: { apple: a.apple_url || null },
+  links: { ytmusic: a.ytmusic_url || null },
 });
 
 const assignmentOut = (a) =>
