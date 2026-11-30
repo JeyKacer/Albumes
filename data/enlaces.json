@@ -6,8 +6,10 @@
   "puntos": 110
  },
  "A.R. Rahman|Roja": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ngLikcZ4eGabKGQIC9PtwGp_Lu0yPJbIg",
+  "cover": "https://yt3.googleusercontent.com/hS1gCd02o7EtBLG-AP54LTIUnRWnfEln0PdihdmRAlaDDm9dwHV3x5c1WsfreV_TBgdJfqqsJBrjxbr0=w600-h600-l90-rj",
+  "encontrado": "A.R. Rahman — Roja (Tamil) (1992)",
+  "puntos": 105
  },
  "ABBA|Arrival": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lTlswkE7FLki8tCzkbgFlwGd4h5S9w-ps",
@@ -29,11 +31,57 @@
  },
  "Akiko Yano|Japanese Girl": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "矢野顕子 — JAPANESE GIRL - Piano Solo Live 2008 - (2014, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nyqV8hDfXmqZWqSU1IW46jrwoJ7JDTP_4",
+    "cover": "https://yt3.googleusercontent.com/7FVmgfkL5lnT459-JkiXuGP1QtZbeBjheVSdnYkk9uOO__tIDTQFSm6kW-8n7P546lIszhB3OM0YsaU=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "hitomi — Japanese girl (2005, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mSJGmFIRKHF-GVifTXbpyYDNPFUZUtM2c",
+    "cover": "https://yt3.googleusercontent.com/ASAzH6XB_jI2yFWyc6JzgJCAU5J8Qh5uJYfjZS4t6btomKB2MZotcfB358HIae59pOY2zu2265GDo8E=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Seiko Oomori — THIS IS JAPANESE GIRL (2024, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nqIRWc6hzRrRH44eoiI9DMSql_YPCCCMM",
+    "cover": "https://yt3.googleusercontent.com/Od_DAseNUxr3JUJVrQplwrw83Di2aKRBpC6OrwOZcAksaUCjuKWsLpJIomnM3d7uw6QVShqPEoJy0a_t=w600-h600-l90-rj"
+   },
+   {
+    "disco": "handle with care paul howell — Huge Boobs Japanese Girl XXX (2024, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mYZFtC2CMWV_-VOLYz_PCEor9qEkNbjzk",
+    "cover": "https://yt3.googleusercontent.com/--PWK6kUbgsse8So_wQSbOkRcfCCH8gH7e02qsLfQ0Lnv2ujHgqUNUoZhTDUhSQtRZnh66dWLHFl5g50=w600-h600-l90-rj"
+   }
+  ]
  },
  "Akvarium|Radio Africa": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Аквариум — Радио Африка (Definitive Version) (1983, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k3kUwfSNXk6gZHfJUAVb9J6GAp8payW9g",
+    "cover": "https://yt3.googleusercontent.com/zVyrNM-523twxngtBQgZJxyCcB5Fl0u_gUNaIHQoAgzVhUkxzgULC2H3XtLb_j3dI8g7Q3CfbVYg3XdYng=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Greta Van Fleet — From The Fires (2017, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nzNTzxr2OTHEtIkgdpnjeTUcUOxh0djKQ",
+    "cover": "https://yt3.googleusercontent.com/IF8C0GMQh9_lYwxnTo488i_An-X96muI_-q24sJ76o8DoiouBYEV9jLSECYfYUE8SH2Zw526pLJfZkk=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Freshlyground — Radio Africa (2010, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lBfRwZcpIBLCy0PvsNz9VM1XoP_Vc7Jq4",
+    "cover": "https://yt3.googleusercontent.com/QVihW94WdY6rPeswfuFiHjrq8cNhp6r2TQPyffeEW8_ZNW1E4ves0TjVgUdpdDKGGAMR-04Vl8xsgAg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "mr. Iron Gold — Radio Africa (2025, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kP6jZxT2lzKWd24v-L6St-UmWFKt-o3Do",
+    "cover": "https://yt3.googleusercontent.com/v7LUUA_fyZPXW3oBIPT7AujGAh2WDrWsFLUYSvFIoAoifYuPNJqYBfvK9WaXLBwaS4ujhaACtl_FIeTjYw=w600-h600-l90-rj"
+   }
+  ]
  },
  "Alain Bashung|Fantaisie militaire": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kd3TUCJYAmwwOVrJfxNKHd8sHxZo9NqrQ",
@@ -73,7 +121,30 @@
  },
  "Alla Pugacheva|Zerkalo dushi": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Алла Пугачёва — Зеркало души (1977, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kyFlrpC-djBFzevm4HOlt7rU5nB2AT0u8",
+    "cover": "https://yt3.googleusercontent.com/nL6rC8ELqmOFvaFIw5NvNiloHCr7c6PJPGAlmP8tYtQBO9HjeZOTzwwJFKgs7NP5jCywVqJvI30A_OAg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Алла Пугачёва — Зеркало души (1977, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kyFlrpC-djBFzevm4HOlt7rU5nB2AT0u8",
+    "cover": "https://yt3.googleusercontent.com/nL6rC8ELqmOFvaFIw5NvNiloHCr7c6PJPGAlmP8tYtQBO9HjeZOTzwwJFKgs7NP5jCywVqJvI30A_OAg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "GOLIKOFF — Glaza kak zerkalo dushi (2025, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kfUtrZ2y_Wfocv1yxNZ6yPx6Ckvw8uGjY",
+    "cover": "https://yt3.googleusercontent.com/hW6mZi4T4KWRmEoEQWctg188tZ92EFhHlSla5MZrmBrK9QpMRrHbG7sVKkuiXDSG0FS_iidYtU6mFOY=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Alexei Vetra — Zatemnenie (2024, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mR9-ctDu3PFr5fuAR5IDAMt_31Jn9AlxM",
+    "cover": "https://yt3.googleusercontent.com/fCxaT0s6dbmVh-BsyzYaOk3Pjb127XNEY-iPX-hTs_wyLR2b3J4jfQ9eKvcA6LCGpxlQYTQPB_6lGPs=w600-h600-l90-rj"
+   }
+  ]
  },
  "Almendra|Almendra": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kP7NCXnL7ibEey2Bh3G9E6zk4y1AXRzzQ",
@@ -89,7 +160,30 @@
  },
  "Altın Gün|Gece": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Altin Gün — Gece (2019, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lW-ZIttowf1zUmqM0ESIQguADNlJTJoJM",
+    "cover": "https://yt3.googleusercontent.com/V-_XFHz7OW-KRMUREWV-idvWY0vnQqnUcajaBAS7L_tvQij12E3nNA3hoMepATmH7pydJfaT42Q9jZ1t0w=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Altin Gün — Yol (2021, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ntBxDkxJQPjwx77KSrHrC8-MTXHtyQujk",
+    "cover": "https://yt3.googleusercontent.com/Pmfg19NxUR4hzmsK4yLQKv3OERhgEZgjVARlfEMRgDoF0WsaS0f_RbIu96tlBIUBbtuF5lg6GYcMuh0A=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Dilara Lale Turanlı — ALTIN SAATLER (2026, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nqW6d1aIUI8c9rRXR3HZ2UWL4iiwFnRag",
+    "cover": "https://yt3.googleusercontent.com/iQpQw6hEBQcHzOIGRNjMY5ygRo2v7hAmlIewD2zf9pL_cEvSUESk3ZTv52dUsMW5tTS1Ll9mpAbWfyFA=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Canozan, M Lisa — gece lambası (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l_gRsU1K3QrTPK0TYCT7ny65GPJQpJM3w",
+    "cover": "https://yt3.googleusercontent.com/B3lG2e_m0_YXe4atmI0m7AecvLS-B5v7z_GvLMJB1dYiXPV0ZCJPZeZb1yjpiNF1I1s0bGrOgkTSg7OLyg=w600-h600-l90-rj"
+   }
+  ]
  },
  "Amadou & Mariam|Dimanche à Bamako": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mZRY-bNBCt0saYogYJLuCQiawlQFhuLSM",
@@ -98,8 +192,10 @@
   "puntos": 110
  },
  "Amr Diab|Nour El Ain": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l3l7rQBVzg2Ne5g3ouwMjjHeeDr_P_J3s",
+  "cover": "https://yt3.googleusercontent.com/KS_Gr4gUFRFkNkOOqUHyToHoxFg8Clh7fyD3Z0L63KF95AKPKAsEM9EiHcjBKYSXAbNwU3K7sUz-Z4o=w600-h600-l90-rj",
+  "encontrado": "Amr Diab — Nour El Ein (2010)",
+  "puntos": 65
  },
  "Amy Winehouse|Back to Black": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l-ANj6gH8Ju8zsPmRkvtzIC2RFb6V_jbw",
@@ -199,7 +295,30 @@
  },
  "Arvo Pärt|Tabula Rasa": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Arvo Pärt — Arvo Pärt: Tabula Rasa, Fratres, Cantus in memoriam Benjamin Britten (1984, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nvovP3UyMgdGE9VOFcejqZgr2HfTQrSrA",
+    "cover": "https://yt3.googleusercontent.com/n57jP22SA9EppqNGOCpIC1ElVeYAys81yZ-kDa5PkbkkL3REzTlVTzXXj332uL7GDF6j8mpzlBtQbA2u1A=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Renaud Capuçon, Arvo Pärt — Pärt: Tabula Rasa (2021, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ksZGqUR_vnjO_XxpS5EC9OlTC88cRrmcI",
+    "cover": "https://yt3.googleusercontent.com/g26u6EWhpqARpRAPr_AO9cK8YKAEoZ_gF0mUwmKVdpEP6wj3TLxJb_YCZtahuUley7_RQKiW_jdWRAD8=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Arvo Pärt — Serenity - The Beauty Of Arvo Pärt (2012, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nHNcS__boLs2uboAbrxCe7SaLSJWtsEQA",
+    "cover": "https://yt3.googleusercontent.com/HYrd6XAzOYj93pGHhnbI7P0zrAQgzlagaHe-u41txrTSZ7X7XOkSd4VVF9qi_Ay_9DWSHMXapCnZokqT=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Arvo Pärt — Arvo Pärt: Tabula Rasa, Fratres, Cantus in memoriam Benjamin Britten (1984, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nvovP3UyMgdGE9VOFcejqZgr2HfTQrSrA",
+    "cover": "https://yt3.googleusercontent.com/n57jP22SA9EppqNGOCpIC1ElVeYAys81yZ-kDa5PkbkkL3REzTlVTzXXj332uL7GDF6j8mpzlBtQbA2u1A=w600-h600-s-l90-rj"
+   }
+  ]
  },
  "Asa|Asa": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kgU7vn7pZdfZaywZ7J9i_Man0fUO7x7OQ",
@@ -251,7 +370,9 @@
  },
  "Azra|Sunčana strana ulice": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": []
  },
  "BTS|Love Yourself: Tear": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lmg4BpXdKBNJbNhwOHM4XPlxxBaFbeZKU",
@@ -321,7 +442,20 @@
  },
  "Bhundu Boys|Shabini": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Bhundu Boys — The Shed Sessions (2024, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_myQkS1Fg7y-oYO-Ys8ToclLad-ObFunkg",
+    "cover": "https://yt3.googleusercontent.com/4MR16iph5QqQW6sAlCfzXwfseWv4HBXkiPzl4BqPVmTRFwgGI3kiXvlR0AU6TapdzSsaNe5k4JoJ7Lo=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Bhundu Boys — The Shed Sessions (2024, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_myQkS1Fg7y-oYO-Ys8ToclLad-ObFunkg",
+    "cover": "https://yt3.googleusercontent.com/4MR16iph5QqQW6sAlCfzXwfseWv4HBXkiPzl4BqPVmTRFwgGI3kiXvlR0AU6TapdzSsaNe5k4JoJ7Lo=w600-h600-l90-rj"
+   }
+  ]
  },
  "Bijelo Dugme|Bitanga i princeza": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lV22tFWR-_sOix8sQVvqVesAUf1iyGv7M",
@@ -355,7 +489,30 @@
  },
  "Bo Hansson|Sagan om ringen": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Bo Hansson — Lord of the Rings (1970, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l5lzqNhTUODeik5tqb9AjlA53H07wH5sw",
+    "cover": "https://yt3.googleusercontent.com/6ZP2EKBfA96KEUiioBP3EANH7n6BIT4gzGWQpznzPNCcUJRzKm3M5sMcTkodDNOVlXau_JwmAW1bxGXd2Q=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Bo Hansson — Lord of the Rings (1970, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l5lzqNhTUODeik5tqb9AjlA53H07wH5sw",
+    "cover": "https://yt3.googleusercontent.com/6ZP2EKBfA96KEUiioBP3EANH7n6BIT4gzGWQpznzPNCcUJRzKm3M5sMcTkodDNOVlXau_JwmAW1bxGXd2Q=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Isildurs Bane — Sagan om ringen (1988, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kYgvqhNnqKUnQvRc5oCWEbAcNYW2sqwrY",
+    "cover": "https://yt3.googleusercontent.com/QDjTSXBWgnxMJF4zYEw9-IHrfajpU9_uuOHoVqs-vO_qmQpVM2UGHhji1668iFImg7-vVFcHd4ARR9t7=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Osten af, Lord69 — Sagan om ringen (2025, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kST5Rl4i5J7O9r4WHKSfL_CCPKseFCOgg",
+    "cover": "https://yt3.googleusercontent.com/-vVHadG8wNYDpKsKJLGUGisySwLa53HuUZbXd8T2GZ6J4BmAV4B5yeYhL2d_fISL4bRPArhJfyRSCJ5J=w600-h600-l90-rj"
+   }
+  ]
  },
  "Bob Dylan|Highway 61 Revisited": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nIDvA68GQU6dFSErUt5wnrNRt0d0jnMVk",
@@ -389,11 +546,21 @@
  },
  "Boredoms|Vision Creation Newsun": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "A Setting Sun — Flower Garden of Doom (2010, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_moEg4n5Ix-dkp1UqwGzGVLsC-_dmGuOfY",
+    "cover": "https://yt3.googleusercontent.com/pRf9HpsJVQmsvAAlXihDl5StE_mIB3tztPTC6vEsG8gqOcKpN_2dOkcawcKO6U77WAVZNfxV-r8CZfc=w600-h600-l90-rj"
+   }
+  ]
  },
  "Boukman Eksperyans|Vodou Adjae": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kAZFzm4NCbbY3rx_sxvVa9YRYHaHGvrLc",
+  "cover": "https://yt3.googleusercontent.com/NMp8sd2mBN_gpvPxRb8Ks_UXL7JxhX_yOC84W-rwkALbCJIamKEnzVej7wy7T8gogPb7OoySSicFFBh8lw=w600-h600-l90-rj",
+  "encontrado": "Boukman Eksperyans — Vodoo Adjae (1991)",
+  "puntos": 75
  },
  "Brenda Fassie|Memeza": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mqSpl_T6JKhgOb-gzB3tJ8wOgUBj1-0SY",
@@ -439,11 +606,47 @@
  },
  "CCCP Fedeli alla linea|Affinità-divergenze fra il compagno Togliatti e noi": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Luca Urbani — Affinità - divergenze fra il compagno Togliatti e noi del conseguimento della maggiore età (2014, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nLA4Sb05QbI5wfi1-T56IjdHVE8V--a7c",
+    "cover": "https://yt3.googleusercontent.com/j3DTWlDbXgqxnAzEWougYUE2B2OoqgXyLRp7hnrHyxm2bkCHZVqB01jRs17M14Y9BgOk2vwzxhFOUgBV9w=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Luca Urbani — Affinità - divergenze fra il compagno Togliatti e noi del conseguimento della maggiore età (2014, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nLA4Sb05QbI5wfi1-T56IjdHVE8V--a7c",
+    "cover": "https://yt3.googleusercontent.com/j3DTWlDbXgqxnAzEWougYUE2B2OoqgXyLRp7hnrHyxm2bkCHZVqB01jRs17M14Y9BgOk2vwzxhFOUgBV9w=w600-h600-l90-rj"
+   }
+  ]
  },
  "Cachao y su Ritmo Caliente|Descargas: Cuban Jam Sessions in Miniature": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Cachao — Cachao Y Su Ritmo Caliente (2009, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_khu7OIWrKfc2Bk1w6M_sTiPbozBaLEkFs",
+    "cover": "https://yt3.googleusercontent.com/6UYJCUh7AObMm4fpjxTnLInFprgf1PPIB8crmqjCZiWIkCNYqqcvLCSMuaZQOj5uNyLI1gowJaIJIuzo=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Cachao — Cuban Jam Sessions In Miniature \"Descargas\" (1957, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lx4z2BYj-WRfH_cMfP3sUwDT42jOm83LQ",
+    "cover": "https://yt3.googleusercontent.com/VvVtMtIFsTUNMBuPo2GycbI0-Z_6peZ9C_oG4TknxgNarOK8Nm0bO9_QTcKtF2rLEJas5s15j1ojtuhUAg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Cachao — Descarga Cubana (2022, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lvSoQXdWg5etvUUGyw2bak5l6tJX1iq8M",
+    "cover": "https://yt3.googleusercontent.com/ylsSkDrS-4TMvzEVKW_lsxP85etd6OoJ4x5ryUnIK9QutgCclBd-MKz9grFUrZQLhYS0-G4sHLTIrDxI=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Freestyle Beats — Beat Dynasty: Freestyle Rap Beats (2024, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m2efLgLImMWRAhLv5xaX3Bpz4bpXECoaw",
+    "cover": "https://yt3.googleusercontent.com/rwuXQVVs5DfpThPkorB54qdQj0eVlcZz1IG2ZZVhkJ2ICWzqIXpyDePhKoShw2eKxBc1gMLk-BxIkD83=w600-h600-l90-rj"
+   }
+  ]
  },
  "Caetano Veloso|Transa": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kkC_VDyqmpzVt1uLE-BMJxrrMcFDHqv5k",
@@ -482,8 +685,10 @@
   "puntos": 110
  },
  "Can|Future Days": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kBxn-D-kRkzWpfSjJzHIZBbTsMepzm2IE",
+  "cover": "https://yt3.googleusercontent.com/KyNtoIDD-C7BROMuD14bZ8Hp4o3cDoXxeiX2jCWxT9V4G1kza2c3QLF70K63VepkOHtxIDl52s0Jbp8=w600-h600-l90-rj",
+  "encontrado": "Can — Future Days (2011)",
+  "puntos": 95
  },
  "Can|Tago Mago": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kV67PGW__kMEpj4mWY1q4lCpzmDwT8r5w",
@@ -547,7 +752,30 @@
  },
  "Charanjit Singh|Synthesizing: Ten Ragas to a Disco Beat": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Charanjit Singh — Ten Ragas To A Disco Beat (2004, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mGifBm4vw68tQZ5nwO8wsHMPk-T3fxjdo",
+    "cover": "https://yt3.googleusercontent.com/q1OhZdSfNylcrKvH19SR6ugwtBQ35Fi7rEY91Qe0S1wf2MzqP8uUQTdKI46sdK0hT0ZW9HLYQsA5_JUU=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Charanjit Singh — Ten Ragas To A Disco Beat (2004, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ns6NBSFplPNSaDfdGJuWou3yh1hdW4PG0",
+    "cover": "https://yt3.googleusercontent.com/q1OhZdSfNylcrKvH19SR6ugwtBQ35Fi7rEY91Qe0S1wf2MzqP8uUQTdKI46sdK0hT0ZW9HLYQsA5_JUU=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Charanjit Singh — Ten Ragas To A Disco Beat (2004, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mGifBm4vw68tQZ5nwO8wsHMPk-T3fxjdo",
+    "cover": "https://yt3.googleusercontent.com/q1OhZdSfNylcrKvH19SR6ugwtBQ35Fi7rEY91Qe0S1wf2MzqP8uUQTdKI46sdK0hT0ZW9HLYQsA5_JUU=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Charanjit Singh — Ten Ragas To A Disco Beat (2004, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ns6NBSFplPNSaDfdGJuWou3yh1hdW4PG0",
+    "cover": "https://yt3.googleusercontent.com/q1OhZdSfNylcrKvH19SR6ugwtBQ35Fi7rEY91Qe0S1wf2MzqP8uUQTdKI46sdK0hT0ZW9HLYQsA5_JUU=w600-h600-l90-rj"
+   }
+  ]
  },
  "Charly García|Clics modernos": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lykK9GSjkJBFHK-_KU-brjzofAMY0DqiE",
@@ -557,7 +785,25 @@
  },
  "Cheb Khaled & Safy Boutella|Kutché": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Khaled — Sahra (1997, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_najVkod28XwqQi8jO2Mq396Yf6L_yWZHo",
+    "cover": "https://yt3.googleusercontent.com/nXYqMDmZy4umCk4GGRM1C9oZr8ay0dJXxr2XpS5Br10g7GYs4FofBoByGmSa4e9SkHRmSG_M73rC2KVCcg=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Khaled — N'Ssi N'Ssi (1993, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ni3giUV7u6Nt10XVRjfSrCQb8uFzMpyOw",
+    "cover": "https://yt3.googleusercontent.com/eiLw9r5gv7PugTelrqunT_KUwa8oz-DEGxT6F7KrWFY2AQTvJUsrKghOLpBkFst4Pq_rGw_ucvPo-Rjh9g=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Cheb Khaled — Cheb Khaled - Moule El Kouchi (2025, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k9N9Y_xLwzL84ulCMeE-xpFHnZgMqL9E0",
+    "cover": "https://yt3.googleusercontent.com/cx_zAb5aYG7xv3Gu0wmJg89KPDKYvtsSLVdmlFq5vfSInr5LV_9SSQdvTuoE-pn44gbEMSJ3nhutKCU=w600-h600-l90-rj"
+   }
+  ]
  },
  "Cheikh Lô|Né la thiass": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l5Lmv55wcFXujzhSn5SfIcSO20ynyoOX8",
@@ -597,11 +843,57 @@
  },
  "Cornelius|Fantasma": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Cornelius — FM - Fantasma reMixes (1998, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lbFavbplOZADOD595_xqb1YkFlOZpytOw",
+    "cover": "https://yt3.googleusercontent.com/-aJAilem3e3R8VQ_YH4jfRqnzVUJ-gX0GEkUo-02ClKjb5foC4YARIqgZ0GYmB2rBzupE4V2yfPGUfE=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Eli S-L — Deaf Dog 1 EP (2025, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ni3kTOhiTsfwRo6OcyWfMQpdbcR2uaX4U",
+    "cover": "https://yt3.googleusercontent.com/-cWfZm0JSF_rGioIQm8jAqs5TbFer4A4zc8n67xMkuNAQgCe6bGA-exbBBu2lccCEzW2dkVKTU1cCwm8=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Aftercode — Fantasma (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k6JPY7XNUYUuJ6Yrz-l95ubNm3HOGVzBU",
+    "cover": "https://yt3.googleusercontent.com/fAHHtp_Gq4oT_ZaBUv043wRxs3oB8at68BD09YNzm4iHs5Gbi7g6VzY5xNZnCQS2vXES6XRZceDowqQc=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Makalister — CINEMA FANTASMA MIXTAPE (2026, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ndUwS-tCKVlNcE8Ab6BWLQa4BBy8V0eMs",
+    "cover": "https://yt3.googleusercontent.com/DCuF_xQ6wo6IyRVyJ4RoybwOIGSB1OP_e_32sShFzf74BJ6PHaPfW0Z4GUzyzYFA10AMVd1X824B3CIx=w600-h600-l90-rj"
+   }
+  ]
  },
  "Cui Jian|Rock 'n' Roll on the New Long March": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "崔健 — 新长征路上的摇滚 (1989, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kaM1fBOIrlnekDqA57Hu0qfjAjOzWGY4k",
+    "cover": "https://yt3.googleusercontent.com/R-rhZeycquLA-SdozVcFfwERaVNUAIVfW81F7WYeyukOl-ITnZQouGGMjaxqvbFmYoX_fjD4j_M1-DcSjA=w600-h600-l90-rj"
+   },
+   {
+    "disco": "崔健 — 新长征路上的摇滚 (1989, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kaM1fBOIrlnekDqA57Hu0qfjAjOzWGY4k",
+    "cover": "https://yt3.googleusercontent.com/R-rhZeycquLA-SdozVcFfwERaVNUAIVfW81F7WYeyukOl-ITnZQouGGMjaxqvbFmYoX_fjD4j_M1-DcSjA=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Marek Kazana, GRZYBOGRANIE DRUMS PROFILES — Saxtet (2025, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ncwDDajPYszsyhIdATyWkB55Qb1KuZNek",
+    "cover": "https://yt3.googleusercontent.com/QJDMAw5EHpgMbmJwm80Si0yiD3lIv-VkhtS8k3irD2SWwiScQV0c0KUv1GTDIXwUeJIATSmhKHbcxw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Various Artists — Live Rock Songs (2023, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n998VYBTUk95tu9vayHFlEhv9ICbnH9hs",
+    "cover": "https://yt3.googleusercontent.com/G3uXGMe3DBq9iNCwD0pSmPQ17soTOhS-BXsQg48R2WE5AAibY__BM0tF98oJnsWqMaw3apUJlmTsHRDPkQ=w600-h600-l90-rj"
+   }
+  ]
  },
  "Czesław Niemen|Enigmatic": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mOB1FZkN3PmMttheutc6I9uokObgzZCoc",
@@ -623,7 +915,25 @@
  },
  "DakhaBrakha|Shlyakh": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Gentleman in Black Velvet — MOLFA (2026, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mMd3mgM1g6x90Mzd8pQSyimPlw57K5Vj0",
+    "cover": "https://yt3.googleusercontent.com/HNqtwG5XUR0ZvLKLlpkLlXE4MUHJYDxLisadBUyyonnApI7lS4CwjkGavkrUZaMXmFurHUHez-l1GZx3rQ=w600-h600-l90-rj"
+   },
+   {
+    "disco": "svrm — Zanepad (2020, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nU1g-g343L_UPOXwLuQsSYiX14Lp9q8l4",
+    "cover": "https://yt3.googleusercontent.com/fhiymRvJiKfOZ3rr_--TwouWF5BY5iBj_L6bBXaYzYZ2R9nkh3aDU89SmGBYH-_Q79ueWh4-3Y3_CZo=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Antracto — Erotronica (2023, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nsdv8TAC_AP1czZJ8fo72L2EJ2ysx0Qv4",
+    "cover": "https://yt3.googleusercontent.com/LyjoCxMxY0zNgKU1SrDYAIKhCMDMjs_w5j7IfJ7XUYyvyZRPfTOp7xVV_1BrMWM3fJf4R7QJjWqoLITj=w600-h600-l90-rj"
+   }
+  ]
  },
  "Daniel Viglietti|Canciones para el hombre nuevo": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ksXpmS3Jkiu6nR0Rkvmx8lQoF7VFSj6eo",
@@ -681,11 +991,36 @@
  },
  "Dollar Brand|Mannenberg – 'Is Where It's Happening'": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": []
  },
  "Dou Wei|Black Dream": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "竇唯 — 黑夢 (1994, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mueDxYUCzpfJCE712Iz97mGNSKgmPSd84",
+    "cover": "https://yt3.googleusercontent.com/RE98TLnYAxDyf5GKRhhz1CWhWN8xsznxzN6nJ7EBkTVH4el5KXJP3XiXFJX_PZrcYOzOAY4wmkHdONl7tA=w600-h600-l90-rj"
+   },
+   {
+    "disco": "DREAM BLACK — MYTHICAL (2020, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m6y8cK1lgjKRxCSAuQmboHMKJ5tcbzzDs",
+    "cover": "https://yt3.googleusercontent.com/w6jiSoYODhsveMplDfFn--RVTL1M8gotnYSAO-CAHALOGPELB8G3ms9o2Xf8CzLifY7SG2nbdCNto2E=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Various Artists — Black So Dream (Ao Vivo) (2025, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k3byMIlc5QIY-wW3s4G6YYLYqPZwtwxJ8",
+    "cover": "https://yt3.googleusercontent.com/RWD5xoiFll4j0SlmxyCoJuE7k5o-xuVFLB06wAcz4OJ6FCygpgU1CazoT75nYXHzBVys1SJ-gr-XNqI=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Luba Ivanivna — Black Dream (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kXwbBB5rvlIYQk4j2Y-4xI9la8i6JmbKw",
+    "cover": "https://yt3.googleusercontent.com/I2QrDdAqQ94llgaIHypNzwz5vkdkyKLBAk38CrmskehhakdnvH-kgnTAay9sOL6ExnrlZgPcu6_0ZXV8=w600-h600-l90-rj"
+   }
+  ]
  },
  "Dungen|Ta det lugnt": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ledBXxCMOFLiPiLpxLmap03roTrDOObzQ",
@@ -755,7 +1090,20 @@
  },
  "Emahoy Tsegué-Maryam Guèbrou|Éthiopiques 21: Piano Solo": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Tsegue-Maryam Guebrou — Ethiopiques, vol. 21: Emahoy (Piano Solo) (1963, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mFE77ri7KUtgEZSByA5AFvy4aXjlBKP10",
+    "cover": "https://yt3.googleusercontent.com/Yoyzm-C5Vq70jmRcd1ZL5B4zQjHEfsQw0fU7pkuK4-C6w5tTW8Nx9SmqyZOBOOdX3jcBhiKFyKVKs9xRdg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Tsegue-Maryam Guebrou — Ethiopiques, vol. 21: Emahoy (Piano Solo) (1963, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mFE77ri7KUtgEZSByA5AFvy4aXjlBKP10",
+    "cover": "https://yt3.googleusercontent.com/Yoyzm-C5Vq70jmRcd1ZL5B4zQjHEfsQw0fU7pkuK4-C6w5tTW8Nx9SmqyZOBOOdX3jcBhiKFyKVKs9xRdg=w600-h600-l90-rj"
+   }
+  ]
  },
  "Emel Mathlouthi|Kelmti Horra": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nm_52Sm21UTbjU5n8Yc70MV6bIaMZS-5k",
@@ -837,19 +1185,48 @@
  },
  "Faye Wong|Fuzao": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "王菲 — 浮躁 (2008, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_njxq4mhUvcYDwmhJndTfdpCUO8OVTIMeo",
+    "cover": "https://yt3.googleusercontent.com/g0no_sj9Ah9Z7Ckfi6LxvVAKgsEZfEn_kJsWaaUjQPk1_b4QN2tMT6DUgf57r3y0uXqvTszyAqLmihj0=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "王菲 — 國語真經典 - 王菲 (2010, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_muIgSy76IGVvy1XzzVReOKge7wlXWvVy4",
+    "cover": "https://yt3.googleusercontent.com/xSb1_m9mP4DG-A0f_FwvEq7fsYNIK2jy-nTE9w7JK0xzFmKy3YpYy0cQQgt_S3eiQJD6Kk90KRVuFvLK=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "王菲 — 菲賣品 (1997, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lZn8pmWpbM6kuRn0IVQC6C-29mOTTZsmU",
+    "cover": "https://yt3.googleusercontent.com/fddncGj38so_toVC6sAk5E27d6Oyfzc4SV8-jia3SyAH3FAfyOLOIBKTCMX3GmJpe-SwLrOB0intjfUJ=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "王菲 — 浮躁 (2008, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_njxq4mhUvcYDwmhJndTfdpCUO8OVTIMeo",
+    "cover": "https://yt3.googleusercontent.com/g0no_sj9Ah9Z7Ckfi6LxvVAKgsEZfEn_kJsWaaUjQPk1_b4QN2tMT6DUgf57r3y0uXqvTszyAqLmihj0=w600-h600-s-l90-rj"
+   }
+  ]
  },
  "Fehlfarben|Monarchie und Alltag": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_keewmvJ5Of-Cto2ZQ8GDctRigCI5GkwnY",
+  "cover": "https://yt3.googleusercontent.com/gHMIm7PF__TQzEVoef72Lu68iP5uoOhm_hEYZP1NSUJ5-F-A0Yso20bERWFeS5RbrN1qLalIiiYoDrA=w600-h600-l90-rj",
+  "encontrado": "Fehlfarben — Monarchie & Alltag (1980)",
+  "puntos": 75
  },
  "Fela Kuti & Africa 70|Expensive Shit": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kv2AfzGMam21NFBTkT5B6b-H6-YlJ4028",
+  "cover": "https://yt3.googleusercontent.com/BBGHTQXan15CSLaGAbjC7lvFvMVzNg68jOMv9BhN5SJ9iDz5c0J-0vs8TyIOZYwRmfU65r7kaM8emz4=w600-h600-l90-rj",
+  "encontrado": "Fela Kuti, Africa 70 — Expensive Shit (Edit) (2020)",
+  "puntos": 95
  },
  "Fela Kuti & Africa 70|Zombie": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nwITj9RA0FdHixMogLwucGMugrLUTteWg",
+  "cover": "https://yt3.googleusercontent.com/tgXK3sHUxsCIgtV7yx8GVUuFOeshAbeGZ0slTQf5kzkTLuoS9XqcMBPF2QOMwZm_0vEUNzwiMZRgMPXT=w600-h600-l90-rj",
+  "encontrado": "Fela Kuti — Zombie (feat. Afrika 70) (2020)",
+  "puntos": 95
  },
  "Fernando Cabrera|El tiempo está después": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kvw5eZHeB3WYQNhF1ub5SRFnR6p35EZY4",
@@ -871,7 +1248,30 @@
  },
  "Flower Travellin' Band|Satori": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Flower Travellin' Band — Make Up (2022, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lyotwkCBtiTwTOXX84Oq7K0ZTw9naTvuw",
+    "cover": "https://yt3.googleusercontent.com/DfGMbjmaxQ5P8KCbdu4NsomStAH2iRUi19aVu6PA1oyq5RLJ_TlAq1dbO226k3hroQoOyqPb_8bTvpta=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Flower Travellin' Band — Kamikaze / Lullaby (1972, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lHnSjwVFxKat-8D64abUcuiMNC65mlgZY",
+    "cover": "https://yt3.googleusercontent.com/mTG4kW_XcZgfPOoLLNW7MPDZEcqaq_wKmRmAUPDxFTiRwltvowjc9E6Y81aCVCxtAoW6xjKTe2ov1jIT=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Flower Travellin' Band, Terumasa Hino — Crash / Dhoop (1970, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m1GTJ_Hm-KSpIQGqCWUNoZPzwWnvauNlI",
+    "cover": "https://yt3.googleusercontent.com/Scm5JHxmLW1LFbDBchjjK5BVyUzidP-_0hc1lAsqfKH-sLlEvmf2Bmk9dBxbsfWl19vujaKr7JAgG5Kr_Q=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Satori — Yam (2018, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kHJgJs591VCBXQ3lYeFKE4D6qahUeY-us",
+    "cover": "https://yt3.googleusercontent.com/Yk8Zzgl6Jr4UmqBSuVhZr9VYOH4Smh09vDjNBxPTNZGqj224-BHJfQ-LK4QuG4x0ZW5e6vdgKVrH2xc=w600-h600-l90-rj"
+   }
+  ]
  },
  "Focus|Moving Waves": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l8z2DTku4A1H-YdM7Vm6xknlNZs0OODyI",
@@ -911,7 +1311,30 @@
  },
  "Franco et le TPOK Jazz|Mario": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Franco & le T.P OK Jazz — Le grand maître Franco et son T.P.O.K. Jazz dans Mario (Souvenir... souvenir) (1987, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k6wLOJEsewbvhKkjCB_17WXG5ZM3-fUFM",
+    "cover": "https://yt3.googleusercontent.com/1bgM3PQtgVzrzDYHfayAwSV1-S98clmKJjnzRWA01j8l081cgVU1jnN1wQ2Yqz7C5OP2DB87WGPJS5wZ2w=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Franco, Le TP OK Jazz — Franco et le tout puissant OK Jazz (1989, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n69T8NWeWgXD4yeQ6DafjzEbX5UBr6yJI",
+    "cover": "https://yt3.googleusercontent.com/UqHA2PftIENTqA83jFh7EguOlAv4tzeurjFQejdWoOnTWeDDFg1Wd8PD7BGw7woV5iOgxXEFG14GEAU=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Franco, Sam Mangwana, Tpok Jazz — The Very Best of Franco & Sam Mangwana Vol. 2: Coopération (2019, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nbySI_PJplMXMH8HZLQDSBjH21uDpge6Q",
+    "cover": "https://yt3.googleusercontent.com/7kZ1E-QEhOx5q2nfyNkHaXEu7Pgth4GrM4umPsl7J_20-9iYamrvX3YArYD6J0UVpdxdJabHYb1Ub8tQkw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Loic & Mario — Me Voy (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kjUEpVXa_YpYn9A59dLfDahoNHlVydAso",
+    "cover": "https://yt3.googleusercontent.com/_UocJAFRuLsMG_z9ATK0lXVyiMHPDRHJMYvp7NKwu7IUh_Dkctpq0l47n8jAYiaEZr2qSV5JQoFJ2_1-=w600-h600-l90-rj"
+   }
+  ]
  },
  "Frank Sinatra|In the Wee Small Hours": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lFiADHET32g6yRLwK8iRs9YCg5yPEZzxI",
@@ -939,7 +1362,20 @@
  },
  "Gal Costa|Fa-Tal: Gal a Todo Vapor": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Gal Costa — Gal A Todo Vapor (Live) (1971, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kEf-PwP1QeOgNJFb_P2SSQXnJpjWY4Zcs",
+    "cover": "https://yt3.googleusercontent.com/MKp3vEQwy4mjlfozu9BC9kvZQF_BTpW9dglxi83dPn8ClnMZ97B34PKdOLc7gPmSQW1EkXQdLtGg1-c=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Gal Costa — Gal A Todo Vapor (Live) (1971, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kEf-PwP1QeOgNJFb_P2SSQXnJpjWY4Zcs",
+    "cover": "https://yt3.googleusercontent.com/MKp3vEQwy4mjlfozu9BC9kvZQF_BTpW9dglxi83dPn8ClnMZ97B34PKdOLc7gPmSQW1EkXQdLtGg1-c=w600-h600-l90-rj"
+   }
+  ]
  },
  "Gasolin'|Gas 5": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kND_o9Z3w2cGNQnk1OZFDEcqN-ooK_gLU",
@@ -949,7 +1385,30 @@
  },
  "Geinoh Yamashirogumi|Akira": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "GEINOH YAMASHIROGUMI — AKIRA REMIX (2024, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lgG-YiuZ9qRTJnASGnOV_UPW1IGpzuP60",
+    "cover": "https://yt3.googleusercontent.com/yYrcls_Q_yBwxhjdREyCP4-MTpyysXQVmdhV67rEktTVjxoaYEuiYbB1bZnA9BvNkfTaSaTyEWe5BPLJ=w600-h600-l90-rj"
+   },
+   {
+    "disco": "AKIRA YAMAOKA — SILENT HILL3 （Original Soundtrack） (2003, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nAygMZefw6Ya92uIXfPa8QofhlQr5ArZU",
+    "cover": "https://yt3.googleusercontent.com/QATpjVKi4oB97F1cNN18SWWp0Kh1Re2TY4-Qw7YQE5YWbH7w7HyEDX4M5ymJuWX64qX4cGclOfjz4Ug=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Tadashi Hattori, Fumio Hayasaka, Akira Ifukube, Seiichi Suzuki — Akira Kurosawa Early Soundtracks (2023, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nEJSb_USXwbqryUCs6P_wgc5d6cbIl8BM",
+    "cover": "https://yt3.googleusercontent.com/Px7JFa8Kp9WBW0lAdVdHN33WaNHARPdNXdOMQJgDvEV1zfK30m8Fux9Jesvym7NafQwVznQ1nG_xeA-f=w600-h600-l90-rj"
+   },
+   {
+    "disco": "mikkeflus — AKIRA (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lF0eZ4nUyCs866O7LLReOmf00QKQyDngw",
+    "cover": "https://yt3.googleusercontent.com/wCdhkdDNR23OSqBXuLr_-_NN8p6LJcORRt3GHMwDavLkjVPtyAsb7YcO1hq-JdimJiaFHztBroJZL-s=w600-h600-l90-rj"
+   }
+  ]
  },
  "Geoffrey Oryema|Exile": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kp2JD8qRZceqBHBEk31iPumUGwJCuBcGs",
@@ -989,7 +1448,30 @@
  },
  "Grazhdanskaya Oborona|Vsyo idyot po planu": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Гражданская оборона — Всё идёт по плану (1988, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lRBdKzBx0cd3y6jN4Hico2sdLD9rsmuQg",
+    "cover": "https://yt3.googleusercontent.com/gnnJzadywhCCSHwuwVGeMh9e321HEOTzP3CGthpNIhOOs6sZP06Qs98v8--EA3NuI7xECTh3hct4ajTipQ=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Гражданская оборона — Всё идёт по плану (1988, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lRBdKzBx0cd3y6jN4Hico2sdLD9rsmuQg",
+    "cover": "https://yt3.googleusercontent.com/gnnJzadywhCCSHwuwVGeMh9e321HEOTzP3CGthpNIhOOs6sZP06Qs98v8--EA3NuI7xECTh3hct4ajTipQ=w600-h600-l90-rj"
+   },
+   {
+    "disco": "ŽAGGARŽAGGAR — ULICA (2025, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n6Eqh8tn7TK-R8u1cZPNW4x5a10KYoDWM",
+    "cover": "https://yt3.googleusercontent.com/Yd8vYOAQJylzJwEoIyljlWW6GvlDodR17fisUySeC0st-v7E6jlSU2cWojh9G9VDPKbWXVhrJhVcCqc=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Гражданская оборона — The Best, Pt. 1 (1985, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ngqnVKID376jVyvjRbYBCoEi-kVTjMZ20",
+    "cover": "https://yt3.googleusercontent.com/QJQIlIUvPmyLOPcODnYv4JfLGnEFW6FAuNQ6GMRWGXDrharOKE90d26zBSo73e4Ory-ULMA7WkTjmWI=w600-h600-l90-rj"
+   }
+  ]
  },
  "Gurrumul|Gurrumul": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lwLnWFyc6xGH_2ZCOkSGcR4mdOl338058",
@@ -999,7 +1481,30 @@
  },
  "Guruh Gipsy|Guruh Gipsy": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Varioust Artist — Cinta Indonesia (2CD)-Karya Guruh Sukarno Putra (2011, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lGXcS5F6b8Wc2Zp6xtH7_fQ-Ehrgv8Ric",
+    "cover": "https://yt3.googleusercontent.com/O8_3WJPtvFsx6nqO8go6Lw_CQg3Rq1nMs-r5DBOa6j2kQ4y5hiIkb0PP831QQjXPHqPftBjdBqRJZWdUtg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Chrisye — Sabda Alam (2023 Remastered) (1978, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nFetpyvarrQ-MGvlva9A0S8PYU0ukEVLs",
+    "cover": "https://yt3.googleusercontent.com/eTcR67XBmuXQlGyoksDCtdLe-klbcsLB2cuIYEAGp7o7ABMRm2QCxbgna-rCqvTdbmK-SLTgrIpifWw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Deep Purple — Perfect Strangers (1984, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lnUnqtMUF3J7rJic-k4UyyNGya8S1pat4",
+    "cover": "https://yt3.googleusercontent.com/VCvMB4zosN0HiDFdIK_JjafKP4EZg-F7x82EySyadMYTAQUymT29Dgz2pnAgF9GP5-CC5KlbK5KWHv9w=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Chrisye — Sabda Alam (2023 Remastered) (1978, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nFetpyvarrQ-MGvlva9A0S8PYU0ukEVLs",
+    "cover": "https://yt3.googleusercontent.com/eTcR67XBmuXQlGyoksDCtdLe-klbcsLB2cuIYEAGp7o7ABMRm2QCxbgna-rCqvTdbmK-SLTgrIpifWw=w600-h600-l90-rj"
+   }
+  ]
  },
  "Gustavo Cerati|Bocanada": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nlbFbx2_8gl5PC-muumqcy0T-BG7Xy0Zw",
@@ -1015,7 +1520,30 @@
  },
  "Hamza El Din|Escalay: The Water Wheel": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Hamza El Din — Explorer Series: Escalay (The Water Wheel) (1971, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n6vwKCHDv4bVSGJNoy_1GliQzw1pDi_Ac",
+    "cover": "https://yt3.googleusercontent.com/d26PDtQKayvaIDI8X6XCEI9zIrkxVUDjg47Rgy8e49zz5VR8K7c80O6HfmJ6TPbwcBwmIhJoaNysbbE1=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Nonesuch Explorer Series — EXPLORER SERIES: AFRICA - Nubia: Escalay (The Water Wheel): Oud Music (2005, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lVE47eUL-JgAUJsDVwS3JTXbzeM9mvcKk",
+    "cover": "https://yt3.googleusercontent.com/W6R2ZHcfHMgyQP4HM4YZd89mo3oquyp1jKMyVd2gmOWCkn1cIAI4ifOFE5m3TshjJmTf4qmj2hUN5nM=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Bachar Mar-Khalifé — The Water Wheel: A Tribute to Hamza El Din (2018, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_knAkkyCUkCulNg3e49Pj5Nu0hlFG1UFWo",
+    "cover": "https://yt3.googleusercontent.com/21TrRsVFLNO--A8dXA2XkkRsPo23AacPgKh1sNOq6bxgWclkqzJInNOvzLQRP-XLMN8vTDm9_qMcZSU=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Hamza El Din — Explorer Series: Escalay (The Water Wheel) (1971, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n6vwKCHDv4bVSGJNoy_1GliQzw1pDi_Ac",
+    "cover": "https://yt3.googleusercontent.com/d26PDtQKayvaIDI8X6XCEI9zIrkxVUDjg47Rgy8e49zz5VR8K7c80O6HfmJ6TPbwcBwmIhJoaNysbbE1=w600-h600-s-l90-rj"
+   }
+  ]
  },
  "Happy End|Kazemachi Roman": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mVnYHqzKD3ubAYUX8IlQyCSlMUbKlpG3o",
@@ -1031,7 +1559,20 @@
  },
  "Harmonium|Si on avait besoin d'une cinquième saison": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Harmonium — Les Cinq Saisons (1975, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lOGOcLLKa4TrmdiqM64v7iMYQxF34St68",
+    "cover": "https://yt3.googleusercontent.com/KI17TpQu2pjEB6UQkVApTiGICz0dIcdRmnudNmwlIHiw4KmDJf-b1n-PWIGxslX7kl1L9cLp_y_lbbM=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Harmonium — Les Cinq Saisons (1975, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lOGOcLLKa4TrmdiqM64v7iMYQxF34St68",
+    "cover": "https://yt3.googleusercontent.com/KI17TpQu2pjEB6UQkVApTiGICz0dIcdRmnudNmwlIHiw4KmDJf-b1n-PWIGxslX7kl1L9cLp_y_lbbM=w600-h600-s-l90-rj"
+   }
+  ]
  },
  "Haruomi Hosono|Hosono House": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ntquJ298f8gt5vFVsV40T0bt1uL-UnTks",
@@ -1113,7 +1654,20 @@
  },
  "Invisible|El jardín de los presentes": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": " — El Pez Mudo - Parte 2 (2023, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kD8R31iBWnYW1WNP7v3CljkQIqDQBhoQ4",
+    "cover": "https://yt3.googleusercontent.com/R8sW8TbPnAqJQghI6b6zoqrlWKhFmEJx3PvQGG9M5OX-8SRGB_D5REW6zEr5_4BCRwnpyjk6a1fB9a3j=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Los Alegres de Terán — Ofrenda a Mi Madre (2013, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mh5l5ZKANKlWlpDMJYcDBrSScjAJiiqWk",
+    "cover": "https://yt3.googleusercontent.com/AQUe8KuG4pGPHcsiT27ap5EwdAfyFLD1vmh8x4XIpp0o3rvayepWOBLCt4wg11S5rXPyRZy99xQrUi4=w600-h600-l90-rj"
+   }
+  ]
  },
  "Irakere|Irakere": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kA0rz3yw2H6NhMIPOgXlv9Hc3uSEViHco",
@@ -1153,11 +1707,57 @@
  },
  "Jaojoby|Salegy!": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Jaojoby — E tiako (Madagascar) (1998, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ncUVd39oGpuKQIB9W8vxA7oY-ZX6yPbPE",
+    "cover": "https://yt3.googleusercontent.com/Vbw8R_6Jn07nc22FodWdE63d_DhEjVv0QFnuVmVH95-IKImF9fnZYxGkoeWVtrp-DPiX_eYQjfTE9o9t=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Jaojoby — Aza Arianao (2000, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lbtVBhD2bvdvGBUu7FXprQ41FbUpTAxCg",
+    "cover": "https://yt3.googleusercontent.com/Cgf7sa_qHJT8_-9cTuRzEL-GhR19Nx5HEE7krbDodPouLglTdrym84bl8ELqeQSF93sKC6K0SXJCNS6A6Q=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Rodrig — Salegy Machiro (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nZV6Ekjc1GR6LZW7PeqQGPPhHGBadaaWQ",
+    "cover": "https://yt3.googleusercontent.com/6nGQKs1a3lRGu-yQ6W1M887oQqhViT5ha5wHLSRYM_gff7z-_z8APn3bPq21j_ZRq0haPxJ_o8DcbrGn=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Wawa Salegy — Maresaka (2014, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lMPOd_UK2eTKdYX6XppprIvlxcA7MnlRc",
+    "cover": "https://yt3.googleusercontent.com/hKD6PYo3vZ-88A5Mc0dC8Qq146ZRVFbh5wD7u9asHGpLqRaIHs5gfDD6Ab-c99GkBmxzpJP0CnotN1U=w600-h600-l90-rj"
+   }
+  ]
  },
  "Jay Chou|Fantasy": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "周杰倫 — 范特西 (2001, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mcjfg-9ETB1pwyWarFTkpHTzNdHY5bMd0",
+    "cover": "https://yt3.googleusercontent.com/9xTzbEHY-KZRUKn0sv7xmGNrPzEMoLEaAvGKwWA4at1acPjKma40lRTj1RN_0WPVidV636Y_WDE-LmQJ=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "周杰倫 — 八度空間 (2002, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_miAnmE1ymNnTtB_b9pQzdZOcMXiMS3VbY",
+    "cover": "https://yt3.googleusercontent.com/4ebk4kvVtWrHB1W2VFAfTzUufbuUEnuYMKSV2w2BSCbXK0DG-GT2OVszJTYY6yFNTrVZq6XMsN3iQaI=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "周杰倫 — 杰倫 (2000, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lEFbNoEjgq8VSh_rfZpXK_DPW64zF_06E",
+    "cover": "https://yt3.googleusercontent.com/IJt88wh9ix10PH2fHvcelF-NpJFxoRxHyCAAVXUI0o7PvuGIS2Fx1FgBpsDpn5GNk2Y1iZdJIIFXaXrG=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "ForeverSongs — Vanessa (My Only Fantasy) (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lR3w0J-Hqt_lgiGyXFxUq4qrmO7wj8OZU",
+    "cover": "https://yt3.googleusercontent.com/DqtiexNRY9vHmKL143OsVHEGbsilqXJ5SxU-Jk1zfcvy_3bPa1PVLK4YwqTglq-Ea3Nh5r_b8J_ZRwoF=w600-h600-l90-rj"
+   }
+  ]
  },
  "Jean-Michel Jarre|Oxygène": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_klJsN5T52zVwk4xhei21ZFcfl_YVgu30M",
@@ -1179,7 +1779,25 @@
  },
  "Joe Arroyo y La Verdad|Musa original": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Nicolas Schuele — Musa (Original Soundtrack) (2024, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m8Haaqes36U_085leux3ALITOESJTAFN8",
+    "cover": "https://yt3.googleusercontent.com/cK0hNvPptfkh3IUasOmKioJESJAI8G75oAVX22dt7eCCuvFyzf4fNgV9onLUQWvyku6U6nRKB3I4fuu3Hg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "MUSA KIAMA — Hatima Original (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kC3pc2RwP5eMjCPaiMdSQGP9OOMUhjfWI",
+    "cover": "https://yt3.googleusercontent.com/e_XnJN6ss5YcrDH4rt2EGNLYW42qjD68I9sp3B1dePpmpw8r7-r_aZ8_5YWH1csWDFq0_GIXyZ_ouhl4fQ=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Palmer mUSA — Wristmas (original) (2025, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_km9RQO9zGre0Yz_vyx2aub-BsBmOS7pqQ",
+    "cover": "https://yt3.googleusercontent.com/qM8f98LpT0lQEai7RgNBEc02MWJYcyh705tgVy98OCsEumGrBWvek6s7S3ffZ40HRQdVbJbOxSA3s-U=w600-h600-l90-rj"
+   }
+  ]
  },
  "John Coltrane|A Love Supreme": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lDXihQ1ZDYmlnvs3D6x9AV1V8IDC9g0pw",
@@ -1249,7 +1867,30 @@
  },
  "Juan de la Cruz Band|Himig Natin": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Juan Dela Cruz Band, Mike Hanopol, Maria Cafra, Judas — Pinoy Rock (40th Anniversary Collection) (2019, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lGyENyixtMEl4u1f292yLmYKcxMJWL2Gk",
+    "cover": "https://yt3.googleusercontent.com/CjvOs0ECgyfKVLWnBPltam3AdEkm9dcfkPNN-vCsrwZXjXfhw0XI1xnD6doBYktd5rSZS28SezVAjgai=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Juan Dela Cruz Band — SCE Himig Natin (2019, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l4Vq8KDCn-n4D73jDkUwMsDPYTTYQr-Mo",
+    "cover": "https://yt3.googleusercontent.com/m2Q0oXB6E9vd7vJTErG9_TjSb1RYUYMSlX7PsLlJa-GJTkf0hF8OuWQnHHYeoxkHIvTZR1bHPuWjLOJw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Juan Dela Cruz Band — Tatak Juan Dela Cruz (2019, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k5KULRa7AsJmt9YtDaOTaCvbK-3ZJacx8",
+    "cover": "https://yt3.googleusercontent.com/09uHOc40slXy4yZfnNBtxzl47LwPVtNNIj1hxlcRvKX1sx96b-1_HN_991fdZDEnC29S5iJt7ARNbEUDLQ=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Juan Dela Cruz Band — SCE Himig Natin (2019, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l4Vq8KDCn-n4D73jDkUwMsDPYTTYQr-Mo",
+    "cover": "https://yt3.googleusercontent.com/m2Q0oXB6E9vd7vJTErG9_TjSb1RYUYMSlX7PsLlJa-GJTkf0hF8OuWQnHHYeoxkHIvTZR1bHPuWjLOJw=w600-h600-l90-rj"
+   }
+  ]
  },
  "Juana Molina|Segundo": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lxeq0GqSdgb9mamV5R99LExOVZ1FzNntE",
@@ -1301,7 +1942,15 @@
  },
  "Kaveret|Sipurei Poogy": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Kaveret — סיפורי פוגי (2022, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mgS7dl_hxpwBsdZfSmoeX3Q58RXOgA2Ts",
+    "cover": "https://yt3.googleusercontent.com/wXzCkUYSDFu00-LOLPgOTwr_kw2n5e1mn-T1xyF-o7fX7Jm0gchhjuj9A1ZSVp52pnOI03j-c3tOo14=w600-h600-l90-rj"
+   }
+  ]
  },
  "Kendrick Lamar|To Pimp a Butterfly": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lnweRNCgBTHU2Wm-w6zlJX0hELCYSlZ2Y",
@@ -1335,7 +1984,30 @@
  },
  "Kino|Gruppa krovi": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Кино — Группа крови (1988, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nRndsUhiMCq2wRW3JCnDgDwD33CUalJZU",
+    "cover": "https://yt3.googleusercontent.com/8p-kNEIniDDMEBefwljp3Yw2pc09M35Yw_fnEgOm3R9V9F79Dj8tZCKNLjgFoXvUogTeNR4lKeNF4Y23=w600-h600-l90-rj"
+   },
+   {
+    "disco": "NEM Oskar III Hochstrasser — Gruppa Krovi (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l2kay6CVlZsA_Lfoe0IFYm8d2bwZSH3nA",
+    "cover": "https://yt3.googleusercontent.com/gNfOXxNarFf79EJ7L2myK_ovUkFmulWS7nSuQiHxbq3ro7llnJlx7XnsCirttYhk0_Ln6uD4rTB885Vaeg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Виктор Цой & Группа Кино — Виктор Цой и Группа Кино. Полная Дискография (2017, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lSsQRYaLfpk2xAkHPF9WzxTwjRAiGPObE",
+    "cover": "https://yt3.googleusercontent.com/DDVICIiXIP3RfYJoA3Rq8TqpvE7J0o4berhDkPiKRz0tMoZpIz9ccUpGd8tYaf1135CnB30z6_LpWqpd=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Кино — Группа крови (1988, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nRndsUhiMCq2wRW3JCnDgDwD33CUalJZU",
+    "cover": "https://yt3.googleusercontent.com/8p-kNEIniDDMEBefwljp3Yw2pc09M35Yw_fnEgOm3R9V9F79Dj8tZCKNLjgFoXvUogTeNR4lKeNF4Y23=w600-h600-l90-rj"
+   }
+  ]
  },
  "Konono Nº1|Congotronics": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nGLFhYS-dxY6ykgMeS3kUmEMtziFmp0-4",
@@ -1345,7 +2017,30 @@
  },
  "Kourosh Yaghmaei|Back from the Brink": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Kourosh — Back From The Brink: Pre-Revolution Psychedelic Rock From Iran: 1973-1979 (1976, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lHOaLAjZ2F6FmnE8IeMJ-Jvhiqi92F7k8",
+    "cover": "https://yt3.googleusercontent.com/tL7Iq5J7l_KcpO869lqOdMkBp0sftpKorKgKy8AGYHQoE8KIFOyfQxrMvK8VWrLh_hsscFMyynOAHio=w600-h600-l90-rj"
+   },
+   {
+    "disco": "1551 — From the Brink (2022, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lpo4MEaG_LlsBfmapZ6xrIUStNVZaF4tM",
+    "cover": "https://yt3.googleusercontent.com/WwVDjlXpl97g7LluyDVriYBChRR2EWxU11kFWGYEH2AWg2fpSti87ckL8LfTsmI_5XpBbIOMSzqupcpDtg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "CJ Sleez — Back From The Brink (2005, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kq2xrRdwfSy9u69Mex0hOBo06vxxJhCtE",
+    "cover": "https://yt3.googleusercontent.com/hkCCy9P4dGl3tHC-N1NGs6yYUhIquNX4ESC28rtiuESR1EOF52xFVMKNEq8obtdtwuj3vz2LcaNVXHQ=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Hooves — Back From The Brink (2012, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_klEfHsmU-QfKzUDouAjdtbDY1nGzEtJFE",
+    "cover": "https://yt3.googleusercontent.com/V6yAm1SU1v5-VoKmIgkE6D1qo5Ed9sppVYMjijNqWmae6iaKKYN2vDlOc0rpxkCWAFC0qTHmK9HPwno=w600-h600-l90-rj"
+   }
+  ]
  },
  "Kraftwerk|Autobahn": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nWEtLPH-oF0BCqodrYPyfoEnJmDhHDDAM",
@@ -1354,8 +2049,10 @@
   "puntos": 100
  },
  "Kraftwerk|Trans-Europa Express": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mkw5lnHV_WtzF65IfSBTHqHcj_bvqiBU0",
+  "cover": "https://yt3.googleusercontent.com/ulJdn7t4Pbi38PB4VOZeJAZ2O4QeNX4yclDBRNXz-3lqvtVXCNfqhBwPEPxF2KzLRShXwHexbi-kvP4=w600-h600-l90-rj",
+  "encontrado": "Kraftwerk — Trans-Europe Express (2009 Remaster) (2009)",
+  "puntos": 65
  },
  "Krzysztof Komeda|Astigmatic": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lzPfcS_nw6iphP1LuN_hoLd7GJQgxtRfQ",
@@ -1371,7 +2068,30 @@
  },
  "Ladysmith Black Mambazo|Shaka Zulu": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Ladysmith Black Mambazo — Shaka Zulu Revisited: 30th Anniversary Celebration (2017, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mweL2vdoctS2AYSuDB7iGeIgW4K_BKm8Y",
+    "cover": "https://yt3.googleusercontent.com/9vrfAgVda9YEdOGcp0zY6C9nj4D3341RsXtUiW8PJ-L68mcxooVRyQACHolMou-C6MIRCKlZRcsOxZQu=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Brenda — Memeza (1998, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mqSpl_T6JKhgOb-gzB3tJ8wOgUBj1-0SY",
+    "cover": "https://yt3.googleusercontent.com/b_cfwQIDPSdgLdw2nGMWh4aARBuWKRd_uIBad2uVlSJLLmKfV-SxmBgeuQxwVG1P67unyhtWet3g7iBwjw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Ladysmith Black Mambazo — Shaka Zulu Revisited: 30th Anniversary Celebration (2017, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mweL2vdoctS2AYSuDB7iGeIgW4K_BKm8Y",
+    "cover": "https://yt3.googleusercontent.com/9vrfAgVda9YEdOGcp0zY6C9nj4D3341RsXtUiW8PJ-L68mcxooVRyQACHolMou-C6MIRCKlZRcsOxZQu=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Shaka iLembe, Mbuso Khoza, Philip Miller — Shaka iLembe Soundtrack Album, Vol. 2 (Original Soundtrack from the Shaka iLembe TV Series) (2023, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lialsjYIFXoJpMsLqvGnRJyVN7D0Szw1s",
+    "cover": "https://yt3.googleusercontent.com/Og_ElRNpCDxtNBa3oHyZXY_Q78BM7XOuiUZQgT8fWAR2BSdxok4NvAlxP3Y-RflZ6nmcMWat-DHMTpg=w600-h600-l90-rj"
+   }
+  ]
  },
  "Laibach|Opus Dei": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nLi0hXJ7twdB56-VatRsQWX-fb8aAqjMo",
@@ -1386,8 +2106,10 @@
   "puntos": 110
  },
  "Le Mystère des Voix Bulgares|Le Mystère des Voix Bulgares": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lLngGqAVmbj_t2oArSJ42khTWzOJA1dJs",
+  "cover": "https://yt3.googleusercontent.com/D7FnqQY7pAAo6ygQT-FjCJdjHGAl62mZvYqsvq9_OPp48oG7YhngB1OE3L4lmIy2I1kGAb42mOg23l27=w600-h600-l90-rj",
+  "encontrado": "Le Mystère des Voix Bulgares — Le Mystère des Voix Bulgares, Vol. 2 (1987)",
+  "puntos": 65
  },
  "Le Trio Joubran|Majâz": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nrEZ3UfGF5goEFImdRulBOI_doyCpUzbE",
@@ -1438,16 +2160,64 @@
   "puntos": 90
  },
  "Lluís Llach|Viatge a Ítaca": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nD_apZmAfAn4mwWkHyFVpeV3tnNQNJZIQ",
+  "cover": "https://yt3.googleusercontent.com/_aSKs7odUgQmT_lbrCwi6Edx2UA0COWLFU743lo_GOaS-RaVFwe9kMyvGIBkwcEAr-TuL6o_Hp52q_0CGQ=w600-h600-s-l90-rj",
+  "encontrado": "Lluis Llach — Viatge a Itaca (Cantautores para la libertad) (2002)",
+  "puntos": 95
  },
  "Lo Ta-yu|Zhi hu zhe ye": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "羅大佑 — 之乎者也 (1982, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mKZfiXX4dcJl7C4dYCeMumXDlHm7QVd84",
+    "cover": "https://yt3.googleusercontent.com/7Igv08FDaaOQFMj54Wh7hhB7OkJDiW8h4aRqq-7FqjoIlq9J9jHDKuDjXC0ghawhAknxJMNS11qDBEH7=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Ivana Wong — 之乎者也 (電影《三人行》主題曲) - Zhi Hu Zhe Ye (2016, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n1KMJScsN980LqBL2jKvi4YQlNnoPV-VQ",
+    "cover": "https://yt3.googleusercontent.com/hDmyJNUU8ws2-lmNy5fbKtQmy1W2kvuWCC185Yy2odV2Xs0D5TTm_YHIPJuHpxAqW7EF8LtrpLklqOQA=w600-h600-l90-rj"
+   },
+   {
+    "disco": "羅大佑 — 之乎者也 (1982, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mKZfiXX4dcJl7C4dYCeMumXDlHm7QVd84",
+    "cover": "https://yt3.googleusercontent.com/7Igv08FDaaOQFMj54Wh7hhB7OkJDiW8h4aRqq-7FqjoIlq9J9jHDKuDjXC0ghawhAknxJMNS11qDBEH7=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Ivana Wong — Much Feeling Little Thinking (2017, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lX7fmUYIXTMsrKyW-0s5rCb49fpbq29oY",
+    "cover": "https://yt3.googleusercontent.com/II5Iy0rEvgUd0EtTBusuZsm_h5RrihQTUgaVut-SGaJepm8-4tlr3_7TXGCYkoys8fZ1RN0vpMW48Hs=w600-h600-l90-rj"
+   }
+  ]
  },
  "Lole y Manuel|Nuevo día": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Lole y Manuel — El origen de la leyenda (2002, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k62rCHXpt6Zaen_8VrT5rc5aNM7FYJZdg",
+    "cover": "https://yt3.googleusercontent.com/gJ7utJkrN0CaYRQu9GgFZlV6w7Pz1B9H17StESL0QQFBLJd0SFTfGQiwquRNI1_SysbxwMhEVLBbyp0=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Lole y Manuel — Lole y Manuel (Remasterizado) (2019, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kKmiCE1TpAyoIUiLM63YnRMJ2CrNwfD5A",
+    "cover": "https://yt3.googleusercontent.com/Y60svLHdkNIxite6l-GJfFecdRjEZLTNW8uEbjdb2SbX-Hk2Z39bxkV59Y03H6sBLjmPpCSRr3fiW3Rs=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Alba Molina, Pepe Rivero — Nuevo Día (2023, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kb6xW--RXOTbQsyBSME6siHxmd14B4U4s",
+    "cover": "https://yt3.googleusercontent.com/BXDOW-9sMUYcAWlTAEX-J8DIyHJzm9dgf1Tpoa2pwupM4eyfGKH5kffAe0benxNJeB9FF4s2T2oP0z3t=w600-h600-l90-rj"
+   },
+   {
+    "disco": "PheaLindaedrick — Un Nuevo Día (2026, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nVCRmCJ7cGuPhSQmSEU7Wup_9UITeHXZ4",
+    "cover": "https://yt3.googleusercontent.com/4ZuYP8RmntB0PAPGNfUuKSnwZmZWqx6EZawyQWWk-1Na5Anjora0AUEw0RB3Jn8h3p-tYwN9hd7Wf1I=w600-h600-l90-rj"
+   }
+  ]
  },
  "Lorde|Pure Heroine": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k3ckSBQqo8bkgLY4h8dkRc4ky0NFdY3To",
@@ -1474,8 +2244,10 @@
   "puntos": 110
  },
  "Los Jaivas|Alturas de Machu Picchu": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nABUx7JvJAuscM1lBqmu2CvDYadT3qblU",
+  "cover": "https://yt3.googleusercontent.com/DSbSDEJ4jd1vECwwWLsg_IZtiDsaGAql8lPSaBeEbR-RSr-I1mGOWi6nt6YskhoNMevRscTFMCq6PaNfNw=w600-h600-l90-rj",
+  "encontrado": "Los Jaivas — Alturas de Macchu Picchu (1981)",
+  "puntos": 75
  },
  "Los Kjarkas|Canto a la mujer de mi pueblo": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l10lhEdGKUhKIJDbeXpX7K1aRWJJHISbQ",
@@ -1509,7 +2281,9 @@
  },
  "Los Shakers|La conferencia secreta del Toto's Bar": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": []
  },
  "Los Tigres del Norte|Jefe de jefes": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lbNWaOQmMYviI6dRAHs4nU13V8xlBr0Aw",
@@ -1525,7 +2299,30 @@
  },
  "Love and Peace|It's Been a Long Time": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Love and Peace — Love and Peace 1st Album (It's Been a Long Time) (1978, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lJMpvUoOdjBLkGKtEplKsNkzKaSRfYwSw",
+    "cover": "https://yt3.googleusercontent.com/1DjFXhETEqNgv-3J4423nfE-yXRCo43JrTFkJHDwLWZb4_cHX1WGfvOQmfj-9GxlE0QcUzDcVBsEqRwo=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Various Artists — The Complete Stax / Volt Soul Singles, Vol. 2: 1968-1971 (1993, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ksXw8wOwwydMbh39Wofu7xxbc32WTWnXg",
+    "cover": "https://yt3.googleusercontent.com/92LHP0Uvrs8BuxYAbZF61zYONnBVdiJQAAkzBN4S20PvLZ5fnBmmC3zam1WzPOMyKXyjdeI3QK2b5Lzn=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Andrey Stankevich — Love and Peace (2022, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mBP52l78uos4Gm0C8F62ypfHUgnHqRXOA",
+    "cover": "https://yt3.googleusercontent.com/e0VS7rpu2THND4nse8FlpZyXNsKa--664v2QIUxgfr2Vy9O2POCdXm6BceHcVLOErB1UjbqrC1RRnJF0=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Harry James, The Swing Big Band, Jazz Swing Music — It's Been A Long, Long Time (2019, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mk7Z5zZxTMkqJP3MX1C-6D5zTtIz6OVAQ",
+    "cover": "https://yt3.googleusercontent.com/jET8zeF49cbJW2AICJ_VH5oMnJly_pypu8gZsd1Ony1mwwf9ZnFlUsZvuRrQG0iPHKdSp26fnaXGxx17yQ=w600-h600-l90-rj"
+   }
+  ]
  },
  "Lucio Battisti|Anima latina": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kC-NRXD_L-p4VvYZp9XOG1WVi19kFVI9w",
@@ -1559,7 +2356,25 @@
  },
  "Léo Ferré|Amour Anarchie": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "c6eurcosa l'ambre safari — Amour & Anarchie (2026, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lmBeXK-a0FYs0AE_yQzCz6VmVQPOLDnXo",
+    "cover": "https://yt3.googleusercontent.com/ziAi8ldQHuPWpo_GPDpPRKnWf05hwTIXNcbrFgzQ3I0OfWnAUZfWJmMpkCgl9RuB9p7nswWunvIKCwS-=w600-h600-l90-rj"
+   },
+   {
+    "disco": "SCH — Anarchie (2016, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lF1YsYYkJRW79OQzO4zODY278zRAR4e0s",
+    "cover": "https://yt3.googleusercontent.com/uDpRFZdo0mxmC0vMskDB1MYaJNzH1i762vyAa9CfqJhZOhmFVvOB66oawEfzbaXmOxRt5ZNpaHb210W3=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Ludwig Von 88, René Binamé — Saint-Valentin 98 (1998, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_njaOlsm7BJsPLhoQGkh6YNIxkWc426_FE",
+    "cover": "https://yt3.googleusercontent.com/bIuZGxY6N8_9Yil9KekMYCfxuBMIZLWn4xynY7g6DRJ_QfjEc4b5KQDpLHe2dfNHGATjw2ojdTXxTWH5=w600-h600-l90-rj"
+   }
+  ]
  },
  "MC Solaar|Prose combat": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mdl93QVNXWkEg6yjnVWnR03rrMzzDPeTQ",
@@ -1575,7 +2390,30 @@
  },
  "Magma|Mëkanïk Dëstruktïẁ Kömmandöh": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Magma — Retrospektïw 1-2-3 (2021 remastered) (1981, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lcBL-NVy85FVb3t8NaDlg6-1gh3yNWJEQ",
+    "cover": "https://yt3.googleusercontent.com/BcoLAOUpei9DBaPQtPwphV92eRYYMM6IW2Y7-zB8oiKT3hnQYKgurIHF6X1XuCPjTZoNJCuMe7RhpuY=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Magma — Trilogie au trianon / mdk (2006, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mBQehNWWSTL0nLRSZVxo0CCmUhS0nJApg",
+    "cover": "https://yt3.googleusercontent.com/BppUrZ97WtiF5yXEuAC0bTMBRY9G5CniAK7udNv_Ug0PkA6aINsIWvxaspEfHHdAqW516SZmzBb-20Rj=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Magma — Retrospektïw 1-2-3 (2021 remastered) (1981, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lcBL-NVy85FVb3t8NaDlg6-1gh3yNWJEQ",
+    "cover": "https://yt3.googleusercontent.com/BcoLAOUpei9DBaPQtPwphV92eRYYMM6IW2Y7-zB8oiKT3hnQYKgurIHF6X1XuCPjTZoNJCuMe7RhpuY=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Magma — Trilogie au trianon / mdk (2006, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mBQehNWWSTL0nLRSZVxo0CCmUhS0nJApg",
+    "cover": "https://yt3.googleusercontent.com/BppUrZ97WtiF5yXEuAC0bTMBRY9G5CniAK7udNv_Ug0PkA6aINsIWvxaspEfHHdAqW516SZmzBb-20Rj=w600-h600-l90-rj"
+   }
+  ]
  },
  "Mahmoud Ahmed|Erè mèla mèla": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kX81zcZFMrgI9OW6gsPbvdHAH5YVRNgyE",
@@ -1723,7 +2561,30 @@
  },
  "Midori Takada|Through the Looking Glass": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Midori Takada — Through The Looking Glass (2017, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l9NBeWHtIsDCQNYatXSox_z7B6cTSJC4M",
+    "cover": "https://yt3.googleusercontent.com/P57qJpRlMkeN6w-o_u7DvITT9MSNw2LkJlOC0MJssnq93jOTSA43ymsPs5-7TjD61z18286_aCv5ZPYDQw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Midori Takada — Through The Looking Glass (2017, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l9NBeWHtIsDCQNYatXSox_z7B6cTSJC4M",
+    "cover": "https://yt3.googleusercontent.com/P57qJpRlMkeN6w-o_u7DvITT9MSNw2LkJlOC0MJssnq93jOTSA43ymsPs5-7TjD61z18286_aCv5ZPYDQw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Siouxsie And The Banshees — Through The Looking Glass (Remastered And Expanded) (2014, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mLonb5k0B_iC8yUHHfcRVH8FWviFakGSQ",
+    "cover": "https://yt3.googleusercontent.com/kf4CRXCWe2pxv5WOoHSt5BwGMVWjhqOHGt-8yu_2-VnU2ZK_5Ks9t2MxlnvQfDg5ghd3yOoJZ-y1FxFi=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Jupiter Sky — Through the Looking Glass (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k-0VaEWi6AO3FHGfTGIpQ-gEoDiRy0QmU",
+    "cover": "https://yt3.googleusercontent.com/8b-C-2jiFmFl1cllVqVfT8JhTW09uztfhcsEATMBfHPPa3QZTeEgENXEHxPJywYTN7R47QhZdTqHzUxf=w600-h600-l90-rj"
+   }
+  ]
  },
  "Mikel Laboa|Bat-Hiru": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_muLYPoNshUdtdDwyuozxGqDWicEiC-RjA",
@@ -1763,7 +2624,30 @@
  },
  "Mohammad-Reza Shajarian|Bidad": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Mohammadreza Shajarian — Bidad (1985, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kAH-cbhe0vg6xj8_1OEjesBYKb_Bv5HLw",
+    "cover": "https://yt3.googleusercontent.com/3j_qODE4Lcnri2dMPww5mtK7WdIo5vWDfdXm1_I259R2AQ4jFM8uIzYfzUpNrxx9aXOPbez8r6ynEW1y=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Mohammadreza Shajarian, Parviz Meshkatian — Dood-e-Oud (feat. Kambiz Roshanravan) (2010, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kPR441eCCSGZJb0HJfUAjZLVpzRoIfVWo",
+    "cover": "https://yt3.googleusercontent.com/vKfqOcLcq5lpLGJvPl6MiaYOac0dT7xhZVFUt8of4MIT1JHQmQX9cKAcYJXgqzrR8z4ko-UrDQ8H30-HXw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Mohammad Reza Shajarian, Farhang Sharif — Golhaye Tazeh No. 37: Homayun (2023, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n4kwY4xMLZ8pIM2353BeY140mpogaCRHA",
+    "cover": "https://yt3.googleusercontent.com/zp6FJ8Tgobx_p-60O7RxtmUnygOpFgs2mm31i9OVkSdJ-zBuF6Bm4k8QWf-xapsIaesZhHGGNuap2GHGxw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Mohammadreza Shajarian — Bidad (1985, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kAH-cbhe0vg6xj8_1OEjesBYKb_Bv5HLw",
+    "cover": "https://yt3.googleusercontent.com/3j_qODE4Lcnri2dMPww5mtK7WdIo5vWDfdXm1_I259R2AQ4jFM8uIzYfzUpNrxx9aXOPbez8r6ynEW1y=w600-h600-l90-rj"
+   }
+  ]
  },
  "Mohsen Namjoo|Toranj": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kWmbacusm2U78XiHi0raosSY7VqmazTdc",
@@ -1791,7 +2675,25 @@
  },
  "Mory Kanté|Akwaba Beach": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Mory Kanté — A Paris (1984, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nkplZoOufipZuCrjpzcU1ngT9jEbbKGL8",
+    "cover": "https://yt3.googleusercontent.com/qxufDVoY4AvKaZ2r5tmQrol9WKz6sP3PqYcATuBcnts6tRh1b1afneMoCIk6VEwTvgg1wLRsDvF-Fy_k=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Soul Jungle — Akwaba (2024, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lH60SojDrG_3qThoJV11q8O0fxSJTB09o",
+    "cover": "https://yt3.googleusercontent.com/ssQNOFDUcq2LV_LMJurMvM432FAXHrERS5_w5DnV0OAvOko-2I_GoklmoqcffL77PKHrhjHTAc-9qCft=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Mory Kanté — A Paris (1984, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nkplZoOufipZuCrjpzcU1ngT9jEbbKGL8",
+    "cover": "https://yt3.googleusercontent.com/qxufDVoY4AvKaZ2r5tmQrol9WKz6sP3PqYcATuBcnts6tRh1b1afneMoCIk6VEwTvgg1wLRsDvF-Fy_k=w600-h600-l90-rj"
+   }
+  ]
  },
  "Mulatu Astatke|Mulatu of Ethiopia": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n4O-5s7q5XgGnPYltULLFz4iEYJnncpAU",
@@ -1825,7 +2727,30 @@
  },
  "Nazia Hassan|Disco Deewane": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Nazia Hassan — Disco Diwane And Superuna Two Albums (1982, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_ka-jIwVz19A_ti0C-oxLYQJLSwHU8hMPw",
+    "cover": "https://yt3.googleusercontent.com/_aWjpXSvJCPL7kUSY1WRGkNYVF407qYGAfBV8DYumEk6n0jRYEb-cd4Tdqx7MkqVcS8XVs9206UPSbo=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Nazia Hassan, Zoheb Hassan — Young Tarang (1984, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l5Wg-OvtdlDa4n-vpFaUSY643V2F-bwgg",
+    "cover": "https://yt3.googleusercontent.com/DSTq2R3ykuxm2kXBz-XNCzfcOrlKrGqHWNeMSqXzZT1EvksAx3mFpfWOpNKVXEh6IzFMb7qOsDNDftCt=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Various Artist — Disco Deewane (2009, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mPVJ_sZpoE6z3nEbDzFg-WxuXyjuISYpw",
+    "cover": "https://yt3.googleusercontent.com/6pNMzrLzgpkyN4RRTJdRzOhJK5l6bJh4gfliLq5O-nuMa3GTlqgHv7VLytmJremc34aTftYxo0xLgdNUOw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Aura Music — Disco Deewane (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l7zeaLxEMxYrcvUa2pKFRbFK4k4IIK40c",
+    "cover": "https://yt3.googleusercontent.com/ll42wh7anVSF-sfVEEusS4PgU_pZPKSGplnonUulCWN5p-OGfe3WmRZCytSSDZAK-mLD6pDvvXAl55nSgA=w600-h600-l90-rj"
+   }
+  ]
  },
  "Neil Young|After the Gold Rush": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lWFGzDJxJDubx5-hluH_jkfoestezWraQ",
@@ -1937,7 +2862,30 @@
  },
  "Omnipotent Youth Society|Omnipotent Youth Society": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "万能青年旅店 — 万能青年旅店 (2010, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lKbiy23SXwG0m1ODNL10EtzzCcUDF9JD8",
+    "cover": "https://yt3.googleusercontent.com/tmiP8PE_OQmw1OEyuHwtHvx6LAmmFwKuZz6JWRXoL2Gi7m1toTw4PuaIVU2Mf32eRhr82AshRmRoYrY=w600-h600-l90-rj"
+   },
+   {
+    "disco": "萬能青年旅店 — 冀西南林路行 (2020, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nZSrCZQvkrv-FCYvcxwY5azyX8FDjU2Ys",
+    "cover": "https://yt3.googleusercontent.com/zy4n1ySGFqlwlFQKDoPF-_7pHrO45FUQS1ngEGWva8e96hGmPBnPXuK9aKuw_fp5aHVDu_105b-MRFGP=w600-h600-l90-rj"
+   },
+   {
+    "disco": "The Shaws — Living Room Sessions (2020, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mwTBjT4-_sCn1GHP8P8GhssIG3mTWXZ6Y",
+    "cover": "https://yt3.googleusercontent.com/GVz3NjFLBfSL5Pg3ttbOASumvsiDn2jQccCs4ItkzA5APMQu5LNdUFTeq5cq8b2VbU3abeed6VZ79GFhSg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "万能青年旅店 — 万能青年旅店 (2010, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lKbiy23SXwG0m1ODNL10EtzzCcUDF9JD8",
+    "cover": "https://yt3.googleusercontent.com/tmiP8PE_OQmw1OEyuHwtHvx6LAmmFwKuZz6JWRXoL2Gi7m1toTw4PuaIVU2Mf32eRhr82AshRmRoYrY=w600-h600-l90-rj"
+   }
+  ]
  },
  "Opa|Goldenwings": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nxw3GB4Ig1m1Udkhjx57ZWnHE2ogGs4gE",
@@ -1953,7 +2901,25 @@
  },
  "Orchestre Poly-Rythmo de Cotonou|The Vodoun Effect": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Orchestre Poly-Rythmo de Cotonou — The Vodoun Effect: Funk & Sato from Benin’s Obscure Labels, Vol. 1: 1972-1975 (Analog Africa No. 4) (2008, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mR6Q5pUZW6-rZbaeF_l3sWRRv03W9MjDA",
+    "cover": "https://yt3.googleusercontent.com/VEtuqvH3wRZo5dAPi3uHzHh6XwrDpsLk2roqoz60pVjQEHl1SmQn2azQphFIfuECoL21d3CTnu2SgpDi=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Orchestre Poly-Rythmo de Cotonou — The Vodoun Effect: Funk & Sato from Benin’s Obscure Labels, Vol. 1: 1972-1975 (Analog Africa No. 4) (2008, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mR6Q5pUZW6-rZbaeF_l3sWRRv03W9MjDA",
+    "cover": "https://yt3.googleusercontent.com/VEtuqvH3wRZo5dAPi3uHzHh6XwrDpsLk2roqoz60pVjQEHl1SmQn2azQphFIfuECoL21d3CTnu2SgpDi=w600-h600-l90-rj"
+   },
+   {
+    "disco": "NOLA IS CALLING — Sewing Machine Effects (2019, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nMnWXH8GRrHeDHS-Z_5eWXLpiZa2ZOnJ4",
+    "cover": "https://yt3.googleusercontent.com/sut33fPluUhjiBsQRiuQOhld9ydHzw0OI3-vDDfRieHrM3pUZYHYU1o2qsKq9532pQkNzGpJWGemQpYu=w600-h600-l90-rj"
+   }
+  ]
  },
  "Orishas|A lo cubano": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lDCElJMRo3jArN4kNjrnDiFq_Zop2-jQE",
@@ -1975,7 +2941,30 @@
  },
  "Oumou Sangaré|Moussolou": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Oumou Sangaré — Ko Sira (1993, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_knlQY591yHvpJWh5SQASHdpmZYm_GAYSU",
+    "cover": "https://yt3.googleusercontent.com/JoaX7ooSZ5dDfTjnXOwOh9ZyF4Wjv87vrHe1Pbpi-vlpVtVDLCnMRbzdp4DQVX33ytG92KY8k-ovYa63Vw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Oumou Sangaré — Oumou (1990, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kAMN5NFSEyf4yEmnsS8OwdPx_VeVG3M70",
+    "cover": "https://yt3.googleusercontent.com/ptEq1ytybrT0njUUqdUcacsa4w_eY3__eLb7OXoBUFUR9K_xZaq8Bc7HYQOnimTTmJh2e-ha7fl3wOQc=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Oumou Sangaré — Worotan (1996, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kU6Ln-Or9bL3GPbKzNQJz1K_1cfyZ5cK0",
+    "cover": "https://yt3.googleusercontent.com/zZKJhe9Bgp7cSldlHJzpuCODSPfDmCKua04ZmohDDwnnQcMc1Xf3JeqUZRfP-0cL8PwF_p67ak4avcs=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Sabré Soumano — Moussolou (2011, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kPLjxYuWVyDZZoVoFEIfJVuaZM7gAYMy0",
+    "cover": "https://yt3.googleusercontent.com/wp_43MX-4_NrRB3T-aXpVtXT9g_miS0UMUbe6cXAFtZnsl6BKDMXPgjtSXIsm6M7DI2w7_MxuYjAp-FTsw=w600-h600-l90-rj"
+   }
+  ]
  },
  "Paco de Lucía|Fuente y caudal": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k1Pjk0MaBukt5yuBexhw-X7JC08SRAL08",
@@ -2021,7 +3010,9 @@
  },
  "Pekka Pohjola|Harakka Bialoipokku": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": []
  },
  "Perfume|Game": {
   "ytmusic": "https://music.youtube.com/browse/MPREb_boioh32Kc47",
@@ -2042,8 +3033,10 @@
   "puntos": 110
  },
  "Phoenix|Cantofabule": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mvQxFkaDc0NrGR-0o4h3nQJN1s88qpqvc",
+  "cover": "https://yt3.googleusercontent.com/IRMSsCKu7Y-FK2i-Tyegq4Pr4uvYpnwl1XK49DqPAMiebg48_ir4DgCFdIQnYtnHmpf75gOTdhK1x2Nv=w600-h600-l90-rj",
+  "encontrado": "Phoenix — Cantafabule (1975)",
+  "puntos": 75
  },
  "Pink Floyd|The Dark Side of the Moon": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lrCrcAdxFG4aMzMrebs7o9TU384xyF240",
@@ -2155,7 +3148,30 @@
  },
  "Ravi Shankar & Ali Akbar Khan|In Concert 1972": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Ravi Shankar, Ali Akbar Khan — In Concert 1972 (2020, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lrwkQ_akumU9156Eoe3ChlFR2n6Cltb0o",
+    "cover": "https://yt3.googleusercontent.com/v32faIzcEcEm0UbxAGplV9ebKO0YGLzSlQ4fkiAaCYC5BJ2aIS1TXqByDWqI76X_yf-SOD4niibx-a0U=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Ravi Shankar, Ali Akbar Khan — In Concert 1972 (2020, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lrwkQ_akumU9156Eoe3ChlFR2n6Cltb0o",
+    "cover": "https://yt3.googleusercontent.com/v32faIzcEcEm0UbxAGplV9ebKO0YGLzSlQ4fkiAaCYC5BJ2aIS1TXqByDWqI76X_yf-SOD4niibx-a0U=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Deep Purple — In Concert 1970 / 1972 (2000, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mLdK5nGgVq_8V-TA2KFujtPqxtwbtSHNU",
+    "cover": "https://yt3.googleusercontent.com/6epSvVSO8ibUZe-t3BXVnB38GpIyUEZu8Wpx68Z9AswXHs0qi5solT0sjFmGrS86vh1fdddw5YYjiSaKMg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Kevin Ayers — BBC In Concert [Paris Theatre, 6th January 1972] (2010, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kZ0OUxJhIq1A1hrIl_D4yn92nxYuTu1g0",
+    "cover": "https://yt3.googleusercontent.com/8tSV9LY1zKEByUmcKm0Fstyaz6qzpOwR31OOhlO8F_KS5AVjRj4wdshhpB7HM3PzvlAaPYAMh_3ALFtNWw=w600-h600-l90-rj"
+   }
+  ]
  },
  "Remmy Ongala & Orchestre Super Matimila|Songs for the Poor Man": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kEwvW9KVpJheblbRqUlqPHJ2gq4JgqQzc",
@@ -2177,7 +3193,25 @@
  },
  "Rockdrigo González|Hurbanistorias": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Rodrigo González — Hurbanistorias (1983, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nvCrpLoQxm-rajxxlHb-SCIlxLvxbn-KM",
+    "cover": "https://yt3.googleusercontent.com/m0YhfPlOQd5th_Qw25QKtVdJmNc5z3saRBQGpd3P0npiBCxgOD9wbbcivdjywyoT9DFhxhJ_Inht9q8=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Rodrigo González — Hurbanistorias (1983, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nvCrpLoQxm-rajxxlHb-SCIlxLvxbn-KM",
+    "cover": "https://yt3.googleusercontent.com/m0YhfPlOQd5th_Qw25QKtVdJmNc5z3saRBQGpd3P0npiBCxgOD9wbbcivdjywyoT9DFhxhJ_Inht9q8=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Rockers Warriors — El Atrapasueños (2024, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lGQxkRCr54gj57161_DrkECbD4vlWX4DM",
+    "cover": "https://yt3.googleusercontent.com/_9YtOPyjMvRtQrTupZUiwOFghSH1yePN3O8isq0lrLuiI-tzzfZChAt98Fl2OWX7gRggg3l3UtFWqGqUuw=w600-h600-l90-rj"
+   }
+  ]
  },
  "Rokia Traoré|Tchamantché": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kz52q5BSOkjAgqMpfDnxCnFfCnR_NzgWQ",
@@ -2235,11 +3269,21 @@
  },
  "Sam Hui|Games Gamblers Play": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Takako Nishizaki — Hong Kong TV & Movie Classics (2016, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lEQhApn3lF53HbHfvSp_3m8IOm9VebeDU",
+    "cover": "https://yt3.googleusercontent.com/U_KM3aiXRvBCZ-XjZnqnSRclPjsP50KiNAJ20E9HACCzRWnMtnErQVxi6E4KHMGZTM6hNxluedO2MHcY=w600-h600-l90-rj"
+   }
+  ]
  },
  "Sanullim|Vol. 1: Ani Beolsseo": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": []
  },
  "Sauti Sol|Live and Die in Afrika": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kvJeuDMtqrl1DLEp6SHt7IegWq3wnmK2g",
@@ -2272,8 +3316,10 @@
   "puntos": 110
  },
  "Seo Taiji and Boys|Seo Taiji and Boys": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nmHSX_N04DcIbsltYJ0yhTHQ30Cydl-_w",
+  "cover": "https://yt3.googleusercontent.com/5dx0kpaQOP56EmGVXcKLXdMWX-orMbvV1LhwHGwcRMqwpy9d0pNfrwNS_gSJd7qDD3t_aPla-2JO2TY=w600-h600-l90-rj",
+  "encontrado": "Seo Taiji and Boys — Seotaiji and Boys (1992)",
+  "puntos": 75
  },
  "Sepultura|Roots": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kEuUw9XSVYzmJtGxgbaxjelsln3tyzsJ8",
@@ -2289,7 +3335,30 @@
  },
  "Serú Girán|La grasa de las capitales": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Serú Girán — La Grasa de las Capitales: Edición 40º Aniversario (Remasterizado 2019) (2019, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mawPWiUXRmp1684D9K6WibztNg8tjxSNc",
+    "cover": "https://yt3.googleusercontent.com/uOF6k3xJ0iWw4YKMTiGCZROg3pbZKdIzYW4n7WLsidw2wMBF1q903ZuLZ_gwBzuiTh6X52SRuiNbNUq_=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Serú Girán — Bicicleta (1980, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_myFDVkobFwNeHCLnHUYF96KC_sjFQyK-c",
+    "cover": "https://yt3.googleusercontent.com/7ho4hPjK5A2BXPdMjbEd9lNJt5huwCkcTZmh-8D2hF22J6kiu7AraYdhIyr4l07gXRAq1-FcLY4FmscQ8A=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Julieta Iglesias — Londres Suena a Serú, vol. 2: Tributo a Serú Girán (2024, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nom2XGEmJWY8Fp3FC6zLmrBZNZqFKYq2A",
+    "cover": "https://yt3.googleusercontent.com/W_MkQzqBwxKLUp1rTwoZ3PhASRwQJeVVn7mQCzJUP6913ETsLMKxkUzGzYnMdM_TNEFnZvecD04monppQQ=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Serú Girán — La Grasa de las Capitales: Edición 40º Aniversario (Remasterizado 2019) (2019, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mawPWiUXRmp1684D9K6WibztNg8tjxSNc",
+    "cover": "https://yt3.googleusercontent.com/uOF6k3xJ0iWw4YKMTiGCZROg3pbZKdIzYW4n7WLsidw2wMBF1q903ZuLZ_gwBzuiTh6X52SRuiNbNUq_=w600-h600-l90-rj"
+   }
+  ]
  },
  "Sevara Nazarkhan|Yol Bolsin": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kmBGQ5ZmQs2jBf_YlDroTKo3TJ2mgHPg0",
@@ -2323,7 +3392,20 @@
  },
  "Shiina Ringo|Shōso Strip": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Sheena Ringo — Shouso Strip -Winning Strip- (2000, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m9LnI0msIFVz-Px8V4mxuYeKDC0gemgM0",
+    "cover": "https://yt3.googleusercontent.com/NQLfG6S29lacyq6G-BOTi7PTgeV7tBL3L-G1v25ivQBFb09myANIGsclQlUQtah5btgOD_Tiyd_ZBszp=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Sheena Ringo — Shouso Strip -Winning Strip- (2000, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m9LnI0msIFVz-Px8V4mxuYeKDC0gemgM0",
+    "cover": "https://yt3.googleusercontent.com/NQLfG6S29lacyq6G-BOTi7PTgeV7tBL3L-G1v25ivQBFb09myANIGsclQlUQtah5btgOD_Tiyd_ZBszp=w600-h600-l90-rj"
+   }
+  ]
  },
  "Shin Joong Hyun & Yup Juns|Shin Joong Hyun & Yup Juns": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mAlVNSInlMdI-LRWCAaP6nwVq4gH8e7jU",
@@ -2333,7 +3415,30 @@
  },
  "Shivkumar Sharma, Brij Bhushan Kabra & Hariprasad Chaurasia|Call of the Valley": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Various Artist — Call Of The Valley (1968, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n7gfA9ujet4UeF7gAIEZLBI1TJ2ySozCo",
+    "cover": "https://yt3.googleusercontent.com/wgtsTy1l50nDSaIOjMFJ5jLPIKSFGLEFA_nn93PK9TwaZiVBP4_Rez-SMCCz5tljx9RyM9CQm8y46nq-=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Pt. Shivkumar Sharma,pt.hariprasad Chaurasia,pt.brijbhushan Kabra, Ustad Bismillah Khan,party — Classical Music Of India (1990, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kWKycB9KBFtuKoh8jZi6CK9Air31pfYko",
+    "cover": "https://yt3.googleusercontent.com/gM7ElpUYu-7U0H8-cQZJhouyBEASdjsYSMKnpY0tWGtwv81k24tmOpYR-u8Xw8beN1PpfyrUjMG8xJOP=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Pt. Hariprasad Chaurasia,pt. Hariprasad Chaurasia, Pt. Brij Bhushan Kabra, Pt. Shivkumar Sharma,pt. Hariprasad Chaurasia, Pt. Kumar Sharma — Solid Gold - Pt Hariprasad Chaurasia (2010, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l4Vcde9qn44ttw5wzR_uPB3NhhDOEUdn0",
+    "cover": "https://yt3.googleusercontent.com/3VBCdy4cLWJJO6ja4cqJq_tdFk0n6qFUkpe23V5MrNwBb3FFZwT6G01LFmL9CI-QHEeMfF7engBKoQeynw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Various Artist — Call Of The Valley (1968, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n7gfA9ujet4UeF7gAIEZLBI1TJ2ySozCo",
+    "cover": "https://yt3.googleusercontent.com/wgtsTy1l50nDSaIOjMFJ5jLPIKSFGLEFA_nn93PK9TwaZiVBP4_Rez-SMCCz5tljx9RyM9CQm8y46nq-=w600-h600-l90-rj"
+   }
+  ]
  },
  "Sigur Rós|Ágætis byrjun": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kS0xK-8stFnvAtN5wIIAidUD2MAXSOxAI",
@@ -2361,7 +3466,30 @@
  },
  "Siti Nurhaliza|Cindai": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Siti Nurhaliza — Laksamana Mati Dibunuh (1997, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kqRXWza3yHWy1RXGG59DGdgB_y3BgOrnw",
+    "cover": "https://yt3.googleusercontent.com/MW6lNSOUMfSUGlYXUllaafHr6Tv4MCrBCoQb1c1ryqOhzkf6dG17q8Y1AcWcT3jBYI4FXoMBd1juF09aJg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Lusyana Jelita Adella — Cindai (2021, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l9yJbjP2ROqakSK3N26A_Dn4lnOL55syI",
+    "cover": "https://yt3.googleusercontent.com/Jygdq5kwBUwm0lgKWJK0VmwYRW9fPH535F6wvz0-hzwNMKHSJ9a6atgze9Sv9-vKWsumzRhQvXzW7jw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Icha Kiswara — Cindai (2024, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mLZZMj3TFZDkcrvZylz_FfBezlhcCkVak",
+    "cover": "https://yt3.googleusercontent.com/3tYiMzy3G7wtQgCyKCXqccyghy0ea81Mmc-YLmh0mqWHXbMulUbasn_rg47fYxLmGAJZdOwkUNsy6RrK=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Kecik Fvnky — Cindai (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l56XSgabPII8IlC2XO3NDCxpODl3_UZH0",
+    "cover": "https://yt3.googleusercontent.com/KuLbnRl83l3i3ayta0iUwImYCHVuzYLNp0xpJiysgmU1R1leEv6pqDJFZ4S6Z6zNTZyk18Ys2noPc5M=w600-h600-l90-rj"
+   }
+  ]
  },
  "Soda Stereo|Canción animal": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nhHzfeEh8qiJo8EbAoWRfLH6wFcYPSigI",
@@ -2383,11 +3511,57 @@
  },
  "Staff Benda Bilili|Très très fort": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Staff Benda Bilili — Bouger Le Monde! (2012, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mrEXTe12X8cKal97lITmyk_P7Nm2D8m-w",
+    "cover": "https://yt3.googleusercontent.com/hsPvY2U2XrS0u4bCSmtB12Zd-9oaAmw-ZMrXJxQvKDZHNBL6GKToaqFH5r012cnzvEHXbkyD8gf0l-3F5g=w600-h600-l90-rj"
+   },
+   {
+    "disco": "JN LE BOSS — Très Très Fort (2021, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kLl_kuK1mmqv5ex4KGkvk2ctI_kMG5MAo",
+    "cover": "https://yt3.googleusercontent.com/h9eiCnOPqBi8U3A7FPbDb8OSBzyoB9iPzx4r9VaiFZUls5JEzKHrbdf7lFYEdz99M6-iIDAth2BdiZa_7A=w600-h600-l90-rj"
+   },
+   {
+    "disco": "princesse — très fort, très beau (2021, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mof6dGm4tCCnDN9ftKkC92fMlkBStS4vA",
+    "cover": "https://yt3.googleusercontent.com/9borBs1i9sO8Ii6oFmnR51e-mVIpibQ4QZkN7cNp9MMtiHaf30uu_1G4U-48Nde2m9UZhPg1TKhLUKgWPA=w600-h600-l90-rj"
+   },
+   {
+    "disco": "MAB — Très très fort (2023, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nNfH30e0fPgivJcr6l7SBcIAQN6k3T9Q8",
+    "cover": "https://yt3.googleusercontent.com/ReVBL9yLBXTkGPrc-LuC8ptIupdpxIdxbdAeh1QC6ptpDOTVezYXkvCn_NjQ0j9M1s8Af2Yi3GGP_jUP=w600-h600-l90-rj"
+   }
+  ]
  },
  "Stavros Xarchakos|Rembetiko": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Stavros Xarhakos — Rebetiko (Original Motion Picture Soundtrack) (1983, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mjyc8uhIO2GCII3cNthQBaJgltOzIDY2U",
+    "cover": "https://yt3.googleusercontent.com/Cwn08h19Eouvlf2Vro8Uy_mmWhA1o2M16I1wXRCaqoRxFGi8ysfpsx73IycGPvj4MfDyxad2OrSWSTNB=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Stavros Xarhakos — Rembetiko (40 Chronia Meta) Live (2025, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mten8UWvOwDZW9v8VIljzwL4mcw9o0rXI",
+    "cover": "https://yt3.googleusercontent.com/2kpn-ydaXCW30WXH95EmTXSbJBdLkMVXO7dQ0w7UiMUBR6DGTXFJBUrQqzhEMBDobcikR-UYoC2gfwWt=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Cafe Aman Instanbul — Fasl-I Rembetiko (2011, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kvJoUFVWLmm_tmHPGTht4wk4h-e8gFrHk",
+    "cover": "https://yt3.googleusercontent.com/ZfYpJjvVeInABXXshGdY5Po052p0Mzo2QNG8jMy_WF4U72YCzmYGkLx00qzh4g9GTi_0bnu12BGVho4=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Stavros Xarhakos — Rebetiko (Original Motion Picture Soundtrack) (1983, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mjyc8uhIO2GCII3cNthQBaJgltOzIDY2U",
+    "cover": "https://yt3.googleusercontent.com/Cwn08h19Eouvlf2Vro8Uy_mmWhA1o2M16I1wXRCaqoRxFGi8ysfpsx73IycGPvj4MfDyxad2OrSWSTNB=w600-h600-s-l90-rj"
+   }
+  ]
  },
  "Stevie Wonder|Songs in the Key of Life": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k4vSv0eCh9cJvpsa4hYCcefOMtFYGkrT0",
@@ -2463,7 +3637,30 @@
  },
  "Tatsuro Yamashita|For You": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Anri — Timely!! (1983, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nNiu-7idnKkBt0pGWsE2hncKvzpiHKH6Y",
+    "cover": "https://yt3.googleusercontent.com/jNAh9Vju2IqREILCh_3_VdHN9qCQkDFxNGEE7Rkq0pbfwb990pB7BK0Ui5PIEIvWsnivk3z2g2RJDXQ=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Victor Fantastic Orchestra — Tatsuro Yamashita/Mariya Takeuchi Sakuhin Shu (1990, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mxVv1NFEOCWabWvHLBfNjw6JgZhLhUebQ",
+    "cover": "https://yt3.googleusercontent.com/C9DqqpbtkQMrEXyI3WDvaRRn1bRSB-odpiMRUtpCyFNOAy9q2cFahUnEtio6eSfAe_LG8HC5XZRXCSHpjQ=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "THAIBEATS — Full Heart Rb X Citypop Beat Anri Wildson Tatsuro Yamashita Style (None, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l56GczYLbcdL9C0eTwWzFlHQagWqPfT1g",
+    "cover": "https://yt3.googleusercontent.com/DI8l0ZHtPqssD33Ow-S4jOiKj535gPynC2E9YXQHju2i9l3gEV0FeRd7Qh1lzAfpbe86At_161yOsX7puw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Tabi Harlowe — Rooting For You (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lDkUtknGNEVotQFmO3ewZ9mBR6aOByW7k",
+    "cover": "https://yt3.googleusercontent.com/A3_V8lnSehDqsWMhFm8CL7i-Wrh0JuNuxlff7BEElHpq7CwjeVNOYhHCcMZpphEqznHUmRThwvB-jL_V=w600-h600-l90-rj"
+   }
+  ]
  },
  "Tego Calderón|El Abayarde": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kU22-XqtGhkxEMzBXW7tytOm9VTaJIHlU",
@@ -2473,7 +3670,20 @@
  },
  "Teresa Teng|Dandan youqing": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "鄧麗君 — 淡淡幽情 (1982, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lWOTH3lzFci2AEW7MdRpHU3djnwetaRgo",
+    "cover": "https://yt3.googleusercontent.com/VmkrDvHq2XXUz4m6FycPd01V94frD6M9VFhCZ7TuYWjcrvYbqEtzVYC61pQTxrk3XTF51Jz2BtsaHeI=w600-h600-l90-rj"
+   },
+   {
+    "disco": "鄧麗君 — 淡淡幽情 (1982, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lWOTH3lzFci2AEW7MdRpHU3djnwetaRgo",
+    "cover": "https://yt3.googleusercontent.com/VmkrDvHq2XXUz4m6FycPd01V94frD6M9VFhCZ7TuYWjcrvYbqEtzVYC61pQTxrk3XTF51Jz2BtsaHeI=w600-h600-l90-rj"
+   }
+  ]
  },
  "The Avalanches|Since I Left You": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lGGl_5apnzIiw1RjFZTutVpfunbGixiLA",
@@ -2501,7 +3711,30 @@
  },
  "The Blue Hearts|The Blue Hearts": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Various Artists — RESPECT!!! THE BLUE HEARTS - A Reggae Tribute to THE BLUE HEARTS (2010, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kC7hd6-MEEQBqYewgp5FWwewDE4NVZsiY",
+    "cover": "https://yt3.googleusercontent.com/1LZHT37ldMgvChC9ix55VCpq2qvjqZ8a89Ol3g6qhOSA6sXIoVRd1Vlk1IZmF4ff-htd6ucYnuQ6x8oekg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Beth South — The Blue Hearts (2025, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k51lkugnl2MPA_eQFDITeHpDiHiDHR6O0",
+    "cover": "https://yt3.googleusercontent.com/Vurf_pgZRV6nEoLaYwA6AwVQJ2OtMl2SbEYVT3v1czylhq6NGiIsCtfHKJn_n3zPpqaWExWFJcj7woI=w600-h600-l90-rj"
+   },
+   {
+    "disco": "COG Monet Numbaten — Blue Hearts (2026, EP)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lK0NBH3NdGr8K6kmp0zaenHphiv83MEnk",
+    "cover": "https://yt3.googleusercontent.com/Ta-bBkReAvTvkZtmJSUzRK4vxSjjaCqjXwG39bTXuDKzewneQ3F9mJJlsAsqG8SiITHNjFc8fRtaHZCl=w600-h600-l90-rj"
+   },
+   {
+    "disco": "歌っちゃ王 — LOVE LETTER Karaoke Originally Performed By The Blue Hearts (2025, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nX1l14md4sJbrGjOLTqC6Go3v57VCA97A",
+    "cover": "https://yt3.googleusercontent.com/tw_WgE7jc_RdsCcpRBzteY50lmRfHyiAI6L8zyZqXIqvdXWpTTXDdmwGYHlWlAoB6OO7C-PyrFrOVr7j=w600-h600-l90-rj"
+   }
+  ]
  },
  "The Clash|London Calling": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_keWoQUGetv5n5E7f2Zrg36XPMeLcKNXl4",
@@ -2523,7 +3756,9 @@
  },
  "The Master Musicians of Joujouka|Brian Jones Presents the Pipes of Pan at Joujouka": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": []
  },
  "The Plastic People of the Universe|Egon Bondy's Happy Hearts Club Banned": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kNM_-pz3TitCq1bk6KWvSsoygTF_6kaQE",
@@ -2532,8 +3767,10 @@
   "puntos": 100
  },
  "The Rolling Stones|Exile on Main St.": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nUN0Se9MxUILr7oxbyaFLW9j6rOcU8JxQ",
+  "cover": "https://yt3.googleusercontent.com/vxJGG-2rl6aZ2tftWtfvE9qLWiG1ZlQ_QF19S60K-vq1YDBcrqTipd3ArXAE4sbtz4DioV5NCwbP9X8f=w600-h600-l90-rj",
+  "encontrado": "The Rolling Stones — Exile On Main Street (2010 Re-Mastered) (2010)",
+  "puntos": 65
  },
  "The Smiths|The Queen Is Dead": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mgyNkUY0X1gT7Gf_ixCSChkQ5pUFmTivU",
@@ -2567,7 +3804,30 @@
  },
  "Thomas Mapfumo|Corruption": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Thomas Mapfumo — Chimurenga '98 (1998, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kvYI7ty5BEPUAUinFDigUWb5xZCny50NM",
+    "cover": "https://yt3.googleusercontent.com/8y-YltWhmk9X1ewNOTQBjftxDy-G0OFQAw60X8Qbj5hMg2QVE5IP1E8ccUzs9PnmmZ2nXBhHVx3sdRs=w600-h600-l90-rj"
+   },
+   {
+    "disco": "gmoney records — Corruption (feat. Young Breezy) (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nYG5i-q0eX7V69vItvEmiY_hw3n5VTC-E",
+    "cover": "https://yt3.googleusercontent.com/UMgJOwgxpu3NlrBGoNCx6Cmp1k-HP60WOcgjWEuJ3i1K-YKpCh3Jf7bW5Nr97wQm_9D4e3P0i0d_HrE=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Norris Man, DJ Shemmo — Corruption (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kE-KfAolBX5tcNMbbORDrCB-mdtEhf1n8",
+    "cover": "https://yt3.googleusercontent.com/M7GiFkhK4KtXMR46ZrkF1DWl6T7qlKdD8Iu7EBhXO1UGfW_bpt-Hk5Q5hjAYReaGbTzLCsfDEEi65nkA=w600-h600-l90-rj"
+   },
+   {
+    "disco": "No Fa!th — AH! So corruption is the key success (2026, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lZBeOav9oUE7mlLYkwf3G5ZkmcjONfjuc",
+    "cover": "https://yt3.googleusercontent.com/Bqe-BLBluUzAaVIRjBIy2r9oSuqD5uNie0WYuV44Pk86I3LsTMPf-BY0z_Q0-lKzr60B_TTP4ZJQcAE=w600-h600-l90-rj"
+   }
+  ]
  },
  "Tim Maia|Racional (Vol. 1)": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kquBMGt6lqLjm-XaesaaAlGrev2EB477I",
@@ -2619,7 +3879,30 @@
  },
  "Triana|El patio": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Triana — El Patio 50 Aniversario (2025, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lNnZqj_PSsyenmxBR2DpiNQZsS14C--TE",
+    "cover": "https://yt3.googleusercontent.com/p3tCA1776LYWsax1dMoS0-4Seg1wt6XzzYG5vqe_cumPX-lig3wqd_grRrP_FJz80QSP6gyUTlGamLAD=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Triana — El patio 40 Aniversario (2015, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mX1q2fhSlti8mpLnUVHM_z7oQf0QvYqiI",
+    "cover": "https://yt3.googleusercontent.com/R5TknNwcSfJj6_I0HAtkosL0h_9Nj9R4txr5qesEPUMjXq_8Krzy7-zLvUN-Tyd6hYrHnY-0Dx-0Vhzi=w600-h600-l90-rj"
+   },
+   {
+    "disco": "El duende de triana — El patio de mi abuela (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lGGuchKRB98psxSH9m_rFtNPlMuCIT3tk",
+    "cover": "https://yt3.googleusercontent.com/fGJwWj6Nz9573D85EH8ciyilsvjAe5UM3OM11-kSxyhI1waqhimW5jJA5UN98wUGwBxFaku6lo-kQJg=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Lyra Nova — El Patio (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kYeVp-UlUUzjvD3wA2Q9LQ7KICiBWvak4",
+    "cover": "https://yt3.googleusercontent.com/4bYX3bMx9j2P_muvdFhDeTx2cL8cZdP8oqCswE89wNV-2sOTbfpLJ2JWt05reG2eWysfAmxh-KVQyV0Dtw=w600-h600-l90-rj"
+   }
+  ]
  },
  "U2|The Joshua Tree": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mDvq8gfn5yGDKxZZL8_8gAVG_N34WOPy4",
@@ -2629,11 +3912,57 @@
  },
  "Umm Kulthum|Alf Leila wa Leila": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Oum Kalsoum — Oum Kalthoum - Anthology (2000, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m41eXMak8RQEYNgcAfgY6zCb9rghNUXZs",
+    "cover": "https://yt3.googleusercontent.com/AGfNyaBVdZZDrQRN_4I6oAOCOlC1y9iUi9ZI5DlKPNCkERVns2RMsqHPIPMmPORtSJwEN-lP7jenSxPU=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Ibrahim Maalouf — Kalthoum (Alf Leila Wa Leila) (2015, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m9cdrG4qSzPSFSgtwyy3r1CiBQ-FOVXqk",
+    "cover": "https://yt3.googleusercontent.com/HVjOViWlZbtKUIza-2_5A0UWYlPgU2eS5eU7VWekM16DybbWoCpXJ5lRAmm4aLu4QDX_1pJl--Nw_jQXEg=w600-h600-s-l90-rj"
+   },
+   {
+    "disco": "Oum Kalsoum — Oum Kalsoum (2023, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nFFAMs7B1hIkK63sg2lKlupN-eN7UO1Lo",
+    "cover": "https://yt3.googleusercontent.com/qTBoqTUt5qOxe4GjMgT_L9pAlcYcZzpqjZrbnGV67MvOOY2n37YA-Rjwo-xeURhhG5YUPLSXAiQEXV2L=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Carthnage — Alf Leila we Leila · Lamman Galo (2020, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mEGm9BeB6Vxi0GXj945g2NMccH2Mie1mU",
+    "cover": "https://yt3.googleusercontent.com/MSiXOBSdTwdDjLEFOe8oYQ_HpvtbUPfbUWc18b94oO17uTPjV41fAGaD93BLXKew97R9CIJu8NMl9I0=w600-h600-l90-rj"
+   }
+  ]
  },
  "Umm Kulthum|Enta Omri": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Various Artists — Music of the Great Om Kalsoum (2015, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l-QMkJucu_tcEi10jVkMGmFUgiTpUzb8U",
+    "cover": "https://yt3.googleusercontent.com/OiGZHBO-mo2sjAGbBvuJ6fM1HXho-yR-IuM0531F4O7z83ZypQUl3bgsjavy7fW73xOcXm7b9oAuoYk=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Nesma — Enta Omri : a Homage to Umm Kalthoum (Oriental Dance Music), Vol. 4 (feat. Ahmed Abdel Fattah) (2022, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nsAuS5I9nc3h0HAOJFM51xoO3QYkfgOWE",
+    "cover": "https://yt3.googleusercontent.com/w7hL_wjYvSucUwqzqLG9zdbPQLO3Cfk1Yd5dHGLMVGiIQzIalHZwGh6-e-3reEVWg2_j_MzNEhgLr6Ge7Q=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Magic TF Prime — Umm Kulthum – Enta Omri (New Version) | أم كلثوم – إنت عمري | كوكب الشرق (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kX-GSCrEMUtxyFmsxns1f0LbH41lcBBIw",
+    "cover": "https://yt3.googleusercontent.com/b0c_UCGrrBxYLP6_U0oDkjIO7VzRoRvwfZahxVDXOVyLYCP87161P1WiPlrd5zgQkslZGTpcWRVki0xV=w600-h600-l90-rj"
+   },
+   {
+    "disco": "UDI SHABAT — Enta Omri (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mEiUgnDuLD2ORSnzo2aOZJz-XNFVL_BvY",
+    "cover": "https://yt3.googleusercontent.com/-Scu_ozpEPVsx080HRXZ0c0CQeOgvSLRI-zHSimRJg-YPoed7de4h83V56UXk3WwXlqw2y0op_x5XJQO=w600-h600-l90-rj"
+   }
+  ]
  },
  "Vainica Doble|Heliotropo": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_l_zFgb9F3CAbPlUmtZbZt2QFZbv5EAz3Y",
@@ -2649,7 +3978,25 @@
  },
  "Varios artistas|Saigon Rock & Soul": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Pete Rock — Soul Survivor (1998, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_npXuJgcH9t6iYTDx3wISxuResT-dNoDis",
+    "cover": "https://yt3.googleusercontent.com/9VkmtN3vqcJUlm96rb69mEMvpJG9PIIWD2og8JLYGIkX_AE8uB7tjMQeHz3AKN7nEfleM5P-rKnHrHw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "H — Rock in Soul (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k48sUF09xKiepXKa3ErQPvImb1boUZqkU",
+    "cover": "https://yt3.googleusercontent.com/g6gN_HDQU3gvZFmCv8Gaa59xVQG8XjHw3PcBwPC1SGYFTeI57K8rLj1YCvrJxakgWX409ZB69KJdt7k=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Alex Koen — Rock In Soul (2022, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_k2YhFsTD4Z6dnzao8NP_LYIBDT5tfn0-4",
+    "cover": "https://yt3.googleusercontent.com/0UefTE9oBAWtgYbWpQB-x1rx-3Dxu73o7yZFwkY1BhAclxH2DSbvkkBMWr_uLMuFGMf0iC1BSojpP5rE=w600-h600-l90-rj"
+   }
+  ]
  },
  "Varios artistas|The Harder They Come": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kZUsfjOz0DBSAWO4CzoQIi7zKVOUKaVO8",
@@ -2659,7 +4006,25 @@
  },
  "Varios artistas|The Indestructible Beat of Soweto": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Various Artists — The Indestructible Beat of Soweto - Volume One (1985, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lsVZJP0jy5SR1NNMzk4Fa4Zb4tiipiazw",
+    "cover": "https://yt3.googleusercontent.com/K4jHyvPx8jWz-4yEcGYIW332Td4-HY9wXQl5jCduEZZfMNcfdJ1sawuLHlvDUFxYZpIlxw8KbQth4lOX=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Various Artists — A Taste of the Indestructible Beat of Soweto (1993, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kYr6nUCY1zr2YfE3Flz9Ux_0ezysLRuF4",
+    "cover": "https://yt3.googleusercontent.com/rq4kHdPDyQ37voywUsru0ezM7utvy5nXXdaoVrfa4-ma3M0tJn1_oyAk2PZqP_VB2L43SqOUqmJYROKl=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Various Artists — Thunder Before Dawn (The Indestructible Beat Of Soweto Vol.2) (1988, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nsjTnyNEUVEooPWl52Bmks6c91RCrope0",
+    "cover": "https://yt3.googleusercontent.com/_RAhsAdgxhVYEBewbPaEYEfZjw5Wi6_m3yyNXUJcqm0QTUIyNNH5L1WYTr9KDD0dlVEk3ooqg9KKHtElEw=w600-h600-l90-rj"
+   }
+  ]
  },
  "Varios artistas|The Sound of Siam": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nvFDNns327E3kpC5l3fw0uadZMvzUb98E",
@@ -2668,8 +4033,10 @@
   "puntos": 70
  },
  "Varios artistas|Tropicália ou Panis et Circencis": {
-  "ytmusic": null,
-  "cover": null
+  "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n3yNh9a7F3zk9l8oyyxct3r1dTQ1tdxz0",
+  "cover": "https://yt3.googleusercontent.com/G4XF8sVJJU5tl4kKEHHgm7VVCOeSf0Z40kSd0WLV354uPyVYYoi6uK_QEtd03r6lEF_T0urV7mtdOB8=w600-h600-l90-rj",
+  "encontrado": " — Tropicália Ou Panis Et Circensis (1968)",
+  "puntos": 75
  },
  "Vasco Rossi|Bollicine": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_m2xdBmjtfIeDrzGdtzByXjNZ5IKCtoh4c",
@@ -2691,7 +4058,30 @@
  },
  "Värttinä|Oi Dai": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Värttinä — Ilmatar (2001, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mz3-7xN1I7YvmdiuqZSzeR0R1Hn9kmULw",
+    "cover": "https://yt3.googleusercontent.com/p7vbNkAiAZhRu9r-Xy_48iiTP_0pMNtyrJ6wHGYkiy3_l5NhAUNA2VfCFfZVNdMD86OeIFTN8rmTUZgI=w600-h600-l90-rj"
+   },
+   {
+    "disco": "HAGNÄS — Oi Dai (2022, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_nfGfQvzLKjle5235JgZcfVNnBrnygXpOI",
+    "cover": "https://yt3.googleusercontent.com/-ciinhYzqkqK9ISVbyAYtUH-7Ie8cBlpkQQdlrEI3-NZ21VPixJCsUZTE14pV0PRAZKaagjGDtw2FTw=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Veri — Oi dai (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mU3lmbDwuBc0XH9cLgq6Nz-bbye-NuQa0",
+    "cover": "https://yt3.googleusercontent.com/zS3dZkE-wUvC1iUsKlhyZopIPYAmzNmFHoa0wCFKxvJ6wBVxxSx8gRjEfRHplsT9aXs2-hZccW2CbtPE=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Yön — Oi Dai (2025, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lT7rOmk6NCC6csiQ5WgQ0zv3zKbjPqwVU",
+    "cover": "https://yt3.googleusercontent.com/U79-XaCqs7IW_EyUhwyFquUteL4XqAnPKE6hheR7rzzA13BZAszj1RsUDnwsUim6CKD0Gz4VH2Msotj8=w600-h600-l90-rj"
+   }
+  ]
  },
  "Víctor Jara|Pongo en tus manos abiertas": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mVW0kC5EReN5HLdiMfbYMiO_Dsvci-Uyc",
@@ -2755,7 +4145,30 @@
  },
  "Yoo Jae-ha|Because I Love You": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "유재하 — 사랑하기 때문에 (1987, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kJCmN1NzJVBFfdC8pBsZIUdVaVVNtUcog",
+    "cover": "https://yt3.googleusercontent.com/4xeo2ZsLk6UxUpWRMaQUr9j371Vl0DkvotSVXJR4QlsUki7jR7H-zmAYSZsK9vPfEucWJSwIzg65f6k_Ug=w600-h600-l90-rj"
+   },
+   {
+    "disco": "유재하 — The reason of love (Special Vinyl Edition) 2023 Remaster Version (2023, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kW3J6bO39nXds77QUWJrfre165q7SL_vc",
+    "cover": "https://yt3.googleusercontent.com/emA0yUI0fAQm9DyAYFqAl-U-60wLL8UabEqM7VYz26ZLnIi8UcoQrHWYZyIetBK-wPdaywLvJreQg9E=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Kevin Kern — Because I Love You (2013, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lDTaIEzn8TBNhkwH0PwMOH_CO_8fNHwjE",
+    "cover": "https://yt3.googleusercontent.com/6MTX4iF24D38kr8AfsuRfy4_fwgIUGsU-AWMhNU3hyl4duffZSThntVDaaQUT4uBpIJffjRbngJcBnd5=w600-h600-l90-rj"
+   },
+   {
+    "disco": "RUBBEN MARK — BECAUSE I LOVE YOU (2026, Single)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_muGYes3_PaLOcWggvUFArsRF1sy79wuHw",
+    "cover": "https://yt3.googleusercontent.com/8xrm_xObRat08_60p0v-aNIE4lXzWrzCsgWie9GhDDGHo-dBO2WGWKiC6cgFcu34Zh1xMPB97wNy6wU0kQ=w600-h600-l90-rj"
+   }
+  ]
  },
  "Yothu Yindi|Tribal Voice": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lIKrtxcQgYADTsdGZpTXIP8CDeQHoBrUA",
@@ -2777,7 +4190,30 @@
  },
  "Zemfira|Prosti menya moya lyubov": {
   "ytmusic": null,
-  "cover": null
+  "cover": null,
+  "version": 2,
+  "candidatos": [
+   {
+    "disco": "Земфира — ПРОСТИ МЕНЯ МОЯ ЛЮБОВЬ (2000, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n8_3Ksxo2n1O3KxrJ0miSgTFdGQlfX7t8",
+    "cover": "https://yt3.googleusercontent.com/DgbRHpFGiirlXk1gB5yqFWSIYglrJ96LrJX3elx2xgUPtrl3Rcwu0StIOrIte0V0z4DpH9XaMrEH7_kr=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Земфира — земфира (1999, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_mdBtUx8NMGNkzDpIHgqf-0bdctBrngOVk",
+    "cover": "https://yt3.googleusercontent.com/r3DJjZMOEoeLh2AaGwFu6JVtaP_Fs6esbTl4cpfMqsstgVSIROTSRvUi-juMYS34Cmz2PgzsevlKQsrt=w600-h600-l90-rj"
+   },
+   {
+    "disco": "MakSim — Trudnyy Vozrast (2007, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_kvNNWWtyBLqcYlBo4jDF2rawp-P2egJqY",
+    "cover": "https://yt3.googleusercontent.com/aYldSf2XENu6sPQIv6XJ6I2t-aMfKyJXM_lzpp4m8PT7Z01bjkJVKsm_LspGZaBZ5p3c0MyMFewojkEE3A=w600-h600-l90-rj"
+   },
+   {
+    "disco": "Земфира — ПРОСТИ МЕНЯ МОЯ ЛЮБОВЬ (2000, Album)",
+    "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_n8_3Ksxo2n1O3KxrJ0miSgTFdGQlfX7t8",
+    "cover": "https://yt3.googleusercontent.com/DgbRHpFGiirlXk1gB5yqFWSIYglrJ96LrJX3elx2xgUPtrl3Rcwu0StIOrIte0V0z4DpH9XaMrEH7_kr=w600-h600-l90-rj"
+   }
+  ]
  },
  "Ziad Rahbani|Houdou Nisbi": {
   "ytmusic": "https://music.youtube.com/playlist?list=OLAK5uy_lap2IYBMDkQ-chqL5EQ4zoGcLuq_2ioOo",
