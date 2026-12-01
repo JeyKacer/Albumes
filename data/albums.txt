@@ -720,3 +720,48 @@ Ado | Kyōgen | 2022 | JP | J-pop
 Tang Dynasty | A Dream Return to Tang Dynasty | 1992 | CN | Heavy metal
 Jacky Cheung | The Goodbye Kiss | 1993 | HK | Mandopop
 Beyond | Rock and Roll | 1993 | HK | Rock
+
+# ───────── Bandas populares
+Enanitos Verdes | Contrarreloj | 1986 | AR | Rock pop
+Airbag | Una hora a Tokyo | 2008 | AR | Rock
+Ciro y los Persas | 27 | 2012 | AR | Rock
+Tan Biónica | Destinología | 2013 | AR | Pop rock
+Lucybell | Peces | 1995 | CL | Rock alternativo
+RBD | Rebelde | 2004 | MX | Pop
+Panda | Amantes Sunt Amentes | 2006 | MX | Rock alternativo
+Camila | Todo cambió | 2006 | MX | Pop
+Morat | Sobre el amor y sus efectos secundarios | 2016 | CO | Pop folk
+Os Paralamas do Sucesso | Selvagem? | 1986 | BR | Rock
+Mamonas Assassinas | Mamonas Assassinas | 1995 | BR | Rock cómico
+Skank | O Samba Poconé | 1996 | BR | Pop rock
+Mägo de Oz | Finisterra | 2000 | ES | Folk metal
+El Canto del Loco | Zapatillas | 2005 | ES | Pop rock
+Vetusta Morla | Un día en el mundo | 2008 | ES | Indie rock
+Bon Jovi | Slippery When Wet | 1986 | US | Hard rock
+Foo Fighters | The Colour and the Shape | 1997 | US | Rock alternativo
+System of a Down | Toxicity | 2001 | US | Metal alternativo
+Maroon 5 | Songs About Jane | 2002 | US | Pop rock
+The Killers | Hot Fuss | 2004 | US | Indie rock
+My Chemical Romance | The Black Parade | 2006 | US | Rock alternativo
+Imagine Dragons | Night Visions | 2012 | US | Pop rock
+Twenty One Pilots | Blurryface | 2015 | US | Pop alternativo
+Blur | Parklife | 1994 | GB | Britpop
+Muse | Absolution | 2003 | GB | Rock alternativo
+Gorillaz | Demon Days | 2005 | GB | Pop alternativo
+Téléphone | Dure limite | 1982 | FR | Rock
+Louise Attaque | Louise Attaque | 1997 | FR | Folk rock
+Tokio Hotel | Schrei | 2005 | DE | Pop rock
+Negramaro | Mentre tutto scorre | 2005 | IT | Pop rock
+The Cardigans | Gran Turismo | 1998 | SE | Pop alternativo
+The Rasmus | Dead Letters | 2003 | FI | Rock alternativo
+Of Monsters and Men | My Head Is an Animal | 2011 | IS | Indie folk
+maNga | maNga | 2004 | TR | Rock alternativo
+ASIAN KUNG-FU GENERATION | Sol-fa | 2004 | JP | Rock alternativo
+RADWIMPS | Your Name. | 2016 | JP | Banda sonora, rock
+King Gnu | CEREMONY | 2020 | JP | J-rock
+Stray Kids | 5-STAR | 2023 | KR | K-pop
+Mayday | Poetry of the Day After | 2008 | TW | Mandopop, rock
+Sheila on 7 | Kisah Klasik untuk Masa Depan | 2000 | ID | Pop rock
+Freshlyground | Nomvula | 2004 | ZA | Afropop
+P-Square | Game Over | 2007 | NG | R&B, afropop
+Mafikizolo | Reunited | 2013 | ZA | Afropop
