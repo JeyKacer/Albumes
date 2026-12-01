@@ -108,7 +108,12 @@ textarea { min-height: 5.5rem; resize: vertical; }
 .resumen b { display: block; font-stretch: 125%; font-weight: 800; font-size: 1.9rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
 
 /* ── grupo */
-.integrantes > li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .45rem 0; border-bottom: 1px solid var(--linea); }
+.integrantes > li { padding: .45rem 0; border-bottom: 1px solid var(--linea); }
+.integrantes .fila { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.opinion { margin-top: .25rem; color: var(--tinta-suave); white-space: pre-wrap; overflow-wrap: anywhere; }
+.ficha.compacta { gap: 1.25rem 1.75rem; margin-bottom: 1rem; }
+.ficha.compacta .funda { max-width: 15rem; }
+@media (min-width: 38rem) { .ficha.compacta { grid-template-columns: 15rem minmax(0, 1fr); } }
 .dia { padding: 1.1rem 0; border-bottom: 1px solid var(--linea); }
 .dia .integrantes > li:last-child { border-bottom: 0; padding-bottom: 0; }
 .dia header { display: grid; grid-template-columns: auto 1fr auto; gap: .9rem; align-items: center; margin-bottom: .4rem; }

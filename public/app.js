@@ -161,6 +161,11 @@ function estadoIntegrante(r) {
   return `<span>${estrellas(r.rating)} <b>${num(r.rating)}</b></span>`;
 }
 
+const integrantes = (lista, clase = '') =>
+  `<ul class="integrantes ${clase}">${lista
+    .map((r) => `<li><div class="fila"><span>${esc(r.username)}</span>${estadoIntegrante(r)}</div>${r.review ? `<p class="opinion">${esc(r.review)}</p>` : ''}</li>`)
+    .join('')}</ul>`;
+
 function ficha(d, encabezado = '') {
   const a = d.album;
   return `<article class="ficha">
@@ -174,8 +179,8 @@ function ficha(d, encabezado = '') {
       ${escuchar(a)}
       ${d.assignment ? formPuntaje(d.assignment) : ''}
       ${d.grupo ? `<h2 class="subtitulo">${esc(d.group.name)}</h2>
-        ${d.assignment.done ? '' : '<p class="dato chico">Vas a ver los puntajes del grupo cuando pongas el tuyo.</p>'}
-        <ul class="integrantes">${d.grupo.map((r) => `<li><span>${esc(r.username)}</span>${estadoIntegrante(r)}</li>`).join('')}</ul>` : ''}
+        ${d.assignment.done ? '' : '<p class="dato chico">Vas a ver los puntajes y opiniones del grupo cuando pongas el tuyo.</p>'}
+        ${integrantes(d.grupo)}` : ''}
     </div>
   </article>`;
 }
@@ -309,7 +314,9 @@ async function verAlbum(id) {
     ficha(d) +
     (yo && !d.assignment ? '<p class="dato" style="margin-top:1.5rem">Todavía no te tocó este disco. Vas a poder puntuarlo cuando salga sorteado.</p>' : '') +
     `<section class="columna"><h2 class="subtitulo">Reseñas</h2>
-      ${d.resenas.length
+      ${d.resenasOcultas
+        ? '<p class="dato">Vas a ver el promedio y las reseñas cuando puntúes este disco.</p>'
+        : d.resenas.length
         ? d.resenas.map((r) => `<div class="resena"><b>${esc(r.username)}</b> ${estrellas(r.rating)} ${num(r.rating)}<p>${esc(r.review)}</p></div>`).join('')
         : '<p class="dato">Nadie escribió una reseña de este disco todavía.</p>'}
     </section>`;
@@ -407,20 +414,38 @@ async function verGrupo() {
   }
 
   const enlace = `${location.origin}/#/unirse/${d.group.code}`;
+  const conNombres = (dia) => dia.ratings.map((r, i) => ({ username: d.members[i], ...r }));
+  const hoy = d.days.find((x) => x.day === d.today) || null;
+  const anteriores = d.days.filter((x) => x !== hoy);
   vista.innerHTML = `<div class="columna" style="--ancho:44rem">
     <h1 class="titulo">${esc(d.group.name)}</h1>
     <p class="dato" style="margin-top:.4rem">${d.members.length} ${d.members.length === 1 ? 'integrante' : 'integrantes'}: ${d.members.map(esc).join(', ')}.</p>
     <label for="enlace">Enlace para invitar</label>
     <div class="invitacion"><input type="text" id="enlace" readonly value="${esc(enlace)}"><button type="button" class="boton" id="copiar">Copiar</button></div>
     <p class="ayuda">O pasales el código ${esc(d.group.code)}.</p>
-    <h2 class="subtitulo">Discos del grupo</h2>
-    ${d.days.map((dia) => `<section class="dia" ${colorRegion(dia.album.region)}>
+    ${hoy ? `<h2 class="subtitulo">Disco de hoy</h2>
+      <article class="ficha compacta">
+        ${funda(hoy.album)}
+        <div>
+          <h3 class="titulo"><a href="#/album/${hoy.album.id}" style="text-decoration:none">${esc(hoy.album.title)}</a></h3>
+          <p class="artista">${esc(hoy.album.artist)}</p>
+          <p class="dato">${esc(hoy.album.country)}, ${hoy.album.year}. ${esc(hoy.album.genre)}.</p>
+          ${escuchar(hoy.album)}
+          ${hoy.visible
+            ? (hoy.promedio != null ? `<p style="margin-top:1rem">${estrellas(hoy.promedio)} <b>${num(hoy.promedio)}</b> <span class="dato">de promedio en el grupo</span></p>` : '')
+            : `<p class="dato chico" style="margin-top:1rem">Vas a ver los puntajes y opiniones del grupo cuando pongas el tuyo.</p>
+               <div class="acciones" style="margin-top:.6rem"><a class="boton" href="#/">Puntuar el disco de hoy</a></div>`}
+        </div>
+      </article>
+      ${integrantes(conNombres(hoy))}` : ''}
+    ${anteriores.length ? `<h2 class="subtitulo">Días anteriores</h2>` : ''}
+    ${anteriores.map((dia) => `<section class="dia" ${colorRegion(dia.album.region)}>
         <header><span class="lomo"></span>
           <a href="#/album/${dia.album.id}" style="text-decoration:none"><strong>${esc(dia.album.title)}</strong><br><span class="dato">${esc(dia.album.artist)}, ${fecha(dia.day)}</span></a>
           <span>${dia.promedio != null ? `${estrellas(dia.promedio)} <b>${num(dia.promedio)}</b>` : ''}</span>
         </header>
         ${dia.visible ? '' : `<p class="dato chico">Puntualo para ver qué le puso el resto.</p>`}
-        <ul class="integrantes chico">${dia.ratings.map((r, i) => `<li><span>${esc(d.members[i])}</span>${estadoIntegrante(r)}</li>`).join('')}</ul>
+        ${integrantes(conNombres(dia), 'chico')}
       </section>`).join('')}
     <div class="acciones" style="margin-top:2rem"><button type="button" class="boton claro" id="salir-grupo">Salir del grupo</button></div>
   </div>`;

@@ -243,7 +243,7 @@ async function ensureToday(request, env, user) {
 // Puntajes del resto del grupo para un álbum. Se ocultan hasta que quien mira puntúe.
 async function groupRatings(env, user, albumId, viewerDone) {
   const { results } = await env.DB.prepare(
-    `SELECT u.username, a.rating, a.skipped FROM users u
+    `SELECT u.username, a.rating, a.skipped, a.review FROM users u
      LEFT JOIN assignments a ON a.user_id = u.id AND a.album_id = ?
      WHERE u.group_id = ? ORDER BY u.username`
   )
@@ -252,7 +252,8 @@ async function groupRatings(env, user, albumId, viewerDone) {
   return results.map((r) => {
     const done = r.rating != null || !!r.skipped;
     const own = r.username.toLowerCase() === user.username.toLowerCase();
-    return { username: r.username, done, skipped: done && (viewerDone || own) ? !!r.skipped : null, rating: viewerDone || own ? stars(r.rating) : null };
+    const show = viewerDone || own;
+    return { username: r.username, done, skipped: done && show ? !!r.skipped : null, rating: show ? stars(r.rating) : null, review: show ? r.review || null : null };
   });
 }
 
@@ -393,12 +394,15 @@ const routes = {
       .bind(id)
       .all();
     const mine = user ? await env.DB.prepare('SELECT * FROM assignments WHERE user_id = ? AND album_id = ?').bind(user.id, id).first() : null;
+    // Mientras tengas este disco sin puntuar, no se muestran el promedio ni las reseñas de otros.
+    const ocultar = !!mine && mine.rating == null && !mine.skipped;
     return json({
       album: albumOut(album),
-      promedio: stars(s.avg),
-      votos: s.n,
+      promedio: ocultar ? null : stars(s.avg),
+      votos: ocultar ? 0 : s.n,
       assignment: assignmentOut(mine),
-      resenas: results.map((r) => ({ username: r.username, rating: stars(r.rating), review: r.review, fecha: (r.rated_at || '').slice(0, 10) })),
+      resenasOcultas: ocultar,
+      resenas: ocultar ? [] : results.map((r) => ({ username: r.username, rating: stars(r.rating), review: r.review, fecha: (r.rated_at || '').slice(0, 10) })),
     });
   },
 
@@ -435,7 +439,7 @@ const routes = {
 
   'GET grupo': async ({ request, env, user }) => {
     if (!user.group_id) return json({ group: null });
-    await ensureToday(request, env, user);
+    const hoy = await ensureToday(request, env, user);
     const DB = env.DB;
     const group = await DB.prepare('SELECT id, name, code FROM groups WHERE id = ?').bind(user.group_id).first();
     const members = (await DB.prepare('SELECT id, username FROM users WHERE group_id = ? ORDER BY username').bind(group.id).all()).results;
@@ -448,7 +452,7 @@ const routes = {
     ).results;
     const ratings = (
       await DB.prepare(
-        `SELECT a.user_id, a.album_id, a.rating, a.skipped FROM assignments a
+        `SELECT a.user_id, a.album_id, a.rating, a.skipped, a.review FROM assignments a
          WHERE a.user_id IN (SELECT id FROM users WHERE group_id = ?1)
            AND a.album_id IN (SELECT album_id FROM group_days WHERE group_id = ?1)`
       )
@@ -462,6 +466,7 @@ const routes = {
     }
     return json({
       group: { name: group.name, code: group.code },
+      today: hoy.day,
       members: members.map((m) => m.username),
       days: days.map((d) => {
         const rs = byAlbum.get(d.id) || new Map();
@@ -477,7 +482,7 @@ const routes = {
             const r = rs.get(m.id);
             const done = !!r && (r.rating != null || !!r.skipped);
             const show = viewerDone || m.id === user.id;
-            return { done, skipped: done && show ? !!r.skipped : null, rating: show && r ? stars(r.rating) : null };
+            return { done, skipped: done && show ? !!r.skipped : null, rating: show && r ? stars(r.rating) : null, review: show && r ? r.review || null : null };
           }),
         };
       }),
